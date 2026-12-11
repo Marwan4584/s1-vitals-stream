@@ -1,0 +1,172 @@
+Job d'alerte : 3ab1a53c3333d4fcb779dd7aa0f272c0 (RUNNING)
+
+================ 6.1 Latence de bout en bout (HR_CIBLE=138, DUREE_S=120) (16:21:26)
+t0_ms=1797002491482 patient=P003 cible=138.0 bpm durée=120.0s période=0.5s retard=0ms
+envoyés=238 non_livrés=0 t0_ms=1797002491482
+t0_ms = 1797002491482
+alertes=15
+clé -> partitions : {'P003': [None]}
+sévérités : {'ALERTE': 6, 'CRITIQUE': 9}
+exemple : P003 {"patient_id": "P003", "window_start": "2026-12-11T15:20:30", "window_end": "2026-12-11T15:21:30", "vital_type": "HR", "hr_moyen": 121.1, "hr_max": 142.7, "nb_releves": 69, "dernier_event_ms": 1797002485314, "severite": "ALERTE", "emitted_at": "2026-12-11T15:21:35.533Z"}
+alertes P003 = 15
+  alerte n°1 : CreateTime=1797002495538 dernier_event_ms=1797002485314 traitement=10224 ms hr_moyen=121.1 nb=69 sev=ALERTE fenêtre=2026-12-11T15:20:30->2026-12-11T15:21:30
+  alerte n°10 : CreateTime=1797002585594 dernier_event_ms=1797002579670 traitement=5924 ms hr_moyen=131.4 nb=134 sev=CRITIQUE fenêtre=2026-12-11T15:22:00->2026-12-11T15:23:00
+
+================ 6.2 Charge : etat nominal (16:24:04)
+Job de controle des fenetres : 4da202b71a4540fb6a792839168750c7
+taskmanagers=1 slots-total=4 slots-available=0 jobs-running=2
+--- debit (job d'alerte)
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Calc[2].numRecordsOutPerSecond sum=5.35 max=3.2333333333333334
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Source__vitals_src[1].numRecordsOutPerSecond sum=13.016666666666666 max=7.016666666666667
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] numRecordsOutPerSecond sum=2.0666666666666664 max=1.0833333333333333
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] LocalWindowAggregate[3].numRecordsOutPerSecond sum=2.0666666666666664 max=1.0833333333333333
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] GlobalWindowAggregate[5].numRecordsOutPerSecond sum=1.2 max=0.7
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] vitals_alerts[7]__Committer.numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] Calc[6].numRecordsOutPerSecond sum=0.1 max=0.1
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] vitals_alerts[7]__Writer.numRecordsOutPerSecond sum=0.1 max=0.1
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] numRecordsOutPerSecond sum=0.0 max=0.0
+--- busy / backpressure (job d'alerte)
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] busyTimeMsPerSecond sum=2.0 max=1.0
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] backPressuredTimeMsPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] busyTimeMsPerSecond sum=2.0 max=1.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] backPressuredTimeMsPerSecond sum=0.0 max=0.0
+--- lag flink-vitals-s4 = 12
+
+Consumer group 'flink-vitals-s4' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+flink-vitals-s4 mimic-vitals    1          1265            1267            2               -               -               -
+flink-vitals-s4 mimic-vitals    2          0               0               0               -               -               -
+flink-vitals-s4 mimic-vitals    0          3795            3801            6               -               -               -
+flink-vitals-s4 mimic-vitals    5          2530            2534            4               -               -               -
+flink-vitals-s4 mimic-vitals    3          4511            4517            6               -               -               -
+flink-vitals-s4 mimic-vitals    4          3795            3801            6               -               -               ---- lag vitals-persister = 35
+vitals-flink-tm 761.7MiB / 1.562GiB
+vitals-flink-jm 849.9MiB / 1.367GiB
+
+================ 6.2 Charge : INTERVAL_S=0.1 (16:25:58)
+ Container vitals-producer Stopping 
+ Container vitals-producer Stopped 
+ Container vitals-kafka Running 
+ Container vitals-producer Recreate 
+ Container vitals-producer Recreated 
+ Container vitals-kafka Waiting 
+ Container vitals-kafka Healthy 
+ Container vitals-producer Starting 
+ Container vitals-producer Started 
+vitals-producer  | Producteur démarré : bootstrap=kafka:9092 topic=mimic-vitals patients=12 intervalle=0.1s
+--- debit (job d'alerte)
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Calc[2].numRecordsOutPerSecond sum=4.333333333333334 max=2.2
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Source__vitals_src[1].numRecordsOutPerSecond sum=12.0 max=6.0
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] numRecordsOutPerSecond sum=2.1333333333333337 max=1.1
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] LocalWindowAggregate[3].numRecordsOutPerSecond sum=2.1333333333333337 max=1.1
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] GlobalWindowAggregate[5].numRecordsOutPerSecond sum=1.2 max=0.7
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] vitals_alerts[7]__Committer.numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] Calc[6].numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] vitals_alerts[7]__Writer.numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] numRecordsOutPerSecond sum=0.0 max=0.0
+--- busy / backpressure (job d'alerte)
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] busyTimeMsPerSecond sum=12.0 max=7.0
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] backPressuredTimeMsPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] busyTimeMsPerSecond sum=4.0 max=2.0
+[GlobalWindowAggregate[5] -> Calc[6] -> vitals_alerts[7]: Wri] backPressuredTimeMsPerSecond sum=0.0 max=0.0
+--- lag flink-vitals-s4 = 216
+
+Consumer group 'flink-vitals-s4' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+flink-vitals-s4 mimic-vitals    1          3089            3119            30              -               -               -
+flink-vitals-s4 mimic-vitals    2          0               0               0               -               -               -
+flink-vitals-s4 mimic-vitals    0          9267            9357            90              -               -               -
+flink-vitals-s4 mimic-vitals    5          6178            6238            60              -               -               -
+flink-vitals-s4 mimic-vitals    3          9983            10073           90              -               -               -
+flink-vitals-s4 mimic-vitals    4          9267            9357            90              -               -               ---- lag vitals-persister = 120
+vitals-flink-tm 805.1MiB / 1.562GiB
+vitals-flink-jm 876.1MiB / 1.367GiB
+--- fenetres en nominal
+[FEN2] lignes=120
+vagues=10 intervalle_median=10.045 s intervalles=[9.9, 10.0, 10.0, 10.1, 10.1, 9.9, 10.2, 10.0, 9.9]
+lignes_par_vague=[12, 12, 12, 12, 12, 12, 12, 12, 12, 12]
+  vague 16:24:26 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+  vague 16:24:35 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+  vague 16:25:56 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+hr_moyen min=63.2 max=98.3 | hr_max max=114.9
+nb_releves premières vagues=[4, 3, 3, 4, 2, 4, 5, 2, 4, 3, 4, 3, 4, 7, 9, 7, 9, 4, 5, 6, 6, 5, 4, 6]
+nb_releves fenêtres complètes : médiane=21.0 min=14 max=33
+émission - dernier_event_ms : médiane=7171.0 ms min=6113 max=19141
+--- fenetres en charge
+[FEN2] lignes=84
+vagues=7 intervalle_median=9.996500000000001 s intervalles=[10.0, 10.0, 10.0, 10.0, 10.0, 10.0]
+lignes_par_vague=[12, 12, 12, 12, 12, 12, 12]
+  vague 16:28:05 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+  vague 16:28:15 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+  vague 16:29:05 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+hr_moyen min=82.7 max=87.1 | hr_max max=115.0
+nb_releves premières vagues=[218, 204, 194, 217, 182, 208, 192, 176, 189, 207, 195, 187, 181, 204, 210, 214, 198, 180, 196, 180, 183, 186, 216, 197]
+nb_releves fenêtres complètes : médiane=193.0 min=174 max=207
+émission - dernier_event_ms : médiane=5404.0 ms min=5247 max=7119
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+
+================ 6.2 Le slot manquant : parallelisme 6 (16:29:14)
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+JobID parallelisme 6 : 5e2c81a37ddf639894d7f72d6e6f6fcf
+  t+6.9 s : RESTARTING
+  t+18.0 s : RESTARTING
+  t+23.6 s : RESTARTING
+  t+29.2 s : RESTARTING
+  t+34.8 s : RESTARTING
+  t+40.4 s : RESTARTING
+  t+46.0 s : RESTARTING
+  t+51.6 s : RESTARTING
+  t+57.2 s : RESTARTING
+  t+62.8 s : RESTARTING
+  t+68.4 s : RESTARTING
+  t+74.0 s : RESTARTING
+  t+79.7 s : RESTARTING
+  t+90.7 s : RESTARTING
+  t+96.3 s : RESTARTING
+  t+101.9 s : RESTARTING
+--- onglet Exceptions
+16:30:35 java.util.concurrent.CompletionException
+   java.util.concurrent.CompletionException: java.util.concurrent.CompletionException: org.apache.flink.runtime.jobmanager.scheduler.NoResourceAvailableException: Could not acquire the minimum required resources.
+16:30:10 java.util.concurrent.CompletionException
+   java.util.concurrent.CompletionException: java.util.concurrent.CompletionException: org.apache.flink.runtime.jobmanager.scheduler.NoResourceAvailableException: Could not acquire the minimum required resources.
+16:29:55 java.util.concurrent.CompletionException
+   java.util.concurrent.CompletionException: java.util.concurrent.CompletionException: org.apache.flink.runtime.jobmanager.scheduler.NoResourceAvailableException: Could not acquire the minimum required resources.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+
+================ Retour a la normale : job en parallelisme 2, debit nominal (16:31:06)
+Nouveau JobID du job d'alerte : 4da72451186ebc5b10a2c80e33cea9f1
+ Container vitals-producer Stopping 
+ Container vitals-producer Stopped 
+ Container vitals-kafka Running 
+ Container vitals-producer Recreate 
+ Container vitals-producer Recreated 
+ Container vitals-kafka Waiting 
+ Container vitals-kafka Healthy 
+ Container vitals-producer Starting 
+ Container vitals-producer Started 
+vitals-producer  | Producteur démarré : bootstrap=kafka:9092 topic=mimic-vitals patients=12 intervalle=1.0s
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Waiting for response...
+------------------ Running/Restarting Jobs -------------------
+11.12.2026 15:31:11 : 4da72451186ebc5b10a2c80e33cea9f1 : insert-into_default_catalog.default_database.vitals_alerts (RUNNING)
+--------------------------------------------------------------
+No scheduled jobs.
+taskmanagers=1 slots-total=4 slots-available=2 jobs-running=1

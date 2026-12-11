@@ -1,0 +1,51 @@
+
+================ Jobs avant annulation (16:31:27)
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Waiting for response...
+------------------ Running/Restarting Jobs -------------------
+11.12.2026 15:31:11 : 4da72451186ebc5b10a2c80e33cea9f1 : insert-into_default_catalog.default_database.vitals_alerts (RUNNING)
+--------------------------------------------------------------
+No scheduled jobs.
+job annule : 4da72451186ebc5b10a2c80e33cea9f1
+Jobs restants : 0
+
+================ down SANS -v (16:31:36)
+ Container vitals-flink-tm Stopping 
+ Container vitals-producer Stopping 
+ Container s1-vitals-stream-consumer-1 Stopping 
+ Container vitals-flink-tm Stopped 
+ Container vitals-flink-tm Removing 
+ Container vitals-flink-tm Removed 
+ Container vitals-flink-jm Stopping 
+ Container vitals-flink-jm Stopped 
+ Container vitals-flink-jm Removing 
+ Container vitals-flink-jm Removed 
+ Container vitals-producer Stopped 
+ Container vitals-producer Removing 
+ Container vitals-producer Removed 
+ Container s1-vitals-stream-consumer-1 Stopped 
+ Container s1-vitals-stream-consumer-1 Removing 
+ Container s1-vitals-stream-consumer-1 Removed 
+ Container vitals-postgres Stopping 
+ Container vitals-kafka Stopping 
+ Container vitals-postgres Stopped 
+ Container vitals-postgres Removing 
+ Container vitals-postgres Removed 
+ Container vitals-kafka Stopped 
+ Container vitals-kafka Removing 
+ Container vitals-kafka Removed 
+ Network s1-vitals-stream_vitals-net Removing 
+ Network s1-vitals-stream_vitals-net Removed 
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+local     s1-vitals-stream_kafka-data
+local     s1-vitals-stream_pg-data
+Conteneurs encore en vie : 0
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          16        0         6.004GB   5.063GB (84%)
+Containers      0         0         0B        0B
+Local Volumes   5         0         83.32MB   83.32MB (100%)
+Build Cache     147       0         4.012GB   766.2MB

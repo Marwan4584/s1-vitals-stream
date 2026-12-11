@@ -1,0 +1,134 @@
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 3:24:08 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_FEN2 (patient_id STRING, window_start TIMESTAMP(3), window_end TIMESTAMP(3),
+>   nb_releves BIGINT, hr_moyen DOUBLE, hr_max DOUBLE, dernier_event_ms BIGINT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'FEN2')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_FEN2 SELECT patient_id, CAST(window_start AS TIMESTAMP(3)), CAST(window_end AS TIMESTAMP(3)),
+>   nb_releves, hr_moyen, hr_max, dernier_event_ms FROM ( SELECT     patient_id,     window_start,     window_end,     COUNT(*)                  AS nb_releves,     ROUND(AVG(`value`), 1)    AS hr_moyen,     MAX(`value`)              AS hr_max,     MAX(event_time)           AS dernier_event_ms FROM TABLE(     HOP(         TABLE vitals_src,         DESCRIPTOR(event_ts),                  INTERVAL '10' SECONDS,                 INTERVAL '60' SECONDS              ) ) WHERE vital_type = 'HR' GROUP BY patient_id, window_start, window_end)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 4da202b71a4540fb6a792839168750c7
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 3:29:19 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> [34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> -- Job d'alerte : fenêtres HOP par patient -> topic vitals-alerts
+> -- Seuils et minimum à recaler sur la mesure 5 si besoin.
+> INSERT INTO vitals_alerts
+> SELECT
+>     patient_id,
+>     CAST(window_start AS TIMESTAMP(3)),
+>     CAST(window_end   AS TIMESTAMP(3)),
+>     'HR',
+>     hr_moyen,
+>     hr_max,
+>     nb_releves,
+>     dernier_event_ms,
+>     CASE WHEN hr_moyen > 130 OR hr_moyen < 40 THEN 'CRITIQUE' ELSE 'ALERTE' END,
+>     CURRENT_TIMESTAMP
+> FROM (
+>     SELECT
+>         patient_id,
+>         window_start,
+>         window_end,
+>         COUNT(*)               AS nb_releves,
+>         ROUND(AVG(`value`), 1) AS hr_moyen,
+>         MAX(`value`)           AS hr_max,
+>         MAX(event_time)        AS dernier_event_ms
+>     FROM TABLE(
+>         HOP(TABLE vitals_src, DESCRIPTOR(event_ts),
+>             INTERVAL '10' SECONDS, INTERVAL '60' SECONDS)
+>     )
+>     WHERE vital_type = 'HR'
+>     GROUP BY patient_id, window_start, window_end
+> )
+> -- Placé APRÈS le GROUP BY : il filtre des fenêtres, pas des relevés.
+> -- Représentativité (mesure 5), puis seuil haut, puis seuil bas.
+> -- (Le client SQL exige que la ligne finisse par ';' : pas de commentaire après.)
+> WHERE nb_releves >= 10
+>   AND (hr_moyen > 110
+>     OR hr_moyen < 50)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 5e2c81a37ddf639894d7f72d6e6f6fcf
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 3:31:09 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> -- Job d'alerte : fenêtres HOP par patient -> topic vitals-alerts
+> -- Seuils et minimum à recaler sur la mesure 5 si besoin.
+> INSERT INTO vitals_alerts
+> SELECT
+>     patient_id,
+>     CAST(window_start AS TIMESTAMP(3)),
+>     CAST(window_end   AS TIMESTAMP(3)),
+>     'HR',
+>     hr_moyen,
+>     hr_max,
+>     nb_releves,
+>     dernier_event_ms,
+>     CASE WHEN hr_moyen > 130 OR hr_moyen < 40 THEN 'CRITIQUE' ELSE 'ALERTE' END,
+>     CURRENT_TIMESTAMP
+> FROM (
+>     SELECT
+>         patient_id,
+>         window_start,
+>         window_end,
+>         COUNT(*)               AS nb_releves,
+>         ROUND(AVG(`value`), 1) AS hr_moyen,
+>         MAX(`value`)           AS hr_max,
+>         MAX(event_time)        AS dernier_event_ms
+>     FROM TABLE(
+>         HOP(TABLE vitals_src, DESCRIPTOR(event_ts),
+>             INTERVAL '10' SECONDS, INTERVAL '60' SECONDS)
+>     )
+>     WHERE vital_type = 'HR'
+>     GROUP BY patient_id, window_start, window_end
+> )
+> -- Placé APRÈS le GROUP BY : il filtre des fenêtres, pas des relevés.
+> -- Représentativité (mesure 5), puis seuil haut, puis seuil bas.
+> -- (Le client SQL exige que la ligne finisse par ';' : pas de commentaire après.)
+> WHERE nb_releves >= 10
+>   AND (hr_moyen > 110
+>     OR hr_moyen < 50)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 4da72451186ebc5b10a2c80e33cea9f1
+
+
+Flink SQL> 
+Shutting down the session...
+done.

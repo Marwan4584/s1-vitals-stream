@@ -1,0 +1,92 @@
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 2:14:10 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_lecture (patient_id STRING, kafka_partition INT,
+>   kafka_offset BIGINT, vital_type STRING, v DOUBLE, event_ts TIMESTAMP_LTZ(3), kafka_ts TIMESTAMP_LTZ(3))
+>   WITH ('connector' = 'print', 'print-identifier' = 'LEC')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> [34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: fbec471e7bddf3b0cc16f3d805742fd2
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 2:15:22 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_ecart (patient_id STRING, ecart_bus_s INT, ecart_traitement_s INT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'ECART')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_ecart SELECT patient_id, TIMESTAMPDIFF(SECOND, event_ts, kafka_ts),
+>   TIMESTAMPDIFF(SECOND, event_ts, proc_ts)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: aee148227f8cba9bbe321de7e7b73a89
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 2:31:16 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_lecture (patient_id STRING, kafka_partition INT,
+>   kafka_offset BIGINT, vital_type STRING, v DOUBLE, event_ts TIMESTAMP_LTZ(3), kafka_ts TIMESTAMP_LTZ(3))
+>   WITH ('connector' = 'print', 'print-identifier' = 'LEC')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> [34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 0cbea203c648c2eafd0f78a31b448348
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 2:32:30 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_ecart (patient_id STRING, ecart_bus_s INT, ecart_traitement_s INT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'ECART')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_ecart SELECT patient_id, TIMESTAMPDIFF(SECOND, event_ts, kafka_ts),
+>   TIMESTAMPDIFF(SECOND, event_ts, proc_ts)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: c4542ba4244d453e9b66cb0218cc9068
+
+
+Flink SQL> 
+Shutting down the session...
+done.

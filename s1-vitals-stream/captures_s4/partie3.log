@@ -1,0 +1,55 @@
+NAME              IMAGE                 COMMAND                SERVICE    CREATED          STATUS                   PORTS
+vitals-producer   vitals-producer:0.1   "python producer.py"   producer   19 minutes ago   Up 2 minutes (healthy)   
+
+================ 3.3 Premiere lecture (10_lecture.sql) (15:31:13)
+JobID lecture : 0cbea203c648c2eafd0f78a31b448348
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Waiting for response...
+------------------ Running/Restarting Jobs -------------------
+11.12.2026 14:31:18 : 0cbea203c648c2eafd0f78a31b448348 : insert-into_default_catalog.default_database.dbg_lecture (RUNNING)
+--------------------------------------------------------------
+No scheduled jobs.
+--- consumer groups pendant que le job tourne
+vitals-persister
+flink-vitals-s4
+--- consommateur S2
+consumer-1  | 14:31:42 LOT taille=60 inseres=60 doublons=0 lus=2088
+consumer-1  | 14:31:48 LOT taille=71 inseres=71 doublons=0 lus=2159
+consumer-1  | 14:31:53 LOT taille=67 inseres=67 doublons=0 lus=2226
+consumer-1  | 14:31:58 LOT taille=54 inseres=54 doublons=0 lus=2280
+consumer-1  | 14:32:03 LOT taille=66 inseres=66 doublons=0 lus=2346
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+lignes=230 partitions_distinctes=5
+  partition 0 : ['P005', 'P010', 'P012']
+  partition 1 : ['P007']
+  partition 2 : JAMAIS OBSERVÉE
+  partition 3 : ['P003', 'P008', 'P009']
+  partition 4 : ['P002', 'P006', 'P011']
+  partition 5 : ['P001', 'P004']
+
+================ 3.4 Ecart temps evenementiel / traitement (15:32:26)
+JobID ecart : c4542ba4244d453e9b66cb0218cc9068
+--- producteur arrete 20 s (15:33:03)
+ Container vitals-producer Stopping 
+ Container vitals-producer Stopped 
+ Container vitals-kafka Waiting 
+ Container vitals-kafka Healthy 
+ Container vitals-producer Starting 
+ Container vitals-producer Started 
+--- producteur relance (15:33:25)
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+avant coupure : lignes=384 ecart_bus_s={0: 384} ecart_traitement_s={0: 384} max_traitement=0
+après redémarrage : lignes=360 ecart_bus_s={0: 360} ecart_traitement_s={0: 360} max_traitement=0
+  20 premières lignes après redémarrage : [('15:33:25', 'P003', '0'), ('15:33:25', 'P002', '0'), ('15:33:25', 'P008', '0'), ('15:33:25', 'P006', '0'), ('15:33:25', 'P009', '0'), ('15:33:25', 'P011', '0'), ('15:33:25', 'P007', '0'), ('15:33:25', 'P001', '0'), ('15:33:25', 'P005', '0'), ('15:33:25', 'P004', '0'), ('15:33:25', 'P010', '0'), ('15:33:25', 'P012', '0'), ('15:33:26', 'P007', '0'), ('15:33:26', 'P002', '0'), ('15:33:26', 'P006', '0'), ('15:33:26', 'P011', '0'), ('15:33:26', 'P001', '0'), ('15:33:26', 'P004', '0'), ('15:33:26', 'P003', '0'), ('15:33:26', 'P008', '0')]

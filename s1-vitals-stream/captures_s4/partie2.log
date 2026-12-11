@@ -1,0 +1,104 @@
+
+================ 2.2 Construction de l'image (15:30:33)
+compose OK
+ Image vitals-flink:1.20.5 Building 
+ Image vitals-flink:1.20.5 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.05kB done
+#1 DONE 0.0s
+
+#2 [flink-jobmanager internal] load build definition from Dockerfile
+#2 transferring dockerfile: 762B done
+#2 DONE 0.0s
+
+#3 [flink-taskmanager internal] load metadata for docker.io/library/flink:1.20.5-scala_2.12-java17
+#3 ...
+
+#4 [auth] library/flink:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [flink-taskmanager internal] load metadata for docker.io/library/flink:1.20.5-scala_2.12-java17
+#3 DONE 1.1s
+
+#5 [flink-taskmanager internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [flink-taskmanager 1/3] FROM docker.io/library/flink:1.20.5-scala_2.12-java17@sha256:b5f45470f4fb459b074e9da0ffe6ccf1f6b653d99b315a7b74563ceb5c2df2b8
+#6 DONE 0.0s
+
+#7 [flink-taskmanager 2/3] ADD https://repo1.maven.org/maven2/org/apache/flink/flink-sql-connector-kafka/3.4.0-1.20/flink-sql-connector-kafka-3.4.0-1.20.jar     /opt/flink/lib/
+#7 DONE 0.1s
+
+#8 [flink-taskmanager 2/3] ADD https://repo1.maven.org/maven2/org/apache/flink/flink-sql-connector-kafka/3.4.0-1.20/flink-sql-connector-kafka-3.4.0-1.20.jar     /opt/flink/lib/
+#8 CACHED
+
+#9 [flink-taskmanager 3/3] RUN chmod 644 /opt/flink/lib/flink-sql-connector-kafka-3.4.0-1.20.jar
+#9 CACHED
+
+#10 [flink-taskmanager] exporting to image
+#10 exporting layers done
+#10 writing image sha256:e57fa3a5263c2061cf0e2b97b79290679129e00f9fd7b923948800d26bb7f077 done
+#10 naming to docker.io/library/vitals-flink:1.20.5 done
+#10 DONE 0.0s
+
+#11 [flink-jobmanager] exporting to image
+#11 exporting layers done
+#11 writing image sha256:07075d8cffd7b56806eea60c409fe341e090ab0b45880d42e583a959ddd6ecaa done
+#11 naming to docker.io/library/vitals-flink:1.20.5 done
+#11 DONE 0.0s
+
+#12 [flink-jobmanager] resolving provenance for metadata file
+#12 DONE 0.0s
+
+#13 [flink-taskmanager] resolving provenance for metadata file
+#13 DONE 0.0s
+ Image vitals-flink:1.20.5 Built 
+ Image vitals-flink:1.20.5 Built 
+-rw-r--r-- 1 root  root    5602516 Nov 14  2024 flink-sql-connector-kafka-3.4.0-1.20.jar
+
+================ 2.4 Demarrage (15:30:36)
+ Container vitals-flink-jm Creating 
+ Container vitals-flink-jm Created 
+ Container vitals-flink-tm Creating 
+ Container vitals-flink-tm Created 
+ Container vitals-flink-jm Starting 
+ Container vitals-flink-jm Started 
+ Container vitals-flink-jm Waiting 
+ Container vitals-flink-jm Healthy 
+ Container vitals-flink-tm Starting 
+ Container vitals-flink-tm Started 
+Duree up -d -> JobManager healthy : 6.4 s
+NAME              IMAGE                 COMMAND                  SERVICE             CREATED          STATUS                    PORTS
+vitals-flink-jm   vitals-flink:1.20.5   "/docker-entrypoint.…"   flink-jobmanager    16 seconds ago   Up 16 seconds (healthy)   0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp
+vitals-flink-tm   vitals-flink:1.20.5   "/docker-entrypoint.…"   flink-taskmanager   16 seconds ago   Up 10 seconds             6123/tcp, 8081/tcp
+taskmanagers=1 slots-total=4 slots-available=4 jobs-running=0
+
+================ WordCount (15:31:00)
+Program execution finished
+Job with JobID 1ef70e89118c1ba6387c3da0b71da1a4 has finished.
+Job Runtime: 732 ms
+
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Waiting for response...
+No running jobs.
+No scheduled jobs.
+---------------------- Terminated Jobs -----------------------
+11.12.2026 14:31:01 : 1ef70e89118c1ba6387c3da0b71da1a4 : WordCount (FINISHED)
+--------------------------------------------------------------
+1ef70e89118c1ba6387c3da0b71da1a4 FINISHED WordCount
+taskmanagers=1 slots-total=4 slots-available=4 jobs-running=0
+
+================ Mesure 1 — pile avec Flink (15:31:08)
+NAME                          MEM USAGE / LIMIT
+vitals-flink-tm               597.1MiB / 1.562GiB
+vitals-flink-jm               635.7MiB / 1.367GiB
+s1-vitals-stream-consumer-1   19.85MiB / 3.827GiB
+vitals-producer               8.934MiB / 3.827GiB
+vitals-kafka                  474.6MiB / 3.827GiB
+vitals-postgres               40.13MiB / 3.827GiB
+TOTAL conteneurs : 1780 MiB
