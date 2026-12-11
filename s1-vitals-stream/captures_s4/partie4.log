@@ -1,0 +1,108 @@
+
+================ 4.2 Fenetres SANS idle-timeout (3 minutes) (15:34:05)
+JobID : a8d5054a402b60fe078068e035e75cc6
+cbc357ccb763df2852fee8c4fc7d55f2 p=2 RUNNING Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]
+c27dcf7b54ef6bfd6cff02ca8870b681 p=2 RUNNING GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]
+--- debit en sortie de chaque operateur (1 min)
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Calc[2].numRecordsOutPerSecond sum=4.166666666666666 max=2.1666666666666665
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Source__vitals_src[1].numRecordsOutPerSecond sum=12.4 max=6.2
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] numRecordsOutPerSecond sum=1.5666666666666667 max=0.9166666666666666
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] LocalWindowAggregate[3].numRecordsOutPerSecond sum=1.5666666666666667 max=0.9166666666666666
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] Calc[6].numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] GlobalWindowAggregate[5].numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] Sink__dbg_FEN0[7].numRecordsOutPerSecond sum=0.0 max=0.0
+--- watermarks apres 3 minutes
+--- Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]
+  sous-tâche 0 LocalWindowAggregate[3].currentInputWatermark = 1796999828281 (14:37:08 UTC)
+  sous-tâche 0 Source__vitals_src[1].currentOutputWatermark = 1796999828281 (14:37:08 UTC)
+  sous-tâche 0 Calc[2].currentOutputWatermark = 1796999828281 (14:37:08 UTC)
+  sous-tâche 0 Calc[2].currentInputWatermark = 1796999828281 (14:37:08 UTC)
+  sous-tâche 0 LocalWindowAggregate[3].currentOutputWatermark = 1796999828281 (14:37:08 UTC)
+  sous-tâche 0 Source__vitals_src[1].watermarkLag = 5014 (00:00:05 UTC)
+  sous-tâche 1 LocalWindowAggregate[3].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Source__vitals_src[1].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Calc[2].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Calc[2].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 LocalWindowAggregate[3].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+--- GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]
+  sous-tâche 0 Calc[6].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 0 Sink__dbg_FEN0[7].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 0 GlobalWindowAggregate[5].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 0 Calc[6].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 0 Sink__dbg_FEN0[7].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 0 GlobalWindowAggregate[5].watermarkLatency = 0 (00:00:00 UTC)
+  sous-tâche 0 GlobalWindowAggregate[5].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 0 currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Calc[6].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Sink__dbg_FEN0[7].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 GlobalWindowAggregate[5].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Calc[6].currentOutputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 Sink__dbg_FEN0[7].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 GlobalWindowAggregate[5].watermarkLatency = 0 (00:00:00 UTC)
+  sous-tâche 1 GlobalWindowAggregate[5].currentInputWatermark = AUCUN (Long.MIN_VALUE)
+  sous-tâche 1 currentInputWatermark = AUCUN (Long.MIN_VALUE)
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Calc[2].numRecordsOutPerSecond sum=4.05 max=2.25
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] Source__vitals_src[1].numRecordsOutPerSecond sum=12.0 max=6.0
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] numRecordsOutPerSecond sum=1.8333333333333335 max=1.1
+[Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]] LocalWindowAggregate[3].numRecordsOutPerSecond sum=1.8333333333333335 max=1.1
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] Calc[6].numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] GlobalWindowAggregate[5].numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] numRecordsOutPerSecond sum=0.0 max=0.0
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7]] Sink__dbg_FEN0[7].numRecordsOutPerSecond sum=0.0 max=0.0
+Lignes de resultat apres 3 minutes : 10
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+
+================ 4.3 Meme requete AVEC idle-timeout (SET 'table.exec.source.idle-timeout' = '10 s';) (15:37:15)
+JobID : 0218f14f3773588c94722a09baabe8cf
+--- Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3]
+--- GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7]
+  sous-tâche 1 Calc[6].currentInputWatermark = 1797002129405 (15:15:29 UTC)
+  sous-tâche 1 Sink__dbg_FEN1[7].currentOutputWatermark = 1797002129405 (15:15:29 UTC)
+  sous-tâche 1 GlobalWindowAggregate[5].currentOutputWatermark = 1797002129405 (15:15:29 UTC)
+  sous-tâche 1 Calc[6].currentOutputWatermark = 1797002129405 (15:15:29 UTC)
+  sous-tâche 1 GlobalWindowAggregate[5].watermarkLatency = 5870 (00:00:05 UTC)
+  sous-tâche 1 GlobalWindowAggregate[5].currentInputWatermark = 1797002129405 (15:15:29 UTC)
+  sous-tâche 1 Sink__dbg_FEN1[7].currentInputWatermark = 1797002129405 (15:15:29 UTC)
+  sous-tâche 1 currentInputWatermark = 1797002129405 (15:15:29 UTC)
+[FEN1] lignes=297
+délai t0 -> première ligne = 19.5 s
+vagues=14 intervalle_median=10.078 s intervalles=[10.7, 944.8, 14.6, 10.0, 1205.6, 14.1, 10.1, 10.0, 10.0, 10.1, 9.9, 10.1, 10.1]
+lignes_par_vague=[12, 12, 83, 10, 12, 72, 12, 12, 12, 12, 12, 12, 12, 12]
+  vague 15:37:35 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+  vague 15:37:46 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+  vague 16:15:25 : patients=['P001', 'P002', 'P003', 'P004', 'P005', 'P006', 'P007', 'P008', 'P009', 'P010', 'P011', 'P012']
+hr_moyen min=64.6 max=111.5 | hr_max max=114.7
+nb_releves premières vagues=[5, 5, 2, 5, 5, 2, 1, 6, 2, 3, 4, 2, 6, 8, 6, 6, 7, 11, 7, 6, 5, 5, 9, 3]
+nb_releves fenêtres complètes : médiane=14.0 min=1 max=26
+émission - dernier_event_ms : médiane=936877 ms min=6116 max=1209957
+
+================ 4.5 Injection EN RETARD (RETARD_MS=120000, DUREE_S=30) (16:15:36)
+--- avant
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7]] GlobalWindowAggregate[5].numLateRecordsDropped sum=0.0 max=0.0
+t0_ms=1797002140762 patient=P003 cible=136.0 bpm durée=30.0s période=0.5s retard=120000ms
+envoyés=60 non_livrés=0 t0_ms=1797002140762
+--- apres
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7]] GlobalWindowAggregate[5].numLateRecordsDropped sum=0.0 max=0.0
+P003 dernière fenêtre avant injection : hr_moyen=85.2 nb=23
+P003 pic après injection : hr_moyen=85.8 nb=22 à 16:15:45
+  série : [('16:15:45', '85.8', '22'), ('16:15:55', '84.0', '15'), ('16:16:05', '83.8', '16'), ('16:16:15', '83.7', '18'), ('16:16:25', '84.5', '14')]
+aucune fenêtre > 110.0
+
+================ 4.5 Injection A L'HEURE (RETARD_MS=0, DUREE_S=90) (16:16:32)
+t0_ms=1797002192517 patient=P003 cible=136.0 bpm durée=90.0s période=0.5s retard=0ms
+envoyés=179 non_livrés=0 t0_ms=1797002192517
+P003 dernière fenêtre avant injection : hr_moyen=84.5 nb=14
+P003 pic après injection : hr_moyen=130.6 nb=131 à 16:17:35
+  série : [('16:16:35', '82.2', '16'), ('16:16:45', '109.7', '32'), ('16:16:55', '119.8', '52'), ('16:17:05', '125.5', '71'), ('16:17:15', '127.3', '92'), ('16:17:25', '129.1', '111'), ('16:17:35', '130.6', '131'), ('16:17:45', '130.6', '135'), ('16:17:56', '129.6', '138'), ('16:18:05', '129.9', '136'), ('16:18:16', '130.1', '120')]
+première fenêtre > 110.0 : 23.6 s après l'injection (hr_moyen=119.8)
+[GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7]] GlobalWindowAggregate[5].numLateRecordsDropped sum=8.0 max=8.0
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports

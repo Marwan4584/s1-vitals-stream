@@ -1,0 +1,846 @@
+2026-12-11T14:37:15.622982843Z 2026-12-11 14:37:15,622 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Attempting to cancel task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_0_0).
+2026-12-11T14:37:15.623412759Z 2026-12-11 14:37:15,623 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from RUNNING to CANCELING.
+2026-12-11T14:37:15.623592843Z 2026-12-11 14:37:15,623 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Triggering cancellation of task code Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_0_0).
+2026-12-11T14:37:15.625748301Z 2026-12-11 14:37:15,625 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Attempting to cancel task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_1_0).
+2026-12-11T14:37:15.625807801Z 2026-12-11 14:37:15,625 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from RUNNING to CANCELING.
+2026-12-11T14:37:15.625914259Z 2026-12-11 14:37:15,625 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Triggering cancellation of task code Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_1_0).
+2026-12-11T14:37:15.632281759Z 2026-12-11 14:37:15,632 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Attempting to cancel task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_0_0).
+2026-12-11T14:37:15.632396968Z 2026-12-11 14:37:15,632 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from RUNNING to CANCELING.
+2026-12-11T14:37:15.632496551Z 2026-12-11 14:37:15,632 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Triggering cancellation of task code GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_0_0).
+2026-12-11T14:37:15.636757259Z 2026-12-11 14:37:15,636 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Attempting to cancel task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_1_0).
+2026-12-11T14:37:15.636778218Z 2026-12-11 14:37:15,636 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from RUNNING to CANCELING.
+2026-12-11T14:37:15.636780843Z 2026-12-11 14:37:15,636 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Triggering cancellation of task code GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_1_0).
+2026-12-11T14:37:15.638004468Z 2026-12-11 14:37:15,637 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Closing Source Reader.
+2026-12-11T14:37:15.638076093Z 2026-12-11 14:37:15,638 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Shutting down split fetcher 0
+2026-12-11T14:37:15.638933926Z 2026-12-11 14:37:15,638 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from CANCELING to CANCELED.
+2026-12-11T14:37:15.638949926Z 2026-12-11 14:37:15,638 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Freeing task resources for GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_0_0).
+2026-12-11T14:37:15.639869676Z 2026-12-11 14:37:15,639 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Un-registering task and sending final execution state CANCELED to JobManager for task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (1/2)#0 d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_0_0.
+2026-12-11T14:37:15.641075718Z 2026-12-11 14:37:15,640 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Closing Source Reader.
+2026-12-11T14:37:15.641090801Z 2026-12-11 14:37:15,640 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Shutting down split fetcher 0
+2026-12-11T14:37:15.644576926Z 2026-12-11 14:37:15,642 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-11T14:37:15.644595259Z 2026-12-11 14:37:15,644 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Request joining group due to: consumer pro-actively leaving the group
+2026-12-11T14:37:15.645996926Z 2026-12-11 14:37:15,645 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting generation and member id due to: consumer pro-actively leaving the group
+2026-12-11T14:37:15.646014343Z 2026-12-11 14:37:15,645 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Request joining group due to: consumer pro-actively leaving the group
+2026-12-11T14:37:15.647584259Z 2026-12-11 14:37:15,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.Metrics [] - Metrics scheduler closed
+2026-12-11T14:37:15.647667926Z 2026-12-11 14:37:15,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.Metrics [] - Closing reporter org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.JmxReporter
+2026-12-11T14:37:15.647761301Z 2026-12-11 14:37:15,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.Metrics [] - Metrics reporters closed
+2026-12-11T14:37:15.649279051Z 2026-12-11 14:37:15,649 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from CANCELING to CANCELED.
+2026-12-11T14:37:15.650145134Z 2026-12-11 14:37:15,649 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.Metrics [] - Metrics scheduler closed
+2026-12-11T14:37:15.650494009Z 2026-12-11 14:37:15,650 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.Metrics [] - Closing reporter org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.JmxReporter
+2026-12-11T14:37:15.650497593Z 2026-12-11 14:37:15,650 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.metrics.Metrics [] - Metrics reporters closed
+2026-12-11T14:37:15.652617509Z 2026-12-11 14:37:15,652 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Freeing task resources for GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_1_0).
+2026-12-11T14:37:15.652897134Z 2026-12-11 14:37:15,652 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - App info kafka.consumer for flink-vitals-s4-1 unregistered
+2026-12-11T14:37:15.652925259Z 2026-12-11 14:37:15,652 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Split fetcher 0 exited.
+2026-12-11T14:37:15.653132051Z 2026-12-11 14:37:15,653 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Un-registering task and sending final execution state CANCELED to JobManager for task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN0[7] (2/2)#0 d1109254fff8a60a7a4dd49e1d0bab41_c27dcf7b54ef6bfd6cff02ca8870b681_1_0.
+2026-12-11T14:37:15.654220468Z 2026-12-11 14:37:15,654 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - App info kafka.consumer for flink-vitals-s4-0 unregistered
+2026-12-11T14:37:15.654232176Z 2026-12-11 14:37:15,654 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Split fetcher 0 exited.
+2026-12-11T14:37:15.655095509Z 2026-12-11 14:37:15,654 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from CANCELING to CANCELED.
+2026-12-11T14:37:15.655181759Z 2026-12-11 14:37:15,655 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Freeing task resources for Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_1_0).
+2026-12-11T14:37:15.655501926Z 2026-12-11 14:37:15,655 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from CANCELING to CANCELED.
+2026-12-11T14:37:15.656171259Z 2026-12-11 14:37:15,656 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Freeing task resources for Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_0_0).
+2026-12-11T14:37:15.656327759Z 2026-12-11 14:37:15,655 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Un-registering task and sending final execution state CANCELED to JobManager for task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_1_0.
+2026-12-11T14:37:15.657267384Z 2026-12-11 14:37:15,657 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Un-registering task and sending final execution state CANCELED to JobManager for task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 d1109254fff8a60a7a4dd49e1d0bab41_cbc357ccb763df2852fee8c4fc7d55f2_0_0.
+2026-12-11T14:37:15.682204718Z 2026-12-11 14:37:15,681 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Free slot TaskSlot(index:10, state:ACTIVE, resource profile: ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}, allocationId: 5ae6392dbc7824d3e6cb0487fd975ddf, jobId: a8d5054a402b60fe078068e035e75cc6).
+2026-12-11T14:37:15.684446093Z 2026-12-11 14:37:15,683 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Free slot TaskSlot(index:11, state:ACTIVE, resource profile: ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}, allocationId: cf639e120b746fc794d283e51de29471, jobId: a8d5054a402b60fe078068e035e75cc6).
+2026-12-11T14:37:15.684923343Z 2026-12-11 14:37:15,684 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Remove job a8d5054a402b60fe078068e035e75cc6 from job leader monitoring.
+2026-12-11T14:37:15.685474551Z 2026-12-11 14:37:15,685 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Close JobManager connection for job a8d5054a402b60fe078068e035e75cc6.
+2026-12-11T14:37:21.461753971Z 2026-12-11 14:37:21,460 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Receive slot request 6bdc7af2c7964fbeb199eb79fd71c598 for job 0218f14f3773588c94722a09baabe8cf from resource manager with leader id 00000000000000000000000000000000.
+2026-12-11T14:37:21.467155221Z 2026-12-11 14:37:21,466 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Allocated slot for 6bdc7af2c7964fbeb199eb79fd71c598 with resources ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}.
+2026-12-11T14:37:21.467963971Z 2026-12-11 14:37:21,467 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Add job 0218f14f3773588c94722a09baabe8cf for job leader monitoring.
+2026-12-11T14:37:21.468202679Z 2026-12-11 14:37:21,468 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Try to register at job manager pekko.tcp://flink@flink-jobmanager:6123/user/rpc/jobmanager_6 with leader id 00000000-0000-0000-0000-000000000000.
+2026-12-11T14:37:21.470796179Z 2026-12-11 14:37:21,470 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Receive slot request 856c6dd2a2886b5ddabee5b9ffa388fc for job 0218f14f3773588c94722a09baabe8cf from resource manager with leader id 00000000000000000000000000000000.
+2026-12-11T14:37:21.471453596Z 2026-12-11 14:37:21,471 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Allocated slot for 856c6dd2a2886b5ddabee5b9ffa388fc with resources ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}.
+2026-12-11T14:37:21.484092137Z 2026-12-11 14:37:21,483 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Resolved JobManager address, beginning registration
+2026-12-11T14:37:21.489971929Z 2026-12-11 14:37:21,489 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Successful registration at job manager pekko.tcp://flink@flink-jobmanager:6123/user/rpc/jobmanager_6 for job 0218f14f3773588c94722a09baabe8cf.
+2026-12-11T14:37:21.490073929Z 2026-12-11 14:37:21,489 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Establish JobManager connection for job 0218f14f3773588c94722a09baabe8cf.
+2026-12-11T14:37:21.490265596Z 2026-12-11 14:37:21,490 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Offer reserved slots to the leader of job 0218f14f3773588c94722a09baabe8cf.
+2026-12-11T14:37:21.505322096Z 2026-12-11 14:37:21,505 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 856c6dd2a2886b5ddabee5b9ffa388fc.
+2026-12-11T14:37:21.507268387Z 2026-12-11 14:37:21,507 INFO  org.apache.flink.runtime.state.changelog.StateChangelogStorageLoader [] - Creating a changelog storage with name 'memory'.
+2026-12-11T14:37:21.507318887Z 2026-12-11 14:37:21,507 INFO  org.apache.flink.runtime.state.TaskExecutorChannelStateExecutorFactoryManager [] - Creating the channel state executor factory for job id 0218f14f3773588c94722a09baabe8cf
+2026-12-11T14:37:21.507920096Z 2026-12-11 14:37:21,507 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_0_0), deploy into slot with allocation id 856c6dd2a2886b5ddabee5b9ffa388fc.
+2026-12-11T14:37:21.510416429Z 2026-12-11 14:37:21,509 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 6bdc7af2c7964fbeb199eb79fd71c598.
+2026-12-11T14:37:21.510928679Z 2026-12-11 14:37:21,509 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from CREATED to DEPLOYING.
+2026-12-11T14:37:21.511115679Z 2026-12-11 14:37:21,511 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_1_0), deploy into slot with allocation id 6bdc7af2c7964fbeb199eb79fd71c598.
+2026-12-11T14:37:21.513089762Z 2026-12-11 14:37:21,512 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from CREATED to DEPLOYING.
+2026-12-11T14:37:21.514768804Z 2026-12-11 14:37:21,514 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 856c6dd2a2886b5ddabee5b9ffa388fc.
+2026-12-11T14:37:21.515039096Z 2026-12-11 14:37:21,513 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_0_0) [DEPLOYING].
+2026-12-11T14:37:21.515111762Z 2026-12-11 14:37:21,515 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_1_0) [DEPLOYING].
+2026-12-11T14:37:21.517231512Z 2026-12-11 14:37:21,517 INFO  org.apache.flink.runtime.blob.BlobClient                     [] - Downloading 0218f14f3773588c94722a09baabe8cf/p-f8fed0ea25da44b83a1867026cee75601ae2ce56-a2709993fbc9f5847740a7da6e6413db from flink-jobmanager/172.18.0.4:6124
+2026-12-11T14:37:21.517672554Z 2026-12-11 14:37:21,517 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_0_0), deploy into slot with allocation id 856c6dd2a2886b5ddabee5b9ffa388fc.
+2026-12-11T14:37:21.519140096Z 2026-12-11 14:37:21,518 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from CREATED to DEPLOYING.
+2026-12-11T14:37:21.519147554Z 2026-12-11 14:37:21,518 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 856c6dd2a2886b5ddabee5b9ffa388fc.
+2026-12-11T14:37:21.519149429Z 2026-12-11 14:37:21,519 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) [DEPLOYING].
+2026-12-11T14:37:21.519151471Z 2026-12-11 14:37:21,519 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 6bdc7af2c7964fbeb199eb79fd71c598.
+2026-12-11T14:37:21.519603471Z 2026-12-11 14:37:21,519 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 6bdc7af2c7964fbeb199eb79fd71c598.
+2026-12-11T14:37:21.522447054Z 2026-12-11 14:37:21,522 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_1_0), deploy into slot with allocation id 6bdc7af2c7964fbeb199eb79fd71c598.
+2026-12-11T14:37:21.523159429Z 2026-12-11 14:37:21,522 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from CREATED to DEPLOYING.
+2026-12-11T14:37:21.523364221Z 2026-12-11 14:37:21,523 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) [DEPLOYING].
+2026-12-11T14:37:21.529002179Z 2026-12-11 14:37:21,528 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@2c003b01
+2026-12-11T14:37:21.529113637Z 2026-12-11 14:37:21,528 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@1d23fb7f
+2026-12-11T14:37:21.529190429Z 2026-12-11 14:37:21,529 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T14:37:21.529197096Z 2026-12-11 14:37:21,528 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T14:37:21.529717554Z 2026-12-11 14:37:21,529 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T14:37:21.529925887Z 2026-12-11 14:37:21,529 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T14:37:21.530486637Z 2026-12-11 14:37:21,530 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T14:37:21.531007221Z 2026-12-11 14:37:21,530 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T14:37:21.534299637Z 2026-12-11 14:37:21,534 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@11061f89
+2026-12-11T14:37:21.534308304Z 2026-12-11 14:37:21,534 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T14:37:21.534384554Z 2026-12-11 14:37:21,534 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T14:37:21.534769054Z 2026-12-11 14:37:21,534 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T14:37:21.535108137Z 2026-12-11 14:37:21,534 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@22e0cb8f
+2026-12-11T14:37:21.535116887Z 2026-12-11 14:37:21,535 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T14:37:21.535237096Z 2026-12-11 14:37:21,535 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T14:37:21.535710471Z 2026-12-11 14:37:21,535 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T14:37:21.579765346Z 2026-12-11 14:37:21,578 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@7e9adb86
+2026-12-11T14:37:21.579792054Z 2026-12-11 14:37:21,579 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@2806b46e
+2026-12-11T14:37:21.579794429Z 2026-12-11 14:37:21,579 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@1d9e5484
+2026-12-11T14:37:21.579809471Z 2026-12-11 14:37:21,579 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@7588a440
+2026-12-11T14:37:21.579813637Z 2026-12-11 14:37:21,579 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@78a63769
+2026-12-11T14:37:21.581685596Z 2026-12-11 14:37:21,581 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@6f8d299c
+2026-12-11T14:37:21.581697679Z 2026-12-11 14:37:21,581 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@2e710918
+2026-12-11T14:37:21.582318346Z 2026-12-11 14:37:21,581 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@d1ca942
+2026-12-11T14:37:21.582362762Z 2026-12-11 14:37:21,582 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@2bddc084
+2026-12-11T14:37:21.582930262Z 2026-12-11 14:37:21,582 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@2e2f93c6
+2026-12-11T14:37:21.583209262Z 2026-12-11 14:37:21,583 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackendBuilder [] - Finished to build heap keyed state-backend.
+2026-12-11T14:37:21.583239887Z 2026-12-11 14:37:21,583 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackend    [] - Initializing heap keyed state backend with stream factory.
+2026-12-11T14:37:21.584045554Z 2026-12-11 14:37:21,583 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@50e2b0e6
+2026-12-11T14:37:21.584430596Z 2026-12-11 14:37:21,584 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackendBuilder [] - Finished to build heap keyed state-backend.
+2026-12-11T14:37:21.584439429Z 2026-12-11 14:37:21,584 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackend    [] - Initializing heap keyed state backend with stream factory.
+2026-12-11T14:37:21.584746804Z 2026-12-11 14:37:21,584 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@5c7dd4de
+2026-12-11T14:37:21.613942054Z 2026-12-11 14:37:21,613 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T14:37:21.614108512Z 2026-12-11 14:37:21,613 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@41a9fb6d
+2026-12-11T14:37:21.614229179Z 2026-12-11 14:37:21,614 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T14:37:21.614515096Z 2026-12-11 14:37:21,614 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@57fc62e
+2026-12-11T14:37:21.614928471Z 2026-12-11 14:37:21,614 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@612c22cd
+2026-12-11T14:37:21.615631054Z 2026-12-11 14:37:21,614 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@3dab5d7f
+2026-12-11T14:37:21.618051887Z 2026-12-11 14:37:21,617 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from INITIALIZING to RUNNING.
+2026-12-11T14:37:21.620709721Z 2026-12-11 14:37:21,619 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from INITIALIZING to RUNNING.
+2026-12-11T14:37:21.630240679Z 2026-12-11 14:37:21,629 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Adding split(s) to reader: [[Partition: mimic-vitals-3, StartingOffset: 1476, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-1, StartingOffset: 492, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-5, StartingOffset: 984, StoppingOffset: -9223372036854775808]]
+2026-12-11T14:37:21.630261012Z 2026-12-11 14:37:21,629 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Adding split(s) to reader: [[Partition: mimic-vitals-4, StartingOffset: 1476, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-2, StartingOffset: 0, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-0, StartingOffset: 1476, StoppingOffset: -9223372036854775808]]
+2026-12-11T14:37:21.631763179Z 2026-12-11 14:37:21,631 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - ConsumerConfig values: 
+2026-12-11T14:37:21.631784887Z 	allow.auto.create.topics = true
+2026-12-11T14:37:21.631788179Z 	auto.commit.interval.ms = 5000
+2026-12-11T14:37:21.631789679Z 	auto.include.jmx.reporter = true
+2026-12-11T14:37:21.631791221Z 	auto.offset.reset = latest
+2026-12-11T14:37:21.631792596Z 	bootstrap.servers = [kafka:9092]
+2026-12-11T14:37:21.631793887Z 	check.crcs = true
+2026-12-11T14:37:21.631795179Z 	client.dns.lookup = use_all_dns_ips
+2026-12-11T14:37:21.631796679Z 	client.id = flink-vitals-s4-0
+2026-12-11T14:37:21.631798012Z 	client.rack = 
+2026-12-11T14:37:21.631799304Z 	connections.max.idle.ms = 540000
+2026-12-11T14:37:21.631800637Z 	default.api.timeout.ms = 60000
+2026-12-11T14:37:21.631804471Z 	enable.auto.commit = false
+2026-12-11T14:37:21.631819762Z 	exclude.internal.topics = true
+2026-12-11T14:37:21.631822262Z 	fetch.max.bytes = 52428800
+2026-12-11T14:37:21.631823554Z 	fetch.max.wait.ms = 500
+2026-12-11T14:37:21.631825012Z 	fetch.min.bytes = 1
+2026-12-11T14:37:21.631826554Z 	group.id = flink-vitals-s4
+2026-12-11T14:37:21.631827887Z 	group.instance.id = null
+2026-12-11T14:37:21.631829179Z 	heartbeat.interval.ms = 3000
+2026-12-11T14:37:21.631830596Z 	interceptor.classes = []
+2026-12-11T14:37:21.631834304Z 	internal.leave.group.on.close = true
+2026-12-11T14:37:21.631836096Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-11T14:37:21.631837387Z 	isolation.level = read_uncommitted
+2026-12-11T14:37:21.631838804Z 	key.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:37:21.631840346Z 	max.partition.fetch.bytes = 1048576
+2026-12-11T14:37:21.631841596Z 	max.poll.interval.ms = 300000
+2026-12-11T14:37:21.631842887Z 	max.poll.records = 500
+2026-12-11T14:37:21.631844179Z 	metadata.max.age.ms = 300000
+2026-12-11T14:37:21.631845429Z 	metric.reporters = []
+2026-12-11T14:37:21.631846721Z 	metrics.num.samples = 2
+2026-12-11T14:37:21.631847971Z 	metrics.recording.level = INFO
+2026-12-11T14:37:21.631877346Z 	metrics.sample.window.ms = 30000
+2026-12-11T14:37:21.631879262Z 	partition.assignment.strategy = [class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-11T14:37:21.631881096Z 	receive.buffer.bytes = 65536
+2026-12-11T14:37:21.631882387Z 	reconnect.backoff.max.ms = 1000
+2026-12-11T14:37:21.631883762Z 	reconnect.backoff.ms = 50
+2026-12-11T14:37:21.631885054Z 	request.timeout.ms = 30000
+2026-12-11T14:37:21.631886304Z 	retry.backoff.ms = 100
+2026-12-11T14:37:21.631887554Z 	sasl.client.callback.handler.class = null
+2026-12-11T14:37:21.631888846Z 	sasl.jaas.config = null
+2026-12-11T14:37:21.631890137Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-11T14:37:21.631891429Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-11T14:37:21.631892762Z 	sasl.kerberos.service.name = null
+2026-12-11T14:37:21.631894096Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-11T14:37:21.631895429Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-11T14:37:21.631896804Z 	sasl.login.callback.handler.class = null
+2026-12-11T14:37:21.631898054Z 	sasl.login.class = null
+2026-12-11T14:37:21.631899304Z 	sasl.login.connect.timeout.ms = null
+2026-12-11T14:37:21.631913304Z 	sasl.login.read.timeout.ms = null
+2026-12-11T14:37:21.631915762Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-11T14:37:21.631918429Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-11T14:37:21.631919846Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-11T14:37:21.631921179Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-11T14:37:21.631924679Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-11T14:37:21.631926554Z 	sasl.login.retry.backoff.ms = 100
+2026-12-11T14:37:21.631927846Z 	sasl.mechanism = GSSAPI
+2026-12-11T14:37:21.631929137Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-11T14:37:21.631930512Z 	sasl.oauthbearer.expected.audience = null
+2026-12-11T14:37:21.631931804Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-11T14:37:21.631933096Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-11T14:37:21.631934471Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-11T14:37:21.631937971Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-11T14:37:21.631939971Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-11T14:37:21.631941262Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-11T14:37:21.631942554Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-11T14:37:21.631943846Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-11T14:37:21.631945304Z 	security.protocol = PLAINTEXT
+2026-12-11T14:37:21.631946596Z 	security.providers = null
+2026-12-11T14:37:21.631947929Z 	send.buffer.bytes = 131072
+2026-12-11T14:37:21.631949304Z 	session.timeout.ms = 45000
+2026-12-11T14:37:21.631950637Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-11T14:37:21.631953679Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-11T14:37:21.631956221Z 	ssl.cipher.suites = null
+2026-12-11T14:37:21.631957512Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-11T14:37:21.631958929Z 	ssl.endpoint.identification.algorithm = https
+2026-12-11T14:37:21.631960262Z 	ssl.engine.factory.class = null
+2026-12-11T14:37:21.631961679Z 	ssl.key.password = null
+2026-12-11T14:37:21.631963012Z 	ssl.keymanager.algorithm = SunX509
+2026-12-11T14:37:21.631964346Z 	ssl.keystore.certificate.chain = null
+2026-12-11T14:37:21.631965721Z 	ssl.keystore.key = null
+2026-12-11T14:37:21.631967096Z 	ssl.keystore.location = null
+2026-12-11T14:37:21.631971221Z 	ssl.keystore.password = null
+2026-12-11T14:37:21.631972846Z 	ssl.keystore.type = JKS
+2026-12-11T14:37:21.631974137Z 	ssl.protocol = TLSv1.3
+2026-12-11T14:37:21.631978429Z 	ssl.provider = null
+2026-12-11T14:37:21.631979762Z 	ssl.secure.random.implementation = null
+2026-12-11T14:37:21.631994721Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-11T14:37:21.632000262Z 	ssl.truststore.certificates = null
+2026-12-11T14:37:21.632001596Z 	ssl.truststore.location = null
+2026-12-11T14:37:21.632002929Z 	ssl.truststore.password = null
+2026-12-11T14:37:21.632004221Z 	ssl.truststore.type = JKS
+2026-12-11T14:37:21.632005554Z 	value.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:37:21.632007262Z 
+2026-12-11T14:37:21.632490804Z 2026-12-11 14:37:21,632 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - ConsumerConfig values: 
+2026-12-11T14:37:21.632500137Z 	allow.auto.create.topics = true
+2026-12-11T14:37:21.632501971Z 	auto.commit.interval.ms = 5000
+2026-12-11T14:37:21.632503346Z 	auto.include.jmx.reporter = true
+2026-12-11T14:37:21.632504762Z 	auto.offset.reset = latest
+2026-12-11T14:37:21.632506054Z 	bootstrap.servers = [kafka:9092]
+2026-12-11T14:37:21.632507346Z 	check.crcs = true
+2026-12-11T14:37:21.632508762Z 	client.dns.lookup = use_all_dns_ips
+2026-12-11T14:37:21.632510096Z 	client.id = flink-vitals-s4-1
+2026-12-11T14:37:21.632511429Z 	client.rack = 
+2026-12-11T14:37:21.632512721Z 	connections.max.idle.ms = 540000
+2026-12-11T14:37:21.632514221Z 	default.api.timeout.ms = 60000
+2026-12-11T14:37:21.632515512Z 	enable.auto.commit = false
+2026-12-11T14:37:21.632516846Z 	exclude.internal.topics = true
+2026-12-11T14:37:21.632518096Z 	fetch.max.bytes = 52428800
+2026-12-11T14:37:21.632519471Z 	fetch.max.wait.ms = 500
+2026-12-11T14:37:21.632520721Z 	fetch.min.bytes = 1
+2026-12-11T14:37:21.632522012Z 	group.id = flink-vitals-s4
+2026-12-11T14:37:21.632523262Z 	group.instance.id = null
+2026-12-11T14:37:21.632524554Z 	heartbeat.interval.ms = 3000
+2026-12-11T14:37:21.632525804Z 	interceptor.classes = []
+2026-12-11T14:37:21.632527137Z 	internal.leave.group.on.close = true
+2026-12-11T14:37:21.632528512Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-11T14:37:21.632529846Z 	isolation.level = read_uncommitted
+2026-12-11T14:37:21.632531221Z 	key.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:37:21.632532887Z 	max.partition.fetch.bytes = 1048576
+2026-12-11T14:37:21.632534221Z 	max.poll.interval.ms = 300000
+2026-12-11T14:37:21.632535512Z 	max.poll.records = 500
+2026-12-11T14:37:21.632545137Z 	metadata.max.age.ms = 300000
+2026-12-11T14:37:21.632571887Z 	metric.reporters = []
+2026-12-11T14:37:21.632573429Z 	metrics.num.samples = 2
+2026-12-11T14:37:21.632574721Z 	metrics.recording.level = INFO
+2026-12-11T14:37:21.632576012Z 	metrics.sample.window.ms = 30000
+2026-12-11T14:37:21.632577387Z 	partition.assignment.strategy = [class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-11T14:37:21.632579137Z 	receive.buffer.bytes = 65536
+2026-12-11T14:37:21.632580387Z 	reconnect.backoff.max.ms = 1000
+2026-12-11T14:37:21.632581679Z 	reconnect.backoff.ms = 50
+2026-12-11T14:37:21.632582929Z 	request.timeout.ms = 30000
+2026-12-11T14:37:21.632584262Z 	retry.backoff.ms = 100
+2026-12-11T14:37:21.632585512Z 	sasl.client.callback.handler.class = null
+2026-12-11T14:37:21.632586846Z 	sasl.jaas.config = null
+2026-12-11T14:37:21.632588179Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-11T14:37:21.632589471Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-11T14:37:21.632590846Z 	sasl.kerberos.service.name = null
+2026-12-11T14:37:21.632592137Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-11T14:37:21.632593471Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-11T14:37:21.632594762Z 	sasl.login.callback.handler.class = null
+2026-12-11T14:37:21.632596096Z 	sasl.login.class = null
+2026-12-11T14:37:21.632597346Z 	sasl.login.connect.timeout.ms = null
+2026-12-11T14:37:21.632598679Z 	sasl.login.read.timeout.ms = null
+2026-12-11T14:37:21.632600054Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-11T14:37:21.632603054Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-11T14:37:21.632606721Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-11T14:37:21.632608096Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-11T14:37:21.632609429Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-11T14:37:21.632610721Z 	sasl.login.retry.backoff.ms = 100
+2026-12-11T14:37:21.632612012Z 	sasl.mechanism = GSSAPI
+2026-12-11T14:37:21.632613304Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-11T14:37:21.632614637Z 	sasl.oauthbearer.expected.audience = null
+2026-12-11T14:37:21.632615929Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-11T14:37:21.632617221Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-11T14:37:21.632618554Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-11T14:37:21.632619929Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-11T14:37:21.632624637Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-11T14:37:21.632626012Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-11T14:37:21.632627387Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-11T14:37:21.632628679Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-11T14:37:21.632629929Z 	security.protocol = PLAINTEXT
+2026-12-11T14:37:21.632631221Z 	security.providers = null
+2026-12-11T14:37:21.632632512Z 	send.buffer.bytes = 131072
+2026-12-11T14:37:21.632633804Z 	session.timeout.ms = 45000
+2026-12-11T14:37:21.632635054Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-11T14:37:21.632636429Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-11T14:37:21.632637762Z 	ssl.cipher.suites = null
+2026-12-11T14:37:21.632639179Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-11T14:37:21.632640471Z 	ssl.endpoint.identification.algorithm = https
+2026-12-11T14:37:21.632641762Z 	ssl.engine.factory.class = null
+2026-12-11T14:37:21.632643096Z 	ssl.key.password = null
+2026-12-11T14:37:21.632644346Z 	ssl.keymanager.algorithm = SunX509
+2026-12-11T14:37:21.632645679Z 	ssl.keystore.certificate.chain = null
+2026-12-11T14:37:21.632648637Z 	ssl.keystore.key = null
+2026-12-11T14:37:21.632650804Z 	ssl.keystore.location = null
+2026-12-11T14:37:21.632652221Z 	ssl.keystore.password = null
+2026-12-11T14:37:21.632653471Z 	ssl.keystore.type = JKS
+2026-12-11T14:37:21.632654721Z 	ssl.protocol = TLSv1.3
+2026-12-11T14:37:21.632656012Z 	ssl.provider = null
+2026-12-11T14:37:21.632657304Z 	ssl.secure.random.implementation = null
+2026-12-11T14:37:21.632658596Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-11T14:37:21.632659929Z 	ssl.truststore.certificates = null
+2026-12-11T14:37:21.632661471Z 	ssl.truststore.location = null
+2026-12-11T14:37:21.632662887Z 	ssl.truststore.password = null
+2026-12-11T14:37:21.632664179Z 	ssl.truststore.type = JKS
+2026-12-11T14:37:21.632665512Z 	value.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:37:21.632667012Z 
+2026-12-11T14:37:21.640150179Z 2026-12-11 14:37:21,638 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - These configurations '[client.id.prefix, partition.discovery.interval.ms]' were supplied but are not used yet.
+2026-12-11T14:37:21.640186137Z 2026-12-11 14:37:21,638 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka version: unknown
+2026-12-11T14:37:21.640189429Z 2026-12-11 14:37:21,638 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka commitId: unknown
+2026-12-11T14:37:21.640201471Z 2026-12-11 14:37:21,638 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka startTimeMs: 1796999841638
+2026-12-11T14:37:21.640238221Z 2026-12-11 14:37:21,639 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - These configurations '[client.id.prefix, partition.discovery.interval.ms]' were supplied but are not used yet.
+2026-12-11T14:37:21.640274137Z 2026-12-11 14:37:21,640 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka version: unknown
+2026-12-11T14:37:21.640283512Z 2026-12-11 14:37:21,640 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka commitId: unknown
+2026-12-11T14:37:21.640285512Z 2026-12-11 14:37:21,640 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka startTimeMs: 1796999841640
+2026-12-11T14:37:21.640780471Z 2026-12-11 14:37:21,639 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Starting split fetcher 0
+2026-12-11T14:37:21.641315137Z 2026-12-11 14:37:21,641 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Assigned to partition(s): mimic-vitals-3, mimic-vitals-1, mimic-vitals-5
+2026-12-11T14:37:21.641469179Z 2026-12-11 14:37:21,641 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 492 for partition mimic-vitals-1
+2026-12-11T14:37:21.641575929Z 2026-12-11 14:37:21,641 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 984 for partition mimic-vitals-5
+2026-12-11T14:37:21.641641346Z 2026-12-11 14:37:21,641 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 1476 for partition mimic-vitals-3
+2026-12-11T14:37:21.642800512Z 2026-12-11 14:37:21,641 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Starting split fetcher 0
+2026-12-11T14:37:21.642817304Z 2026-12-11 14:37:21,642 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Assigned to partition(s): mimic-vitals-4, mimic-vitals-2, mimic-vitals-0
+2026-12-11T14:37:21.642828137Z 2026-12-11 14:37:21,642 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 0 for partition mimic-vitals-2
+2026-12-11T14:37:21.642954846Z 2026-12-11 14:37:21,642 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 1476 for partition mimic-vitals-0
+2026-12-11T14:37:21.644020387Z 2026-12-11 14:37:21,642 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 1476 for partition mimic-vitals-4
+2026-12-11T14:37:21.648683429Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-1 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648718929Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-3 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648723971Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-2 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648743762Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-5 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648746387Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-0 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648748304Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-1 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648751679Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-4 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648756012Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-3 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648757804Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-2 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648759637Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-5 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648761512Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-0 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648763346Z 2026-12-11 14:37:21,647 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-4 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:37:21.648767846Z 2026-12-11 14:37:21,648 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Cluster ID: MkU3OEVBNTcwNTJENDM2Qg
+2026-12-11T14:37:21.648769596Z 2026-12-11 14:37:21,648 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Cluster ID: MkU3OEVBNTcwNTJENDM2Qg
+2026-12-11T14:37:21.671374679Z 2026-12-11 14:37:21,671 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T14:37:21.671563887Z 2026-12-11 14:37:21,671 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T14:37:21.674306054Z 2026-12-11 14:37:21,674 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (2/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from INITIALIZING to RUNNING.
+2026-12-11T14:37:21.674924012Z 2026-12-11 14:37:21,674 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN1[7] (1/2)#0 (45ed3bcaeab5a9e9f0ea5aed72c79d8a_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from INITIALIZING to RUNNING.
+2026-12-11T14:37:29.337955960Z 2026-12-11 14:37:29,336 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+2026-12-11T14:37:29.338041793Z 2026-12-11 14:37:29,336 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+2026-12-11T14:37:35.576848755Z FEN1:1> +I[P010, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 5, 74.4, 104.0, 1796999849321]
+2026-12-11T14:37:35.576998088Z FEN1:2> +I[P003, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 5, 89.8, 110.0, 1796999848316]
+2026-12-11T14:37:35.577838421Z FEN1:1> +I[P005, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 2, 100.6, 104.6, 1796999847312]
+2026-12-11T14:37:35.577877630Z FEN1:2> +I[P001, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 5, 74.3, 103.6, 1796999849319]
+2026-12-11T14:37:35.577939963Z FEN1:1> +I[P009, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 5, 80.2, 99.9, 1796999846310]
+2026-12-11T14:37:35.577980546Z FEN1:2> +I[P006, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 2, 109.6, 112.9, 1796999843303]
+2026-12-11T14:37:35.578107671Z FEN1:1> +I[P008, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 1, 77.9, 77.9, 1796999843303]
+2026-12-11T14:37:35.578124296Z FEN1:2> +I[P011, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 6, 73.3, 92.1, 1796999849321]
+2026-12-11T14:37:35.578276838Z FEN1:1> +I[P012, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 2, 96.6, 114.4, 1796999848316]
+2026-12-11T14:37:35.578455880Z FEN1:2> +I[P002, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 3, 71.1, 76.2, 1796999848316]
+2026-12-11T14:37:35.578464588Z FEN1:1> +I[P007, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 4, 96.1, 108.8, 1796999847312]
+2026-12-11T14:37:35.578707005Z FEN1:1> +I[P004, 2026-12-11T14:36:30, 2026-12-11T14:37:30, 2, 95.7, 96.8, 1796999849320]
+2026-12-11T14:37:46.260011218Z FEN1:1> +I[P007, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 6, 87.8, 108.8, 1796999857353]
+2026-12-11T14:37:46.260458635Z FEN1:2> +I[P003, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 8, 82.2, 110.0, 1796999859358]
+2026-12-11T14:37:46.260473426Z FEN1:2> +I[P001, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 6, 71.2, 103.6, 1796999857353]
+2026-12-11T14:37:46.260491510Z FEN1:2> +I[P006, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 6, 94.7, 112.9, 1796999858355]
+2026-12-11T14:37:46.260506926Z FEN1:1> +I[P012, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 7, 87.2, 114.4, 1796999858355]
+2026-12-11T14:37:46.260510801Z FEN1:2> +I[P011, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 11, 74.9, 114.5, 1796999857353]
+2026-12-11T14:37:46.260514010Z FEN1:1> +I[P010, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 7, 77.5, 109.6, 1796999857353]
+2026-12-11T14:37:46.260516885Z FEN1:2> +I[P002, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 6, 79.7, 103.9, 1796999859358]
+2026-12-11T14:37:46.260519593Z FEN1:1> +I[P005, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 5, 94.3, 104.6, 1796999858355]
+2026-12-11T14:37:46.260522343Z FEN1:1> +I[P008, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 5, 87.9, 104.6, 1796999858355]
+2026-12-11T14:37:46.260525718Z FEN1:1> +I[P009, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 9, 85.3, 111.8, 1796999859358]
+2026-12-11T14:37:46.260528343Z FEN1:1> +I[P004, 2026-12-11T14:36:40, 2026-12-11T14:37:40, 3, 85.2, 96.8, 1796999859358]
+2026-12-11T14:53:31.043337792Z FEN1:1> +I[P005, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 8, 97.0, 114.2, 1796999867031]
+2026-12-11T14:53:31.043732292Z FEN1:1> +I[P004, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 6, 83.8, 96.8, 1796999867031]
+2026-12-11T14:53:31.043746167Z FEN1:1> +I[P009, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 13, 89.1, 111.8, 1796999869035]
+2026-12-11T14:53:31.043761500Z FEN1:1> +I[P007, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 8, 85.1, 108.8, 1796999866007]
+2026-12-11T14:53:31.043764125Z FEN1:1> +I[P010, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 8, 79.6, 109.6, 1796999862367]
+2026-12-11T14:53:31.043796167Z FEN1:1> +I[P008, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 9, 79.5, 104.6, 1796999868033]
+2026-12-11T14:53:31.048801500Z FEN1:1> +I[P012, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 10, 90.9, 114.4, 1796999868033]
+2026-12-11T14:53:31.048819000Z FEN1:1> +I[P012, 2026-12-11T14:37, 2026-12-11T14:38, 11, 89.6, 114.4, 1796999874181]
+2026-12-11T14:53:31.048821167Z FEN1:1> +I[P010, 2026-12-11T14:37, 2026-12-11T14:38, 9, 78.0, 109.6, 1796999871173]
+2026-12-11T14:53:31.048822750Z FEN1:1> +I[P007, 2026-12-11T14:37, 2026-12-11T14:38, 9, 84.9, 108.8, 1796999870165]
+2026-12-11T14:53:31.055256792Z FEN1:1> +I[P008, 2026-12-11T14:37, 2026-12-11T14:38, 11, 82.2, 106.9, 1796999874181]
+2026-12-11T14:53:31.055298584Z FEN1:1> +I[P005, 2026-12-11T14:37, 2026-12-11T14:38, 10, 94.3, 114.2, 1796999872175]
+2026-12-11T14:53:31.055303750Z FEN1:1> +I[P009, 2026-12-11T14:37, 2026-12-11T14:38, 17, 90.7, 113.9, 1796999873180]
+2026-12-11T14:53:31.055305417Z FEN1:1> +I[P004, 2026-12-11T14:37, 2026-12-11T14:38, 10, 88.6, 113.3, 1796999874181]
+2026-12-11T14:53:31.055306709Z FEN1:1> +I[P009, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 17, 90.7, 113.9, 1796999873180]
+2026-12-11T14:53:31.055308042Z FEN1:1> +I[P004, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 10, 88.6, 113.3, 1796999874181]
+2026-12-11T14:53:31.055312125Z FEN1:1> +I[P008, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 11, 82.2, 106.9, 1796999874181]
+2026-12-11T14:53:31.055314625Z FEN1:1> +I[P010, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 9, 78.0, 109.6, 1796999871173]
+2026-12-11T14:53:31.055315917Z FEN1:1> +I[P012, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 11, 89.6, 114.4, 1796999874181]
+2026-12-11T14:53:31.055317125Z FEN1:1> +I[P007, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 9, 84.9, 108.8, 1796999870165]
+2026-12-11T14:53:31.055319375Z FEN1:1> +I[P005, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 10, 94.3, 114.2, 1796999872175]
+2026-12-11T14:53:31.057759709Z FEN1:1> +I[P007, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 9, 84.9, 108.8, 1796999870165]
+2026-12-11T14:53:31.057791292Z FEN1:1> +I[P005, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 10, 94.3, 114.2, 1796999872175]
+2026-12-11T14:53:31.057794292Z FEN1:1> +I[P010, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 9, 78.0, 109.6, 1796999871173]
+2026-12-11T14:53:31.058241042Z FEN1:1> +I[P004, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 10, 88.6, 113.3, 1796999874181]
+2026-12-11T14:53:31.058248250Z FEN1:1> +I[P009, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 17, 90.7, 113.9, 1796999873180]
+2026-12-11T14:53:31.058249917Z FEN1:1> +I[P008, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 11, 82.2, 106.9, 1796999874181]
+2026-12-11T14:53:31.058251250Z FEN1:1> +I[P012, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 11, 89.6, 114.4, 1796999874181]
+2026-12-11T14:53:31.058975500Z FEN1:1> +I[P008, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 10, 82.7, 106.9, 1796999874181]
+2026-12-11T14:53:31.058988959Z FEN1:1> +I[P012, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 9, 88.1, 114.0, 1796999874181]
+2026-12-11T14:53:31.058991959Z FEN1:1> +I[P004, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 8, 86.8, 113.3, 1796999874181]
+2026-12-11T14:53:31.058993292Z FEN1:1> +I[P005, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 8, 92.7, 114.2, 1796999872175]
+2026-12-11T14:53:31.058994625Z FEN1:1> +I[P007, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 5, 76.0, 90.8, 1796999870165]
+2026-12-11T14:53:31.225215417Z FEN1:1> +I[P010, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 4, 82.6, 109.6, 1796999871173]
+2026-12-11T14:53:31.225251709Z FEN1:1> +I[P009, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 12, 95.1, 113.9, 1796999873180]
+2026-12-11T14:53:31.225332917Z FEN1:1> +I[P010, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 2, 79.9, 94.1, 1796999871173]
+2026-12-11T14:53:31.225341334Z FEN1:1> +I[P009, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 8, 96.8, 113.9, 1796999873180]
+2026-12-11T14:53:31.226090542Z FEN1:2> +I[P011, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 13, 79.3, 114.5, 1796999868033]
+2026-12-11T14:53:31.227635417Z FEN1:1> +I[P005, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 5, 94.3, 114.2, 1796999872175]
+2026-12-11T14:53:31.227659459Z FEN1:1> +I[P012, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 4, 93.7, 114.0, 1796999874181]
+2026-12-11T14:53:31.233644417Z FEN1:1> +I[P008, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 6, 77.5, 106.9, 1796999874181]
+2026-12-11T14:53:31.233679334Z FEN1:1> +I[P004, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 7, 90.0, 113.3, 1796999874181]
+2026-12-11T14:53:31.233685667Z FEN1:1> +I[P007, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 3, 79.1, 90.8, 1796999870165]
+2026-12-11T14:53:31.233690792Z FEN1:1> +I[P004, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 4, 95.8, 113.3, 1796999874181]
+2026-12-11T14:53:31.233697000Z FEN1:1> +I[P007, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 1, 83.5, 83.5, 1796999870165]
+2026-12-11T14:53:31.233703459Z FEN1:1> +I[P012, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 1, 76.4, 76.4, 1796999874181]
+2026-12-11T14:53:31.233708917Z FEN1:2> +I[P006, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 7, 94.1, 112.9, 1796999862367]
+2026-12-11T14:53:31.233715125Z FEN1:2> +I[P001, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 10, 78.0, 107.6, 1796999869035]
+2026-12-11T14:53:31.233717375Z FEN1:2> +I[P003, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 14, 82.3, 113.5, 1796999869035]
+2026-12-11T14:53:31.233718625Z FEN1:2> +I[P002, 2026-12-11T14:36:50, 2026-12-11T14:37:50, 11, 76.8, 103.9, 1796999869035]
+2026-12-11T14:53:31.233719959Z FEN1:2> +I[P003, 2026-12-11T14:37, 2026-12-11T14:38, 14, 82.3, 113.5, 1796999869035]
+2026-12-11T14:53:31.233723334Z FEN1:2> +I[P006, 2026-12-11T14:37, 2026-12-11T14:38, 10, 88.5, 112.9, 1796999873180]
+2026-12-11T14:53:31.233730042Z FEN1:2> +I[P002, 2026-12-11T14:37, 2026-12-11T14:38, 12, 79.7, 111.5, 1796999873180]
+2026-12-11T14:53:31.236736500Z FEN1:2> +I[P001, 2026-12-11T14:37, 2026-12-11T14:38, 13, 80.3, 107.6, 1796999873180]
+2026-12-11T14:53:31.236745625Z FEN1:2> +I[P011, 2026-12-11T14:37, 2026-12-11T14:38, 15, 82.8, 114.5, 1796999873180]
+2026-12-11T14:53:31.236747250Z FEN1:2> +I[P001, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 13, 80.3, 107.6, 1796999873180]
+2026-12-11T14:53:31.236752875Z FEN1:1> +I[P009, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 4, 95.9, 113.9, 1796999873180]
+2026-12-11T14:53:31.236754250Z FEN1:1> +I[P010, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 1, 65.6, 65.6, 1796999871173]
+2026-12-11T14:53:31.236755625Z FEN1:1> +I[P005, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 2, 83.5, 97.9, 1796999872175]
+2026-12-11T14:53:31.236756917Z FEN1:1> +I[P008, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 2, 94.7, 106.9, 1796999874181]
+2026-12-11T14:53:31.236784959Z FEN1:2> +I[P011, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 15, 82.8, 114.5, 1796999873180]
+2026-12-11T14:53:31.236786959Z FEN1:2> +I[P006, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 10, 88.5, 112.9, 1796999873180]
+2026-12-11T14:53:31.236788542Z FEN1:2> +I[P003, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 14, 82.3, 113.5, 1796999869035]
+2026-12-11T14:53:31.236789834Z FEN1:2> +I[P002, 2026-12-11T14:37:10, 2026-12-11T14:38:10, 12, 79.7, 111.5, 1796999873180]
+2026-12-11T14:53:31.236791084Z FEN1:2> +I[P003, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 14, 82.3, 113.5, 1796999869035]
+2026-12-11T14:53:31.236792500Z FEN1:2> +I[P002, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 12, 79.7, 111.5, 1796999873180]
+2026-12-11T14:53:31.236793750Z FEN1:2> +I[P011, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 15, 82.8, 114.5, 1796999873180]
+2026-12-11T14:53:31.236795000Z FEN1:2> +I[P001, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 13, 80.3, 107.6, 1796999873180]
+2026-12-11T14:53:31.236796292Z FEN1:2> +I[P006, 2026-12-11T14:37:20, 2026-12-11T14:38:20, 10, 88.5, 112.9, 1796999873180]
+2026-12-11T14:53:31.236797500Z FEN1:2> +I[P001, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 8, 84.1, 107.6, 1796999873180]
+2026-12-11T14:53:31.236798709Z FEN1:2> +I[P006, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 8, 83.3, 105.4, 1796999873180]
+2026-12-11T14:53:31.236801625Z FEN1:2> +I[P002, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 9, 82.6, 111.5, 1796999873180]
+2026-12-11T14:53:31.236803125Z FEN1:2> +I[P003, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 9, 78.2, 113.5, 1796999869035]
+2026-12-11T14:53:31.236804375Z FEN1:2> +I[P011, 2026-12-11T14:37:30, 2026-12-11T14:38:30, 9, 89.1, 114.5, 1796999873180]
+2026-12-11T14:53:31.236821167Z FEN1:2> +I[P003, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 6, 82.5, 113.5, 1796999869035]
+2026-12-11T14:53:31.237265625Z FEN1:2> +I[P011, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 4, 104.5, 108.2, 1796999873180]
+2026-12-11T14:53:31.237270792Z FEN1:2> +I[P006, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 4, 79.3, 90.7, 1796999873180]
+2026-12-11T14:53:31.237272250Z FEN1:2> +I[P001, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 7, 88.1, 107.6, 1796999873180]
+2026-12-11T14:53:31.237277167Z FEN1:2> +I[P002, 2026-12-11T14:37:40, 2026-12-11T14:38:40, 6, 79.7, 111.5, 1796999873180]
+2026-12-11T14:53:31.237291959Z FEN1:2> +I[P001, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 3, 88.1, 97.6, 1796999873180]
+2026-12-11T14:53:31.238305834Z FEN1:2> +I[P002, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 1, 111.5, 111.5, 1796999873180]
+2026-12-11T14:53:31.238314167Z FEN1:2> +I[P011, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 2, 105.7, 108.2, 1796999873180]
+2026-12-11T14:53:31.238316042Z FEN1:2> +I[P006, 2026-12-11T14:37:50, 2026-12-11T14:38:50, 3, 75.5, 79.3, 1796999873180]
+2026-12-11T14:53:45.669210549Z FEN1:1> +I[P012, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 5, 96.9, 111.6, 1797000818305]
+2026-12-11T14:53:45.669697257Z FEN1:2> +I[P001, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 3, 97.7, 101.8, 1797000813215]
+2026-12-11T14:53:45.669705799Z FEN1:1> +I[P010, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 5, 81.3, 113.2, 1797000817304]
+2026-12-11T14:53:45.669708465Z FEN1:2> +I[P003, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 2, 85.2, 86.8, 1797000818305]
+2026-12-11T14:53:45.669709840Z FEN1:1> +I[P009, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 1, 74.8, 74.8, 1797000814221]
+2026-12-11T14:53:45.669711132Z FEN1:2> +I[P011, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 1, 107.2, 107.2, 1797000818305]
+2026-12-11T14:53:45.669712882Z FEN1:1> +I[P004, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 2, 101.6, 105.7, 1797000817304]
+2026-12-11T14:53:45.669714132Z FEN1:2> +I[P002, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 4, 90.2, 102.7, 1797000815297]
+2026-12-11T14:53:45.669715382Z FEN1:1> +I[P005, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 2, 64.6, 69.7, 1797000814221]
+2026-12-11T14:53:45.669716632Z FEN1:1> +I[P008, 2026-12-11T14:52:40, 2026-12-11T14:53:40, 3, 76.7, 92.3, 1797000818305]
+2026-12-11T14:53:55.689074304Z FEN1:2> +I[P011, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 5, 86.0, 108.2, 1797000829363]
+2026-12-11T14:53:55.689584595Z FEN1:1> +I[P012, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 9, 93.2, 111.6, 1797000829363]
+2026-12-11T14:53:55.689594970Z FEN1:1> +I[P004, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 7, 93.8, 106.0, 1797000827343]
+2026-12-11T14:53:55.689598012Z FEN1:1> +I[P009, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 3, 83.7, 95.1, 1797000828345]
+2026-12-11T14:53:55.689600845Z FEN1:2> +I[P001, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 9, 89.0, 114.4, 1797000828344]
+2026-12-11T14:53:55.689603845Z FEN1:1> +I[P010, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 7, 81.3, 113.2, 1797000826340]
+2026-12-11T14:53:55.689606429Z FEN1:1> +I[P008, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 5, 75.6, 92.3, 1797000825330]
+2026-12-11T14:53:55.689609012Z FEN1:2> +I[P003, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 6, 85.5, 100.0, 1797000828345]
+2026-12-11T14:53:55.689611512Z FEN1:2> +I[P006, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 4, 98.8, 111.0, 1797000829363]
+2026-12-11T14:53:55.689614012Z FEN1:2> +I[P002, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 7, 82.5, 102.7, 1797000826339]
+2026-12-11T14:53:55.689647304Z FEN1:1> +I[P005, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 6, 85.9, 114.4, 1797000827343]
+2026-12-11T14:53:55.689742137Z FEN1:1> +I[P007, 2026-12-11T14:52:50, 2026-12-11T14:53:50, 3, 71.0, 80.7, 1797000825330]
+2026-12-11T15:14:01.322320083Z FEN1:2> +I[P002, 2026-12-11T14:53, 2026-12-11T14:54, 9, 85.9, 104.9, 1797000831370]
+2026-12-11T15:14:01.322438625Z FEN1:1> +I[P010, 2026-12-11T14:53, 2026-12-11T14:54, 11, 80.0, 113.2, 1797000839388]
+2026-12-11T15:14:01.322443958Z FEN1:2> +I[P011, 2026-12-11T14:53, 2026-12-11T14:54, 9, 78.2, 108.2, 1797000839388]
+2026-12-11T15:14:01.322446583Z FEN1:1> +I[P007, 2026-12-11T14:53, 2026-12-11T14:54, 8, 81.1, 109.4, 1797000837385]
+2026-12-11T15:14:01.322507792Z FEN1:2> +I[P001, 2026-12-11T14:53, 2026-12-11T14:54, 12, 83.1, 114.4, 1797000838386]
+2026-12-11T15:14:01.322512292Z FEN1:1> +I[P008, 2026-12-11T14:53, 2026-12-11T14:54, 10, 75.2, 92.3, 1797000838386]
+2026-12-11T15:14:01.322740250Z FEN1:2> +I[P003, 2026-12-11T14:53, 2026-12-11T14:54, 9, 87.6, 100.0, 1797000832375]
+2026-12-11T15:14:01.322757167Z FEN1:1> +I[P009, 2026-12-11T14:53, 2026-12-11T14:54, 9, 98.3, 114.0, 1797000839388]
+2026-12-11T15:14:01.322759583Z FEN1:2> +I[P006, 2026-12-11T14:53, 2026-12-11T14:54, 9, 91.4, 111.4, 1797000839388]
+2026-12-11T15:14:01.322761125Z FEN1:1> +I[P012, 2026-12-11T14:53, 2026-12-11T14:54, 12, 92.8, 111.6, 1797000839388]
+2026-12-11T15:14:01.322762667Z FEN1:2> +I[P003, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 9, 87.6, 100.0, 1797000832375]
+2026-12-11T15:14:01.322764250Z FEN1:1> +I[P004, 2026-12-11T14:53, 2026-12-11T14:54, 11, 88.7, 106.0, 1797000839388]
+2026-12-11T15:14:01.322765792Z FEN1:2> +I[P006, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 9, 91.4, 111.4, 1797000839388]
+2026-12-11T15:14:01.322767333Z FEN1:1> +I[P005, 2026-12-11T14:53, 2026-12-11T14:54, 11, 83.7, 114.4, 1797000838386]
+2026-12-11T15:14:01.322768875Z FEN1:2> +I[P011, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 9, 78.2, 108.2, 1797000839388]
+2026-12-11T15:14:01.322770417Z FEN1:1> +I[P004, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 11, 88.7, 106.0, 1797000839388]
+2026-12-11T15:14:01.322771917Z FEN1:2> +I[P002, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 9, 85.9, 104.9, 1797000831370]
+2026-12-11T15:14:01.322892750Z FEN1:1> +I[P005, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 11, 83.7, 114.4, 1797000838386]
+2026-12-11T15:14:01.322897875Z FEN1:2> +I[P001, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 12, 83.1, 114.4, 1797000838386]
+2026-12-11T15:14:01.322900000Z FEN1:1> +I[P007, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 8, 81.1, 109.4, 1797000837385]
+2026-12-11T15:14:01.322901833Z FEN1:2> +I[P002, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 9, 85.9, 104.9, 1797000831370]
+2026-12-11T15:14:01.322903375Z FEN1:1> +I[P010, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 11, 80.0, 113.2, 1797000839388]
+2026-12-11T15:14:01.323003083Z FEN1:2> +I[P001, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 12, 83.1, 114.4, 1797000838386]
+2026-12-11T15:14:01.323007583Z FEN1:1> +I[P012, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 12, 92.8, 111.6, 1797000839388]
+2026-12-11T15:14:01.323009125Z FEN1:2> +I[P006, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 9, 91.4, 111.4, 1797000839388]
+2026-12-11T15:14:01.323216208Z FEN1:1> +I[P008, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 10, 75.2, 92.3, 1797000838386]
+2026-12-11T15:14:01.323256417Z FEN1:2> +I[P003, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 9, 87.6, 100.0, 1797000832375]
+2026-12-11T15:14:01.323455792Z FEN1:1> +I[P009, 2026-12-11T14:53:10, 2026-12-11T14:54:10, 9, 98.3, 114.0, 1797000839388]
+2026-12-11T15:14:01.323468542Z FEN1:2> +I[P011, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 9, 78.2, 108.2, 1797000839388]
+2026-12-11T15:14:01.323827250Z FEN1:2> +I[P003, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 9, 87.6, 100.0, 1797000832375]
+2026-12-11T15:14:01.323955375Z FEN1:1> +I[P008, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 10, 75.2, 92.3, 1797000838386]
+2026-12-11T15:14:01.324206708Z FEN1:1> +I[P009, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 9, 98.3, 114.0, 1797000839388]
+2026-12-11T15:14:01.324473250Z FEN1:1> +I[P005, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 11, 83.7, 114.4, 1797000838386]
+2026-12-11T15:14:01.324564000Z FEN1:1> +I[P004, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 11, 88.7, 106.0, 1797000839388]
+2026-12-11T15:14:01.324748958Z FEN1:1> +I[P012, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 12, 92.8, 111.6, 1797000839388]
+2026-12-11T15:14:01.324914250Z FEN1:1> +I[P007, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 8, 81.1, 109.4, 1797000837385]
+2026-12-11T15:14:01.324978875Z FEN1:1> +I[P010, 2026-12-11T14:53:20, 2026-12-11T14:54:20, 11, 80.0, 113.2, 1797000839388]
+2026-12-11T15:14:01.325128333Z FEN1:1> +I[P007, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 8, 81.1, 109.4, 1797000837385]
+2026-12-11T15:14:01.325266750Z FEN1:2> +I[P011, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 9, 78.2, 108.2, 1797000839388]
+2026-12-11T15:14:01.325279000Z FEN1:1> +I[P010, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 11, 80.0, 113.2, 1797000839388]
+2026-12-11T15:14:01.325443375Z FEN1:1> +I[P009, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 9, 98.3, 114.0, 1797000839388]
+2026-12-11T15:14:01.325455167Z FEN1:2> +I[P001, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 12, 83.1, 114.4, 1797000838386]
+2026-12-11T15:14:01.325477458Z FEN1:1> +I[P008, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 10, 75.2, 92.3, 1797000838386]
+2026-12-11T15:14:01.325595833Z FEN1:2> +I[P002, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 9, 85.9, 104.9, 1797000831370]
+2026-12-11T15:14:01.325609875Z FEN1:1> +I[P012, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 12, 92.8, 111.6, 1797000839388]
+2026-12-11T15:14:01.325686000Z FEN1:2> +I[P006, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 9, 91.4, 111.4, 1797000839388]
+2026-12-11T15:14:01.325851792Z FEN1:2> +I[P002, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 5, 82.5, 104.9, 1797000831370]
+2026-12-11T15:14:01.325887125Z FEN1:1> +I[P005, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 11, 83.7, 114.4, 1797000838386]
+2026-12-11T15:14:01.325969917Z FEN1:2> +I[P006, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 9, 91.4, 111.4, 1797000839388]
+2026-12-11T15:14:01.326028708Z FEN1:1> +I[P004, 2026-12-11T14:53:30, 2026-12-11T14:54:30, 11, 88.7, 106.0, 1797000839388]
+2026-12-11T15:14:01.326063958Z FEN1:2> +I[P011, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 8, 74.5, 108.2, 1797000839388]
+2026-12-11T15:14:01.326360458Z FEN1:1> +I[P005, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 9, 87.9, 114.4, 1797000838386]
+2026-12-11T15:14:01.326593167Z FEN1:2> +I[P003, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 7, 88.3, 100.0, 1797000832375]
+2026-12-11T15:14:01.326759875Z FEN1:1> +I[P004, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 9, 85.8, 106.0, 1797000839388]
+2026-12-11T15:14:01.326931833Z FEN1:2> +I[P001, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 9, 78.2, 114.4, 1797000838386]
+2026-12-11T15:14:01.326936000Z FEN1:1> +I[P010, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 6, 78.9, 98.2, 1797000839388]
+2026-12-11T15:14:01.326948042Z FEN1:2> +I[P003, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 3, 91.8, 99.2, 1797000832375]
+2026-12-11T15:14:01.326952042Z FEN1:1> +I[P007, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 8, 81.1, 109.4, 1797000837385]
+2026-12-11T15:14:01.327043042Z FEN1:2> +I[P001, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 3, 65.5, 70.8, 1797000838386]
+2026-12-11T15:14:01.327047458Z FEN1:1> +I[P012, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 7, 90.0, 109.5, 1797000839388]
+2026-12-11T15:14:01.327228375Z FEN1:2> +I[P006, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 5, 85.5, 111.4, 1797000839388]
+2026-12-11T15:14:01.327236333Z FEN1:1> +I[P009, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 8, 101.2, 114.0, 1797000839388]
+2026-12-11T15:14:01.327350625Z FEN1:2> +I[P002, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 2, 97.8, 104.9, 1797000831370]
+2026-12-11T15:14:01.327354542Z FEN1:1> +I[P008, 2026-12-11T14:53:40, 2026-12-11T14:54:40, 7, 74.6, 91.0, 1797000838386]
+2026-12-11T15:14:01.327436375Z FEN1:2> +I[P011, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 4, 68.3, 94.6, 1797000839388]
+2026-12-11T15:14:01.327440458Z FEN1:1> +I[P009, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 6, 105.6, 114.0, 1797000839388]
+2026-12-11T15:14:01.327582583Z FEN1:1> +I[P008, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 5, 74.8, 91.0, 1797000838386]
+2026-12-11T15:14:01.327734083Z FEN1:1> +I[P004, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 4, 79.7, 95.6, 1797000839388]
+2026-12-11T15:14:01.327791125Z FEN1:1> +I[P005, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 5, 81.0, 99.8, 1797000838386]
+2026-12-11T15:14:01.327894917Z FEN1:1> +I[P012, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 3, 91.8, 109.5, 1797000839388]
+2026-12-11T15:14:01.328129625Z FEN1:1> +I[P010, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 4, 77.8, 98.2, 1797000839388]
+2026-12-11T15:14:01.328214208Z FEN1:1> +I[P007, 2026-12-11T14:53:50, 2026-12-11T14:54:50, 5, 87.1, 109.4, 1797000837385]
+2026-12-11T15:14:15.376414548Z FEN1:2> +I[P001, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 3, 71.5, 78.8, 1797002046176]
+2026-12-11T15:14:15.376573757Z FEN1:1> +I[P005, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 4, 83.0, 112.5, 1797002047178]
+2026-12-11T15:14:15.376788632Z FEN1:2> +I[P003, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 2, 77.6, 86.2, 1797002048179]
+2026-12-11T15:14:15.376806382Z FEN1:2> +I[P006, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 4, 81.3, 102.0, 1797002048179]
+2026-12-11T15:14:15.376809465Z FEN1:1> +I[P008, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 4, 82.7, 110.9, 1797002048180]
+2026-12-11T15:14:15.376811840Z FEN1:2> +I[P011, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 1, 64.7, 64.7, 1797002044174]
+2026-12-11T15:14:15.376814132Z FEN1:1> +I[P004, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 3, 72.5, 90.5, 1797002049185]
+2026-12-11T15:14:15.376855798Z FEN1:2> +I[P002, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 6, 85.7, 111.3, 1797002048179]
+2026-12-11T15:14:15.376858757Z FEN1:1> +I[P009, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 2, 87.2, 99.5, 1797002045175]
+2026-12-11T15:14:15.376860382Z FEN1:1> +I[P010, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 3, 74.5, 98.0, 1797002047178]
+2026-12-11T15:14:15.377142007Z FEN1:1> +I[P012, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 1, 100.1, 100.1, 1797002049186]
+2026-12-11T15:14:15.377158340Z FEN1:1> +I[P007, 2026-12-11T15:13:10, 2026-12-11T15:14:10, 1, 80.6, 80.6, 1797002041165]
+2026-12-11T15:14:25.449021761Z FEN1:1> +I[P009, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 6, 90.1, 103.3, 1797002058205]
+2026-12-11T15:14:25.449172303Z FEN1:2> +I[P003, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 7, 81.1, 104.2, 1797002058205]
+2026-12-11T15:14:25.449675095Z FEN1:2> +I[P002, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 10, 89.6, 111.3, 1797002058205]
+2026-12-11T15:14:25.449693053Z FEN1:1> +I[P012, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 6, 85.6, 100.1, 1797002059208]
+2026-12-11T15:14:25.449702928Z FEN1:2> +I[P011, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 5, 89.2, 112.2, 1797002059208]
+2026-12-11T15:14:25.449861303Z FEN1:1> +I[P010, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 5, 80.9, 98.0, 1797002053196]
+2026-12-11T15:14:25.450108595Z FEN1:1> +I[P005, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 6, 78.2, 112.5, 1797002059208]
+2026-12-11T15:14:25.450293845Z FEN1:1> +I[P007, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 4, 99.9, 112.9, 1797002057203]
+2026-12-11T15:14:25.450478595Z FEN1:1> +I[P004, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 4, 69.0, 90.5, 1797002050188]
+2026-12-11T15:14:25.450487636Z FEN1:2> +I[P001, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 6, 77.6, 90.7, 1797002059207]
+2026-12-11T15:14:25.450490636Z FEN1:1> +I[P008, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 5, 86.1, 110.9, 1797002050188]
+2026-12-11T15:14:25.450608511Z FEN1:2> +I[P006, 2026-12-11T15:13:20, 2026-12-11T15:14:20, 5, 85.8, 103.7, 1797002057203]
+2026-12-11T15:14:35.402705169Z FEN1:2> +I[P001, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 8, 78.7, 90.7, 1797002065222]
+2026-12-11T15:14:35.402844585Z FEN1:1> +I[P005, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 7, 75.8, 112.5, 1797002068231]
+2026-12-11T15:14:35.403177585Z FEN1:2> +I[P011, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 10, 97.3, 113.8, 1797002067227]
+2026-12-11T15:14:35.403206085Z FEN1:1> +I[P009, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 9, 91.8, 114.4, 1797002068231]
+2026-12-11T15:14:35.403216377Z FEN1:2> +I[P006, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 10, 88.0, 109.1, 1797002068231]
+2026-12-11T15:14:35.403225919Z FEN1:1> +I[P012, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 10, 88.5, 102.2, 1797002067227]
+2026-12-11T15:14:35.403645294Z FEN1:2> +I[P002, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 15, 92.1, 113.5, 1797002069232]
+2026-12-11T15:14:35.403661002Z FEN1:1> +I[P010, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 9, 82.0, 107.8, 1797002065223]
+2026-12-11T15:14:35.403708835Z FEN1:2> +I[P003, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 10, 84.6, 104.2, 1797002069232]
+2026-12-11T15:14:35.403840835Z FEN1:1> +I[P004, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 8, 82.4, 103.8, 1797002069232]
+2026-12-11T15:14:35.403945585Z FEN1:1> +I[P007, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 7, 97.7, 112.9, 1797002066225]
+2026-12-11T15:14:35.404020419Z FEN1:1> +I[P008, 2026-12-11T15:13:30, 2026-12-11T15:14:30, 7, 83.3, 110.9, 1797002069232]
+2026-12-11T15:14:45.447399923Z FEN1:2> +I[P002, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 16, 90.8, 113.5, 1797002079259]
+2026-12-11T15:14:45.447491257Z FEN1:1> +I[P010, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 13, 82.0, 107.8, 1797002078256]
+2026-12-11T15:14:45.447592423Z FEN1:2> +I[P001, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 11, 78.6, 90.7, 1797002079259]
+2026-12-11T15:14:45.447604923Z FEN1:1> +I[P008, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 12, 78.5, 110.9, 1797002079259]
+2026-12-11T15:14:45.447715257Z FEN1:2> +I[P011, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 15, 93.5, 113.8, 1797002079259]
+2026-12-11T15:14:45.447728798Z FEN1:1> +I[P009, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 12, 88.6, 114.4, 1797002078256]
+2026-12-11T15:14:45.447832590Z FEN1:2> +I[P006, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 13, 84.4, 109.1, 1797002078256]
+2026-12-11T15:14:45.447845382Z FEN1:1> +I[P005, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 10, 80.8, 112.5, 1797002079259]
+2026-12-11T15:14:45.448034340Z FEN1:2> +I[P003, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 14, 82.6, 104.2, 1797002079259]
+2026-12-11T15:14:45.448047715Z FEN1:1> +I[P004, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 10, 81.9, 103.8, 1797002075251]
+2026-12-11T15:14:45.448221757Z FEN1:1> +I[P007, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 9, 92.0, 112.9, 1797002076252]
+2026-12-11T15:14:45.448392715Z FEN1:1> +I[P012, 2026-12-11T15:13:40, 2026-12-11T15:14:40, 13, 89.7, 109.2, 1797002075251]
+2026-12-11T15:14:55.525636636Z FEN1:2> +I[P003, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 22, 84.5, 107.3, 1797002088281]
+2026-12-11T15:14:55.525781470Z FEN1:1> +I[P008, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 16, 82.3, 110.9, 1797002089283]
+2026-12-11T15:14:55.525947886Z FEN1:2> +I[P011, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 17, 94.4, 113.8, 1797002088281]
+2026-12-11T15:14:55.525963386Z FEN1:1> +I[P010, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 20, 87.2, 110.0, 1797002087279]
+2026-12-11T15:14:55.525966386Z FEN1:2> +I[P006, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 17, 88.6, 109.1, 1797002089283]
+2026-12-11T15:14:55.526099386Z FEN1:1> +I[P005, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 13, 84.7, 112.5, 1797002088281]
+2026-12-11T15:14:55.526108678Z FEN1:2> +I[P002, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 17, 89.5, 113.5, 1797002088281]
+2026-12-11T15:14:55.526227136Z FEN1:1> +I[P012, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 16, 90.2, 109.2, 1797002088281]
+2026-12-11T15:14:55.526238636Z FEN1:2> +I[P001, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 13, 77.8, 91.8, 1797002087278]
+2026-12-11T15:14:55.526306928Z FEN1:1> +I[P004, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 12, 78.2, 103.8, 1797002089283]
+2026-12-11T15:14:55.526385470Z FEN1:1> +I[P007, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 14, 88.8, 112.9, 1797002089283]
+2026-12-11T15:14:55.526579720Z FEN1:1> +I[P009, 2026-12-11T15:13:50, 2026-12-11T15:14:50, 15, 89.1, 114.4, 1797002087279]
+2026-12-11T15:15:05.427187127Z FEN1:1> +I[P004, 2026-12-11T15:14, 2026-12-11T15:15, 16, 80.5, 112.9, 1797002098309]
+2026-12-11T15:15:05.427274085Z FEN1:2> +I[P003, 2026-12-11T15:14, 2026-12-11T15:15, 25, 85.1, 107.3, 1797002096300]
+2026-12-11T15:15:05.427333002Z FEN1:1> +I[P010, 2026-12-11T15:14, 2026-12-11T15:15, 24, 87.3, 111.4, 1797002099311]
+2026-12-11T15:15:05.427359377Z FEN1:2> +I[P011, 2026-12-11T15:14, 2026-12-11T15:15, 17, 94.4, 113.8, 1797002088281]
+2026-12-11T15:15:05.427537710Z FEN1:1> +I[P005, 2026-12-11T15:14, 2026-12-11T15:15, 15, 82.8, 112.5, 1797002098309]
+2026-12-11T15:15:05.427546585Z FEN1:2> +I[P006, 2026-12-11T15:14, 2026-12-11T15:15, 19, 88.9, 109.1, 1797002096300]
+2026-12-11T15:15:05.427553544Z FEN1:1> +I[P012, 2026-12-11T15:14, 2026-12-11T15:15, 18, 89.5, 109.2, 1797002098309]
+2026-12-11T15:15:05.427556002Z FEN1:2> +I[P002, 2026-12-11T15:14, 2026-12-11T15:15, 20, 91.1, 113.5, 1797002098309]
+2026-12-11T15:15:05.427688294Z FEN1:1> +I[P008, 2026-12-11T15:14, 2026-12-11T15:15, 19, 83.2, 110.9, 1797002094297]
+2026-12-11T15:15:05.427694627Z FEN1:2> +I[P001, 2026-12-11T15:14, 2026-12-11T15:15, 16, 79.7, 103.5, 1797002097306]
+2026-12-11T15:15:05.427816252Z FEN1:1> +I[P009, 2026-12-11T15:14, 2026-12-11T15:15, 19, 86.5, 114.4, 1797002098309]
+2026-12-11T15:15:05.427893002Z FEN1:1> +I[P007, 2026-12-11T15:14, 2026-12-11T15:15, 17, 86.8, 112.9, 1797002098309]
+2026-12-11T15:15:15.482549465Z FEN1:2> +I[P001, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 18, 80.3, 103.5, 1797002109333]
+2026-12-11T15:15:15.482639673Z FEN1:1> +I[P009, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 18, 86.0, 114.4, 1797002104324]
+2026-12-11T15:15:15.482740423Z FEN1:2> +I[P006, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 19, 90.0, 111.4, 1797002109333]
+2026-12-11T15:15:15.482749340Z FEN1:1> +I[P005, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 14, 79.9, 111.0, 1797002107328]
+2026-12-11T15:15:15.482933673Z FEN1:2> +I[P011, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 17, 95.0, 113.8, 1797002102322]
+2026-12-11T15:15:15.482949007Z FEN1:1> +I[P004, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 17, 86.2, 112.9, 1797002109333]
+2026-12-11T15:15:15.483032090Z FEN1:2> +I[P002, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 18, 92.6, 113.5, 1797002109333]
+2026-12-11T15:15:15.483037923Z FEN1:1> +I[P007, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 20, 85.1, 112.9, 1797002107328]
+2026-12-11T15:15:15.483118257Z FEN1:2> +I[P003, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 24, 84.9, 107.3, 1797002103322]
+2026-12-11T15:15:15.483127340Z FEN1:1> +I[P008, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 17, 84.6, 108.1, 1797002107328]
+2026-12-11T15:15:15.483321548Z FEN1:1> +I[P012, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 20, 89.6, 111.3, 1797002108331]
+2026-12-11T15:15:15.483489882Z FEN1:1> +I[P010, 2026-12-11T15:14:10, 2026-12-11T15:15:10, 24, 88.3, 111.4, 1797002107328]
+2026-12-11T15:15:25.589190678Z FEN1:1> +I[P009, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 18, 87.7, 114.4, 1797002119358]
+2026-12-11T15:15:25.589271636Z FEN1:2> +I[P002, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 15, 93.2, 113.5, 1797002118356]
+2026-12-11T15:15:25.589334803Z FEN1:1> +I[P005, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 14, 83.6, 114.7, 1797002114347]
+2026-12-11T15:15:25.589352053Z FEN1:2> +I[P003, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 24, 85.8, 107.3, 1797002117355]
+2026-12-11T15:15:25.589516136Z FEN1:2> +I[P011, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 16, 94.5, 113.8, 1797002119358]
+2026-12-11T15:15:25.589526261Z FEN1:1> +I[P012, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 17, 90.0, 111.3, 1797002116353]
+2026-12-11T15:15:25.589591303Z FEN1:2> +I[P006, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 20, 87.2, 111.4, 1797002111341]
+2026-12-11T15:15:25.589626761Z FEN1:1> +I[P010, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 26, 88.4, 111.4, 1797002117355]
+2026-12-11T15:15:25.589631345Z FEN1:2> +I[P001, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 17, 79.3, 103.5, 1797002119358]
+2026-12-11T15:15:25.589798220Z FEN1:1> +I[P008, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 18, 85.4, 108.7, 1797002118356]
+2026-12-11T15:15:25.589941511Z FEN1:1> +I[P004, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 20, 85.6, 112.9, 1797002119358]
+2026-12-11T15:15:25.590017511Z FEN1:1> +I[P007, 2026-12-11T15:14:20, 2026-12-11T15:15:20, 19, 82.2, 110.0, 1797002118356]
+2026-12-11T15:15:35.637341419Z FEN1:2> +I[P006, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 20, 84.4, 111.4, 1797002128385]
+2026-12-11T15:15:35.637444877Z FEN1:1> +I[P005, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 20, 86.3, 114.7, 1797002129387]
+2026-12-11T15:15:35.637463877Z FEN1:1> +I[P007, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 20, 81.1, 110.0, 1797002128385]
+2026-12-11T15:15:35.637538210Z FEN1:2> +I[P002, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 14, 89.7, 112.1, 1797002129387]
+2026-12-11T15:15:35.637546544Z FEN1:1> +I[P009, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 17, 88.8, 114.0, 1797002127380]
+2026-12-11T15:15:35.637637002Z FEN1:1> +I[P004, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 20, 81.8, 112.9, 1797002128385]
+2026-12-11T15:15:35.637643960Z FEN1:2> +I[P001, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 18, 78.3, 103.5, 1797002128384]
+2026-12-11T15:15:35.637712752Z FEN1:1> +I[P010, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 27, 87.7, 111.4, 1797002128385]
+2026-12-11T15:15:35.637717752Z FEN1:2> +I[P003, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 23, 85.2, 107.3, 1797002126378]
+2026-12-11T15:15:35.637813169Z FEN1:1> +I[P008, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 21, 82.9, 108.7, 1797002129387]
+2026-12-11T15:15:35.637873169Z FEN1:2> +I[P011, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 15, 92.5, 112.3, 1797002128385]
+2026-12-11T15:15:35.638055710Z FEN1:1> +I[P012, 2026-12-11T15:14:30, 2026-12-11T15:15:30, 16, 88.7, 111.3, 1797002128385]
+2026-12-11T15:15:45.673868215Z FEN1:2> +I[P003, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 22, 85.8, 107.3, 1797002139418]
+2026-12-11T15:15:45.673959673Z FEN1:1> +I[P008, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 18, 84.6, 108.7, 1797002137411]
+2026-12-11T15:15:45.674198965Z FEN1:2> +I[P006, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 22, 87.7, 111.4, 1797002139418]
+2026-12-11T15:15:45.674214507Z FEN1:1> +I[P009, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 20, 91.5, 114.0, 1797002139418]
+2026-12-11T15:15:45.674217923Z FEN1:2> +I[P002, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 17, 86.7, 112.1, 1797002137411]
+2026-12-11T15:15:45.674223840Z FEN1:1> +I[P007, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 21, 82.9, 110.1, 1797002139418]
+2026-12-11T15:15:45.674399673Z FEN1:2> +I[P011, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 14, 93.2, 112.3, 1797002139418]
+2026-12-11T15:15:45.674409882Z FEN1:1> +I[P004, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 20, 80.0, 112.9, 1797002132397]
+2026-12-11T15:15:45.674515090Z FEN1:2> +I[P001, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 17, 77.4, 103.5, 1797002137411]
+2026-12-11T15:15:45.674525465Z FEN1:1> +I[P010, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 25, 86.3, 111.4, 1797002139418]
+2026-12-11T15:15:45.674686298Z FEN1:1> +I[P005, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 22, 81.9, 114.7, 1797002138413]
+2026-12-11T15:15:45.674805257Z FEN1:1> +I[P012, 2026-12-11T15:14:40, 2026-12-11T15:15:40, 16, 82.7, 111.3, 1797002138414]
+2026-12-11T15:15:55.587127845Z FEN1:1> +I[P005, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 19, 79.4, 114.7, 1797002138413]
+2026-12-11T15:15:55.587186511Z FEN1:2> +I[P002, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 21, 89.4, 112.1, 1797002149444]
+2026-12-11T15:15:55.587417386Z FEN1:2> +I[P011, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 14, 87.1, 112.3, 1797002144433]
+2026-12-11T15:15:55.587435595Z FEN1:1> +I[P004, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 25, 83.0, 112.9, 1797002149444]
+2026-12-11T15:15:55.587444720Z FEN1:2> +I[P003, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 15, 84.0, 105.7, 1797002143430]
+2026-12-11T15:15:55.587454345Z FEN1:1> +I[P009, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 18, 92.0, 112.1, 1797002143430]
+2026-12-11T15:15:55.587461678Z FEN1:1> +I[P008, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 17, 82.7, 108.7, 1797002146436]
+2026-12-11T15:15:55.587621970Z FEN1:2> +I[P001, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 20, 80.2, 104.2, 1797002147438]
+2026-12-11T15:15:55.587631345Z FEN1:1> +I[P010, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 23, 80.1, 111.4, 1797002149445]
+2026-12-11T15:15:55.587727178Z FEN1:2> +I[P006, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 20, 84.3, 111.4, 1797002147439]
+2026-12-11T15:15:55.587735345Z FEN1:1> +I[P007, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 18, 84.7, 112.0, 1797002149445]
+2026-12-11T15:15:55.587799386Z FEN1:1> +I[P012, 2026-12-11T15:14:50, 2026-12-11T15:15:50, 17, 80.0, 111.3, 1797002147439]
+2026-12-11T15:16:05.755048377Z FEN1:1> +I[P008, 2026-12-11T15:15, 2026-12-11T15:16, 15, 83.6, 113.3, 1797002157465]
+2026-12-11T15:16:05.755186044Z FEN1:2> +I[P003, 2026-12-11T15:15, 2026-12-11T15:16, 16, 83.8, 105.9, 1797002159469]
+2026-12-11T15:16:05.755461794Z FEN1:1> +I[P007, 2026-12-11T15:15, 2026-12-11T15:16, 18, 85.5, 112.0, 1797002158467]
+2026-12-11T15:16:05.755492502Z FEN1:2> +I[P002, 2026-12-11T15:15, 2026-12-11T15:16, 21, 88.2, 112.1, 1797002157464]
+2026-12-11T15:16:05.755519627Z FEN1:1> +I[P010, 2026-12-11T15:15, 2026-12-11T15:16, 23, 78.3, 108.6, 1797002155460]
+2026-12-11T15:16:05.755525335Z FEN1:2> +I[P006, 2026-12-11T15:15, 2026-12-11T15:16, 20, 83.9, 111.4, 1797002155460]
+2026-12-11T15:16:05.755832877Z FEN1:1> +I[P005, 2026-12-11T15:15, 2026-12-11T15:16, 22, 77.8, 114.7, 1797002157464]
+2026-12-11T15:16:05.756189085Z FEN1:2> +I[P011, 2026-12-11T15:15, 2026-12-11T15:16, 16, 89.7, 113.8, 1797002158467]
+2026-12-11T15:16:05.756212294Z FEN1:1> +I[P004, 2026-12-11T15:15, 2026-12-11T15:16, 23, 82.5, 111.8, 1797002152452]
+2026-12-11T15:16:05.756424335Z FEN1:1> +I[P009, 2026-12-11T15:15, 2026-12-11T15:16, 15, 95.3, 112.1, 1797002158467]
+2026-12-11T15:16:05.756435127Z FEN1:1> +I[P012, 2026-12-11T15:15, 2026-12-11T15:16, 15, 79.5, 111.3, 1797002147439]
+2026-12-11T15:16:05.758068127Z FEN1:2> +I[P001, 2026-12-11T15:15, 2026-12-11T15:16, 19, 82.0, 111.9, 1797002158466]
+2026-12-11T15:16:15.633606048Z FEN1:1> +I[P010, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 22, 80.5, 111.5, 1797002163475]
+2026-12-11T15:16:15.633678923Z FEN1:2> +I[P003, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 18, 83.7, 105.9, 1797002168490]
+2026-12-11T15:16:15.633696882Z FEN1:1> +I[P007, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 17, 90.4, 112.0, 1797002168490]
+2026-12-11T15:16:15.633842382Z FEN1:2> +I[P002, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 19, 88.0, 113.8, 1797002166485]
+2026-12-11T15:16:15.633852048Z FEN1:1> +I[P008, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 15, 81.4, 113.3, 1797002164479]
+2026-12-11T15:16:15.633854132Z FEN1:2> +I[P006, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 19, 84.4, 113.6, 1797002167488]
+2026-12-11T15:16:15.634008423Z FEN1:1> +I[P009, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 17, 90.8, 112.1, 1797002166486]
+2026-12-11T15:16:15.634019673Z FEN1:2> +I[P011, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 21, 87.1, 113.8, 1797002168490]
+2026-12-11T15:16:15.634022215Z FEN1:1> +I[P012, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 16, 78.7, 111.3, 1797002168490]
+2026-12-11T15:16:15.634140382Z FEN1:2> +I[P001, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 21, 86.5, 115.0, 1797002168489]
+2026-12-11T15:16:15.634147382Z FEN1:1> +I[P004, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 21, 78.5, 111.4, 1797002161472]
+2026-12-11T15:16:15.634191382Z FEN1:1> +I[P005, 2026-12-11T15:15:10, 2026-12-11T15:16:10, 21, 79.5, 114.7, 1797002168490]
+2026-12-11T15:16:25.683189178Z FEN1:1> +I[P005, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 25, 79.9, 112.6, 1797002178515]
+2026-12-11T15:16:25.683271970Z FEN1:2> +I[P011, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 20, 88.0, 113.8, 1797002175507]
+2026-12-11T15:16:25.683276803Z FEN1:1> +I[P004, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 19, 78.9, 111.4, 1797002173503]
+2026-12-11T15:16:25.683298053Z FEN1:2> +I[P006, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 22, 84.6, 113.6, 1797002179517]
+2026-12-11T15:16:25.683309887Z FEN1:1> +I[P007, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 17, 89.5, 112.0, 1797002176510]
+2026-12-11T15:16:25.683387095Z FEN1:2> +I[P003, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 14, 84.5, 111.2, 1797002172501]
+2026-12-11T15:16:25.683394012Z FEN1:1> +I[P008, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 18, 78.1, 113.3, 1797002178515]
+2026-12-11T15:16:25.683678137Z FEN1:2> +I[P001, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 20, 86.2, 115.0, 1797002178515]
+2026-12-11T15:16:25.683697137Z FEN1:2> +I[P002, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 22, 84.8, 113.8, 1797002177512]
+2026-12-11T15:16:25.683702262Z FEN1:1> +I[P010, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 21, 77.5, 111.5, 1797002176510]
+2026-12-11T15:16:25.683704428Z FEN1:1> +I[P009, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 18, 85.1, 112.1, 1797002179517]
+2026-12-11T15:16:25.683706303Z FEN1:1> +I[P012, 2026-12-11T15:15:20, 2026-12-11T15:16:20, 17, 83.8, 115.0, 1797002177513]
+2026-12-11T15:16:35.776779794Z FEN1:2> +I[P002, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 22, 83.5, 113.8, 1797002189542]
+2026-12-11T15:16:35.776855502Z FEN1:1> +I[P010, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 21, 82.2, 113.1, 1797002189542]
+2026-12-11T15:16:35.776863710Z FEN1:2> +I[P011, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 19, 86.9, 113.8, 1797002187534]
+2026-12-11T15:16:35.777009044Z FEN1:1> +I[P009, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 21, 82.1, 111.4, 1797002188540]
+2026-12-11T15:16:35.777028502Z FEN1:1> +I[P007, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 16, 90.2, 113.5, 1797002188540]
+2026-12-11T15:16:35.777032544Z FEN1:2> +I[P003, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 16, 82.2, 111.2, 1797002189542]
+2026-12-11T15:16:35.777045210Z FEN1:1> +I[P005, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 19, 77.1, 112.6, 1797002187534]
+2026-12-11T15:16:35.777149669Z FEN1:2> +I[P001, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 19, 88.1, 115.0, 1797002181521]
+2026-12-11T15:16:35.777161419Z FEN1:1> +I[P012, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 17, 84.2, 115.0, 1797002189542]
+2026-12-11T15:16:35.777342335Z FEN1:1> +I[P004, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 17, 78.5, 111.4, 1797002184530]
+2026-12-11T15:16:35.777355710Z FEN1:2> +I[P006, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 23, 83.9, 113.6, 1797002187534]
+2026-12-11T15:16:35.777359627Z FEN1:1> +I[P008, 2026-12-11T15:15:30, 2026-12-11T15:16:30, 15, 81.1, 113.3, 1797002187534]
+2026-12-11T15:16:45.665024298Z FEN1:2> +I[P002, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 19, 85.1, 113.8, 1797002190544]
+2026-12-11T15:16:45.665151548Z FEN1:1> +I[P012, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 18, 85.4, 115.0, 1797002195552]
+2026-12-11T15:16:45.665363007Z FEN1:1> +I[P007, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 17, 87.9, 113.5, 1797002197554]
+2026-12-11T15:16:45.665373715Z FEN1:2> +I[P011, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 17, 85.5, 113.8, 1797002199558]
+2026-12-11T15:16:45.665411132Z FEN1:1> +I[P004, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 18, 82.0, 111.4, 1797002198557]
+2026-12-11T15:16:45.665413715Z FEN1:2> +I[P001, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 20, 89.6, 115.0, 1797002197554]
+2026-12-11T15:16:45.665415757Z FEN1:1> +I[P009, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 18, 79.5, 109.7, 1797002198557]
+2026-12-11T15:16:45.665546090Z FEN1:2> +I[P003, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 32, 109.7, 142.0, 1797002199592]
+2026-12-11T15:16:45.665555132Z FEN1:2> +I[P006, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 22, 82.2, 113.6, 1797002196553]
+2026-12-11T15:16:45.666885507Z FEN1:1> +I[P005, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 17, 79.5, 112.6, 1797002196553]
+2026-12-11T15:16:45.667035465Z FEN1:1> +I[P008, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 16, 79.1, 113.3, 1797002199558]
+2026-12-11T15:16:45.667044548Z FEN1:1> +I[P010, 2026-12-11T15:15:40, 2026-12-11T15:16:40, 21, 82.9, 113.1, 1797002194550]
+2026-12-11T15:16:55.745441428Z FEN1:1> +I[P005, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 24, 80.3, 112.6, 1797002209587]
+2026-12-11T15:16:55.745506845Z FEN1:2> +I[P002, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 19, 81.2, 113.8, 1797002209587]
+2026-12-11T15:16:55.745597720Z FEN1:2> +I[P006, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 24, 83.8, 113.6, 1797002209587]
+2026-12-11T15:16:55.745605678Z FEN1:1> +I[P004, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 14, 83.5, 114.2, 1797002209587]
+2026-12-11T15:16:55.745689303Z FEN1:2> +I[P001, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 19, 88.3, 115.0, 1797002206577]
+2026-12-11T15:16:55.745699428Z FEN1:1> +I[P008, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 15, 79.1, 113.3, 1797002209587]
+2026-12-11T15:16:55.745795803Z FEN1:1> +I[P009, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 19, 76.9, 109.7, 1797002206578]
+2026-12-11T15:16:55.745801220Z FEN1:2> +I[P003, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 52, 119.8, 142.0, 1797002209682]
+2026-12-11T15:16:55.745803053Z FEN1:2> +I[P011, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 19, 85.0, 113.8, 1797002208584]
+2026-12-11T15:16:55.745879303Z FEN1:1> +I[P010, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 18, 86.0, 113.1, 1797002204573]
+2026-12-11T15:16:55.745887428Z FEN1:1> +I[P007, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 16, 87.8, 113.5, 1797002200564]
+2026-12-11T15:16:55.745958053Z FEN1:1> +I[P012, 2026-12-11T15:15:50, 2026-12-11T15:16:50, 16, 87.0, 115.0, 1797002209587]
+2026-12-11T15:17:05.833691169Z FEN1:1> +I[P010, 2026-12-11T15:16, 2026-12-11T15:17, 17, 86.0, 113.1, 1797002218609]
+2026-12-11T15:17:05.833990210Z FEN1:2> +I[P002, 2026-12-11T15:16, 2026-12-11T15:17, 18, 81.3, 113.8, 1797002211591]
+2026-12-11T15:17:05.834103544Z FEN1:1> +I[P007, 2026-12-11T15:16, 2026-12-11T15:17, 15, 84.8, 113.5, 1797002211591]
+2026-12-11T15:17:05.834109960Z FEN1:2> +I[P011, 2026-12-11T15:16, 2026-12-11T15:17, 20, 83.4, 113.6, 1797002219611]
+2026-12-11T15:17:05.834112169Z FEN1:1> +I[P004, 2026-12-11T15:16, 2026-12-11T15:17, 16, 84.5, 114.2, 1797002216602]
+2026-12-11T15:17:05.834114002Z FEN1:1> +I[P008, 2026-12-11T15:16, 2026-12-11T15:17, 16, 75.6, 110.9, 1797002214599]
+2026-12-11T15:17:05.834115960Z FEN1:1> +I[P005, 2026-12-11T15:16, 2026-12-11T15:17, 23, 84.6, 112.6, 1797002218609]
+2026-12-11T15:17:05.834117919Z FEN1:2> +I[P001, 2026-12-11T15:16, 2026-12-11T15:17, 21, 84.8, 115.0, 1797002219611]
+2026-12-11T15:17:05.834119669Z FEN1:2> +I[P003, 2026-12-11T15:16, 2026-12-11T15:17, 71, 125.5, 144.7, 1797002219772]
+2026-12-11T15:17:05.834121502Z FEN1:2> +I[P006, 2026-12-11T15:16, 2026-12-11T15:17, 25, 81.9, 113.6, 1797002218609]
+2026-12-11T15:17:05.834143710Z FEN1:1> +I[P012, 2026-12-11T15:16, 2026-12-11T15:17, 20, 85.4, 115.0, 1797002218610]
+2026-12-11T15:17:05.834145460Z FEN1:1> +I[P009, 2026-12-11T15:16, 2026-12-11T15:17, 18, 76.6, 109.7, 1797002206578]
+2026-12-11T15:17:15.903278340Z FEN1:1> +I[P007, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 18, 83.3, 113.5, 1797002229638]
+2026-12-11T15:17:15.903387882Z FEN1:2> +I[P003, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 92, 127.3, 144.7, 1797002229854]
+2026-12-11T15:17:15.903685340Z FEN1:1> +I[P005, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 26, 85.4, 110.5, 1797002229638]
+2026-12-11T15:17:15.903719132Z FEN1:2> +I[P002, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 18, 80.0, 105.2, 1797002228637]
+2026-12-11T15:17:15.903876090Z FEN1:1> +I[P012, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 17, 84.7, 115.0, 1797002222617]
+2026-12-11T15:17:15.903889007Z FEN1:2> +I[P011, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 15, 86.1, 113.6, 1797002223620]
+2026-12-11T15:17:15.903892757Z FEN1:1> +I[P010, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 17, 82.8, 113.1, 1797002225622]
+2026-12-11T15:17:15.903895632Z FEN1:2> +I[P006, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 25, 80.5, 109.9, 1797002228637]
+2026-12-11T15:17:15.903968757Z FEN1:2> +I[P001, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 17, 78.6, 114.4, 1797002225622]
+2026-12-11T15:17:15.903977215Z FEN1:1> +I[P004, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 18, 80.6, 114.2, 1797002226626]
+2026-12-11T15:17:15.904051840Z FEN1:1> +I[P009, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 17, 79.1, 109.7, 1797002223620]
+2026-12-11T15:17:15.904121132Z FEN1:1> +I[P008, 2026-12-11T15:16:10, 2026-12-11T15:17:10, 15, 76.6, 110.9, 1797002228637]
+2026-12-11T15:17:25.888527012Z FEN1:2> +I[P003, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 111, 129.1, 144.7, 1797002239928]
+2026-12-11T15:17:25.888625012Z FEN1:1> +I[P009, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 12, 80.0, 109.7, 1797002223620]
+2026-12-11T15:17:25.888793553Z FEN1:2> +I[P011, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 15, 85.4, 114.2, 1797002237658]
+2026-12-11T15:17:25.888862845Z FEN1:1> +I[P005, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 23, 87.3, 110.5, 1797002236656]
+2026-12-11T15:17:25.889039512Z FEN1:2> +I[P002, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 15, 80.5, 105.2, 1797002234649]
+2026-12-11T15:17:25.889050178Z FEN1:1> +I[P012, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 20, 88.5, 114.9, 1797002238663]
+2026-12-11T15:17:25.889054137Z FEN1:2> +I[P006, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 24, 81.5, 109.9, 1797002238663]
+2026-12-11T15:17:25.889148262Z FEN1:1> +I[P010, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 16, 86.0, 113.1, 1797002237658]
+2026-12-11T15:17:25.889327053Z FEN1:2> +I[P001, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 18, 79.4, 114.4, 1797002238663]
+2026-12-11T15:17:25.889344178Z FEN1:1> +I[P007, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 18, 84.1, 113.5, 1797002237658]
+2026-12-11T15:17:25.889481595Z FEN1:1> +I[P008, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 13, 76.0, 101.3, 1797002237658]
+2026-12-11T15:17:25.889491178Z FEN1:1> +I[P004, 2026-12-11T15:16:20, 2026-12-11T15:17:20, 21, 82.7, 114.2, 1797002238663]
+2026-12-11T15:17:35.927829710Z FEN1:2> +I[P002, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 16, 82.1, 105.2, 1797002249702]
+2026-12-11T15:17:35.927989627Z FEN1:1> +I[P008, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 13, 73.5, 95.6, 1797002244684]
+2026-12-11T15:17:35.927997627Z FEN1:1> +I[P009, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 8, 77.6, 88.9, 1797002242680]
+2026-12-11T15:17:35.927999669Z FEN1:1> +I[P005, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 25, 88.3, 110.5, 1797002248696]
+2026-12-11T15:17:35.928001502Z FEN1:2> +I[P006, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 23, 84.6, 111.9, 1797002245685]
+2026-12-11T15:17:35.928003085Z FEN1:1> +I[P012, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 23, 90.3, 114.9, 1797002249702]
+2026-12-11T15:17:35.928018085Z FEN1:1> +I[P007, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 19, 81.9, 110.8, 1797002246687]
+2026-12-11T15:17:35.928020210Z FEN1:2> +I[P011, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 16, 81.5, 114.2, 1797002249702]
+2026-12-11T15:17:35.928021752Z FEN1:2> +I[P001, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 19, 78.0, 114.4, 1797002249702]
+2026-12-11T15:17:35.928023294Z FEN1:2> +I[P003, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 131, 130.6, 144.7, 1797002249494]
+2026-12-11T15:17:35.928104710Z FEN1:1> +I[P004, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 20, 85.0, 114.2, 1797002242679]
+2026-12-11T15:17:35.928166752Z FEN1:1> +I[P010, 2026-12-11T15:16:30, 2026-12-11T15:17:30, 12, 77.9, 105.5, 1797002249702]
+2026-12-11T15:17:45.997320049Z FEN1:2> +I[P001, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 18, 79.4, 107.7, 1797002256725]
+2026-12-11T15:17:45.997540549Z FEN1:1> +I[P007, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 20, 86.0, 110.8, 1797002257728]
+2026-12-11T15:17:45.997879840Z FEN1:2> +I[P002, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 16, 84.0, 105.2, 1797002250705]
+2026-12-11T15:17:45.997905840Z FEN1:1> +I[P005, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 27, 86.3, 110.5, 1797002259733]
+2026-12-11T15:17:45.998016757Z FEN1:2> +I[P006, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 22, 85.0, 111.9, 1797002257728]
+2026-12-11T15:17:45.998026132Z FEN1:1> +I[P012, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 21, 95.9, 114.9, 1797002258732]
+2026-12-11T15:17:45.998225465Z FEN1:2> +I[P011, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 17, 81.9, 114.2, 1797002258732]
+2026-12-11T15:17:45.998237340Z FEN1:1> +I[P010, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 12, 80.6, 105.5, 1797002258732]
+2026-12-11T15:17:45.998403090Z FEN1:2> +I[P003, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 135, 130.6, 144.7, 1797002259572]
+2026-12-11T15:17:45.998410924Z FEN1:1> +I[P008, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 14, 80.6, 106.2, 1797002255720]
+2026-12-11T15:17:45.998687424Z FEN1:1> +I[P004, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 20, 85.4, 114.2, 1797002258732]
+2026-12-11T15:17:45.998781465Z FEN1:1> +I[P009, 2026-12-11T15:16:40, 2026-12-11T15:17:40, 9, 82.0, 109.8, 1797002259733]
+2026-12-11T15:17:56.040859720Z FEN1:2> +I[P002, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 18, 86.8, 113.3, 1797002269756]
+2026-12-11T15:17:56.040976387Z FEN1:1> +I[P012, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 24, 95.0, 114.9, 1797002269756]
+2026-12-11T15:17:56.042200553Z FEN1:2> +I[P011, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 18, 85.1, 114.2, 1797002269756]
+2026-12-11T15:17:56.042374720Z FEN1:1> +I[P005, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 22, 85.7, 110.5, 1797002269756]
+2026-12-11T15:17:56.042387012Z FEN1:2> +I[P001, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 18, 84.4, 112.4, 1797002269755]
+2026-12-11T15:17:56.042490720Z FEN1:2> +I[P003, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 138, 129.6, 144.7, 1797002269756]
+2026-12-11T15:17:56.042650178Z FEN1:2> +I[P006, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 18, 83.3, 111.9, 1797002257728]
+2026-12-11T15:17:56.043108053Z FEN1:1> +I[P004, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 19, 83.7, 112.6, 1797002266748]
+2026-12-11T15:17:56.043230345Z FEN1:1> +I[P007, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 23, 85.8, 110.8, 1797002267751]
+2026-12-11T15:17:56.043234678Z FEN1:1> +I[P008, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 12, 79.0, 106.2, 1797002255720]
+2026-12-11T15:17:56.043315512Z FEN1:1> +I[P009, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 11, 86.8, 109.8, 1797002267752]
+2026-12-11T15:17:56.043387678Z FEN1:1> +I[P010, 2026-12-11T15:16:50, 2026-12-11T15:17:50, 15, 76.2, 105.5, 1797002269756]
+2026-12-11T15:18:05.910145460Z FEN1:1> +I[P007, 2026-12-11T15:17, 2026-12-11T15:18, 23, 86.3, 110.8, 1797002275768]
+2026-12-11T15:18:05.910249210Z FEN1:2> +I[P003, 2026-12-11T15:17, 2026-12-11T15:18, 136, 129.9, 142.9, 1797002279729]
+2026-12-11T15:18:05.910255710Z FEN1:1> +I[P005, 2026-12-11T15:17, 2026-12-11T15:18, 20, 84.6, 111.7, 1797002278774]
+2026-12-11T15:18:05.910257502Z FEN1:1> +I[P010, 2026-12-11T15:17, 2026-12-11T15:18, 15, 78.5, 113.5, 1797002276771]
+2026-12-11T15:18:05.910263127Z FEN1:1> +I[P012, 2026-12-11T15:17, 2026-12-11T15:18, 24, 95.6, 114.9, 1797002278774]
+2026-12-11T15:18:05.910355919Z FEN1:1> +I[P004, 2026-12-11T15:17, 2026-12-11T15:18, 17, 81.9, 112.6, 1797002273764]
+2026-12-11T15:18:05.910369835Z FEN1:1> +I[P009, 2026-12-11T15:17, 2026-12-11T15:18, 13, 86.0, 109.8, 1797002277772]
+2026-12-11T15:18:05.910456210Z FEN1:1> +I[P008, 2026-12-11T15:17, 2026-12-11T15:18, 15, 85.4, 110.8, 1797002277772]
+2026-12-11T15:18:05.910465169Z FEN1:2> +I[P011, 2026-12-11T15:17, 2026-12-11T15:18, 20, 85.9, 114.2, 1797002277772]
+2026-12-11T15:18:05.910496710Z FEN1:2> +I[P006, 2026-12-11T15:17, 2026-12-11T15:18, 17, 88.0, 111.9, 1797002278774]
+2026-12-11T15:18:05.910744794Z FEN1:2> +I[P002, 2026-12-11T15:17, 2026-12-11T15:18, 16, 85.3, 113.3, 1797002269756]
+2026-12-11T15:18:05.910884585Z FEN1:2> +I[P001, 2026-12-11T15:17, 2026-12-11T15:18, 15, 87.2, 112.4, 1797002278773]
+2026-12-11T15:18:16.111295257Z FEN1:2> +I[P006, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 16, 89.3, 114.7, 1797002282783]
+2026-12-11T15:18:16.111584799Z FEN1:1> +I[P009, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 14, 86.4, 109.8, 1797002289806]
+2026-12-11T15:18:16.111836799Z FEN1:2> +I[P002, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 18, 90.9, 114.9, 1797002286792]
+2026-12-11T15:18:16.111843382Z FEN1:1> +I[P010, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 16, 78.9, 113.5, 1797002286792]
+2026-12-11T15:18:16.111845715Z FEN1:2> +I[P001, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 16, 90.5, 112.4, 1797002287799]
+2026-12-11T15:18:16.112026715Z FEN1:1> +I[P007, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 19, 85.5, 110.8, 1797002286792]
+2026-12-11T15:18:16.112072132Z FEN1:2> +I[P003, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 120, 130.1, 142.9, 1797002287799]
+2026-12-11T15:18:16.112087465Z FEN1:1> +I[P004, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 20, 89.7, 112.6, 1797002288802]
+2026-12-11T15:18:16.112090257Z FEN1:2> +I[P011, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 24, 85.0, 114.2, 1797002288802]
+2026-12-11T15:18:16.112221965Z FEN1:1> +I[P012, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 25, 94.6, 114.9, 1797002284788]
+2026-12-11T15:18:16.112228382Z FEN1:1> +I[P005, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 17, 84.6, 111.7, 1797002287799]
+2026-12-11T15:18:16.112321340Z FEN1:1> +I[P008, 2026-12-11T15:17:10, 2026-12-11T15:18:10, 15, 82.8, 110.8, 1797002285789]

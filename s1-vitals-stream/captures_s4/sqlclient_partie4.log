@@ -1,0 +1,96 @@
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/flink-data/00_sans_idle.sql
+Dec 11, 2026 2:16:52 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_FEN0 (patient_id STRING, window_start TIMESTAMP(3), window_end TIMESTAMP(3),
+>   nb_releves BIGINT, hr_moyen DOUBLE, hr_max DOUBLE, dernier_event_ms BIGINT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'FEN0')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_FEN0 SELECT patient_id, CAST(window_start AS TIMESTAMP(3)), CAST(window_end AS TIMESTAMP(3)),
+>   nb_releves, hr_moyen, hr_max, dernier_event_ms FROM ( SELECT     patient_id,     window_start,     window_end,     COUNT(*)                  AS nb_releves,     ROUND(AVG(`value`), 1)    AS hr_moyen,     MAX(`value`)              AS hr_max,     MAX(event_time)           AS dernier_event_ms FROM TABLE(     HOP(         TABLE vitals_src,         DESCRIPTOR(event_ts),                  INTERVAL '10' SECONDS,                 INTERVAL '60' SECONDS              ) ) WHERE vital_type = 'HR' GROUP BY patient_id, window_start, window_end)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 1206332b43da72aa8d4cc3a717f2a55a
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 2:20:02 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_FEN1 (patient_id STRING, window_start TIMESTAMP(3), window_end TIMESTAMP(3),
+>   nb_releves BIGINT, hr_moyen DOUBLE, hr_max DOUBLE, dernier_event_ms BIGINT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'FEN1')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_FEN1 SELECT patient_id, CAST(window_start AS TIMESTAMP(3)), CAST(window_end AS TIMESTAMP(3)),
+>   nb_releves, hr_moyen, hr_max, dernier_event_ms FROM ( SELECT     patient_id,     window_start,     window_end,     COUNT(*)                  AS nb_releves,     ROUND(AVG(`value`), 1)    AS hr_moyen,     MAX(`value`)              AS hr_max,     MAX(event_time)           AS dernier_event_ms FROM TABLE(     HOP(         TABLE vitals_src,         DESCRIPTOR(event_ts),                  INTERVAL '10' SECONDS,                 INTERVAL '60' SECONDS              ) ) WHERE vital_type = 'HR' GROUP BY patient_id, window_start, window_end)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 60aa65b78d01e0bb58dc0c4e6894c0f3
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/flink-data/00_sans_idle.sql
+Dec 11, 2026 2:34:08 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_FEN0 (patient_id STRING, window_start TIMESTAMP(3), window_end TIMESTAMP(3),
+>   nb_releves BIGINT, hr_moyen DOUBLE, hr_max DOUBLE, dernier_event_ms BIGINT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'FEN0')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_FEN0 SELECT patient_id, CAST(window_start AS TIMESTAMP(3)), CAST(window_end AS TIMESTAMP(3)),
+>   nb_releves, hr_moyen, hr_max, dernier_event_ms FROM ( SELECT     patient_id,     window_start,     window_end,     COUNT(*)                  AS nb_releves,     ROUND(AVG(`value`), 1)    AS hr_moyen,     MAX(`value`)              AS hr_max,     MAX(event_time)           AS dernier_event_ms FROM TABLE(     HOP(         TABLE vitals_src,         DESCRIPTOR(event_ts),                  INTERVAL '10' SECONDS,                 INTERVAL '60' SECONDS              ) ) WHERE vital_type = 'HR' GROUP BY patient_id, window_start, window_end)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: a8d5054a402b60fe078068e035e75cc6
+
+
+Flink SQL> 
+Shutting down the session...
+done.
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Successfully initialized from sql script: file:/opt/sql/00_tables.sql
+Dec 11, 2026 2:37:19 PM org.jline.utils.Log logr
+WARNING: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+[34;1m[INFO] Executing SQL from file.[0m
+
+Command history file path: /root/.flink-sql-history
+Flink SQL> CREATE TEMPORARY TABLE dbg_FEN1 (patient_id STRING, window_start TIMESTAMP(3), window_end TIMESTAMP(3),
+>   nb_releves BIGINT, hr_moyen DOUBLE, hr_max DOUBLE, dernier_event_ms BIGINT)
+>   WITH ('connector' = 'print', 'print-identifier' = 'FEN1')[34;1m[INFO] Execute statement succeeded.[0m
+
+Flink SQL> INSERT INTO dbg_FEN1 SELECT patient_id, CAST(window_start AS TIMESTAMP(3)), CAST(window_end AS TIMESTAMP(3)),
+>   nb_releves, hr_moyen, hr_max, dernier_event_ms FROM ( SELECT     patient_id,     window_start,     window_end,     COUNT(*)                  AS nb_releves,     ROUND(AVG(`value`), 1)    AS hr_moyen,     MAX(`value`)              AS hr_max,     MAX(event_time)           AS dernier_event_ms FROM TABLE(     HOP(         TABLE vitals_src,         DESCRIPTOR(event_ts),                  INTERVAL '10' SECONDS,                 INTERVAL '60' SECONDS              ) ) WHERE vital_type = 'HR' GROUP BY patient_id, window_start, window_end)[34;1m[INFO] Submitting SQL update statement to the cluster...[0m
+[34;1m[INFO] SQL update statement has been successfully submitted to the cluster:[0m
+Job ID: 0218f14f3773588c94722a09baabe8cf
+
+
+Flink SQL> 
+Shutting down the session...
+done.

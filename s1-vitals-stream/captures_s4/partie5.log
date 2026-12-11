@@ -1,0 +1,32 @@
+
+================ 5.1 Topic de sortie (16:18:27)
+Topic: vitals-alerts	TopicId: 8tntafrMT--B7sNKqBjTSA	PartitionCount: 3	ReplicationFactor: 1	Configs: 
+	Topic: vitals-alerts	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+
+================ 5.3 Job d'alerte en mode detache (16:18:29)
+JobID du job d'alerte : 3ab1a53c3333d4fcb779dd7aa0f272c0
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+WARNING: Unknown module: jdk.compiler specified to --add-exports
+Waiting for response...
+------------------ Running/Restarting Jobs -------------------
+11.12.2026 15:18:34 : 3ab1a53c3333d4fcb779dd7aa0f272c0 : insert-into_default_catalog.default_database.vitals_alerts (RUNNING)
+--------------------------------------------------------------
+No scheduled jobs.
+taskmanagers=1 slots-total=4 slots-available=2 jobs-running=1
+
+================ 5.4 Alertes pendant un episode de 120 s (16:18:48)
+t0_ms=1797002334015 patient=P003 cible=136.0 bpm durée=120.0s période=0.5s retard=0ms
+envoyés=239 non_livrés=0 t0_ms=1797002334015
+CreateTime:1797002346298	Partition:0	P003	{"patient_id":"P003","window_start":"2026-12-11T15:18:00","window_end":"2026-12-11T15:19:00","vital_type":"HR","hr_moyen":117.4,"hr_max":142.4,"nb_releves":20,"dernier_event_ms":1797002339578,"severite":"ALERTE","emitted_at":"2026-12-11T15:19:06.232Z"}
+CreateTime:1797002356246	Partition:0	P003	{"patient_id":"P003","window_start":"2026-12-11T15:18:10","window_end":"2026-12-11T15:19:10","vital_type":"HR","hr_moyen":123.5,"hr_max":142.4,"nb_releves":43,"dernier_event_ms":1797002349951,"severite":"ALERTE","emitted_at":"2026-12-11T15:19:16.239Z"}
+CreateTime:1797002366279	Partition:0	P003	{"patient_id":"P003","window_start":"2026-12-11T15:18:20","window_end":"2026-12-11T15:19:20","vital_type":"HR","hr_moyen":125.4,"hr_max":142.4,"nb_releves":65,"dernier_event_ms":1797002359720,"severite":"ALERTE","emitted_at":"2026-12-11T15:19:26.277Z"}
+alertes=14
+clé -> partitions : {'P003': [0]}
+sévérités : {'ALERTE': 14}
+exemple : P003 {"patient_id": "P003", "window_start": "2026-12-11T15:18:00", "window_end": "2026-12-11T15:19:00", "vital_type": "HR", "hr_moyen": 117.4, "hr_max": 142.4, "nb_releves": 20, "dernier_event_ms": 1797002339578, "severite": "ALERTE", "emitted_at": "2026-12-11T15:19:06.232Z"}
+alertes P003 = 14
+  alerte n°1 : CreateTime=1797002346298 dernier_event_ms=1797002339578 traitement=6720 ms hr_moyen=117.4 nb=20 sev=ALERTE fenêtre=2026-12-11T15:18:00->2026-12-11T15:19:00
+  alerte n°10 : CreateTime=1797002435340 dernier_event_ms=1797002429766 traitement=5574 ms hr_moyen=127.9 nb=140 sev=ALERTE fenêtre=2026-12-11T15:19:30->2026-12-11T15:20:30

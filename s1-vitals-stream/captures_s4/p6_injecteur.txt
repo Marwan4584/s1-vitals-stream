@@ -1,0 +1,2 @@
+t0_ms=1797002491482 patient=P003 cible=138.0 bpm durée=120.0s période=0.5s retard=0ms
+envoyés=238 non_livrés=0 t0_ms=1797002491482

@@ -1,0 +1,78 @@
+
+================ 1.1 Volumes survivants (15:28:46)
+local     s1-vitals-stream_kafka-data
+local     s1-vitals-stream_pg-data
+
+================ Demarrage de la chaine S1-S2 (kafka, postgres, producer, consumer) (15:28:46)
+ Container vitals-postgres Running 
+ Container vitals-kafka Running 
+ Container s1-vitals-stream-consumer-1 Running 
+ Container vitals-kafka Waiting 
+ Container vitals-kafka Waiting 
+ Container vitals-postgres Waiting 
+ Container vitals-kafka Healthy 
+ Container vitals-postgres Healthy 
+ Container vitals-kafka Healthy 
+ Container vitals-producer Starting 
+ Container vitals-producer Started 
+kafka healthy en 0.2 s
+postgres healthy en 0.1 s
+NAME                          IMAGE                                                                                                        COMMAND                  SERVICE             CREATED          STATUS                           PORTS
+s1-vitals-stream-consumer-1   vitals-consumer:0.1                                                                                          "python3.12 consumer…"   consumer            16 minutes ago   Up 16 minutes                    
+vitals-flink-jm               vitals-flink:1.20.5                                                                                          "/docker-entrypoint.…"   flink-jobmanager    15 minutes ago   Up 15 minutes (healthy)          0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp
+vitals-flink-tm               vitals-flink:1.20.5                                                                                          "/docker-entrypoint.…"   flink-taskmanager   15 minutes ago   Up 15 minutes                    6123/tcp, 8081/tcp
+vitals-kafka                  confluentinc/cp-kafka:7.8.0                                                                                  "/etc/confluent/dock…"   kafka               16 minutes ago   Up 16 minutes (healthy)          0.0.0.0:29092->29092/tcp, [::]:29092->29092/tcp
+vitals-postgres               cgr.dev/chainguard/postgres:latest@sha256:0926ac7262a2c1963179eb939cd5d610e1be3ecca90b4b5cad8db8df16fab87e   "/usr/bin/docker-ent…"   postgres            16 minutes ago   Up 16 minutes (healthy)          0.0.0.0:55432->5432/tcp, [::]:55432->5432/tcp
+vitals-producer               vitals-producer:0.1                                                                                          "python producer.py"     producer            16 minutes ago   Up 1 second (health: starting)   
+
+================ Topic mimic-vitals (15:28:48)
+TOPIC ABSENT (volume kafka-data recree) : recreation a 6 partitions
+Created topic mimic-vitals.
+--- producteur et consommateur relances pour qu'ils voient le topic
+ Container s1-vitals-stream-consumer-1 Restarting 
+ Container vitals-producer Restarting 
+ Container s1-vitals-stream-consumer-1 Started 
+ Container vitals-producer Started 
+Topic: mimic-vitals	TopicId: WacEXUj9QT6hmCfaxxs1Ug	PartitionCount: 6	ReplicationFactor: 1	Configs: 
+	Topic: mimic-vitals	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+partitions = 6
+
+================ Consumer groups (15:29:24)
+vitals-persister
+
+================ vitals_raw (15:29:25)
+ lignes | patients 
+--------+----------
+    421 |       12
+(1 row)
+
+
+================ Services Airflow dans le Compose (15:29:25)
+aucun service Airflow dans docker-compose.yml
+
+================ Mesure 1 — memoire (15:29:25)
+--- nombre de lignes une minute plus tard
+ lignes | patients 
+--------+----------
+    903 |       12
+(1 row)
+
+vitals-persister
+MemTotal moteur Docker : 4108828672 octets = 3.83 GiB
+NAME                          MEM USAGE / LIMIT
+vitals-flink-tm               650.6MiB / 1.562GiB
+vitals-flink-jm               757.5MiB / 1.367GiB
+s1-vitals-stream-consumer-1   19.84MiB / 3.827GiB
+vitals-producer               8.934MiB / 3.827GiB
+vitals-kafka                  473.7MiB / 3.827GiB
+vitals-postgres               40.05MiB / 3.827GiB
+TOTAL conteneurs : 1951 MiB
+
+================ Producteur : plages et intervalle (15:30:32)
+PLAGES = {
+    "HR": (55, 115, "bpm"),
+    "SPO2": (90, 100, "%"),
+    "ABP_SYS": (95, 145, "mmHg"),
+}
+vitals-producer  | Débit : 11.98 msg/s
+vitals-producer  | Producteur démarré : bootstrap=kafka:9092 topic=mimic-vitals patients=12 intervalle=1.0s

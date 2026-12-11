@@ -1,0 +1,1007 @@
+2026-12-11T14:32:31.810931461Z 2026-12-11 14:32:31,809 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Receive slot request 20c7487c8caeb858fe359e83a5d89099 for job c4542ba4244d453e9b66cb0218cc9068 from resource manager with leader id 00000000000000000000000000000000.
+2026-12-11T14:32:31.815445628Z 2026-12-11 14:32:31,815 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Allocated slot for 20c7487c8caeb858fe359e83a5d89099 with resources ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}.
+2026-12-11T14:32:31.816264795Z 2026-12-11 14:32:31,816 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Add job c4542ba4244d453e9b66cb0218cc9068 for job leader monitoring.
+2026-12-11T14:32:31.816572170Z 2026-12-11 14:32:31,816 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Try to register at job manager pekko.tcp://flink@flink-jobmanager:6123/user/rpc/jobmanager_4 with leader id 00000000-0000-0000-0000-000000000000.
+2026-12-11T14:32:31.819068211Z 2026-12-11 14:32:31,818 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Receive slot request cac9312428463023ba36d9573015c63c for job c4542ba4244d453e9b66cb0218cc9068 from resource manager with leader id 00000000000000000000000000000000.
+2026-12-11T14:32:31.819714295Z 2026-12-11 14:32:31,819 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Allocated slot for cac9312428463023ba36d9573015c63c with resources ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}.
+2026-12-11T14:32:31.831323878Z 2026-12-11 14:32:31,831 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Resolved JobManager address, beginning registration
+2026-12-11T14:32:31.839312253Z 2026-12-11 14:32:31,839 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Successful registration at job manager pekko.tcp://flink@flink-jobmanager:6123/user/rpc/jobmanager_4 for job c4542ba4244d453e9b66cb0218cc9068.
+2026-12-11T14:32:31.839753711Z 2026-12-11 14:32:31,839 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Establish JobManager connection for job c4542ba4244d453e9b66cb0218cc9068.
+2026-12-11T14:32:31.840882253Z 2026-12-11 14:32:31,840 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Offer reserved slots to the leader of job c4542ba4244d453e9b66cb0218cc9068.
+2026-12-11T14:32:31.854140586Z 2026-12-11 14:32:31,852 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot cac9312428463023ba36d9573015c63c.
+2026-12-11T14:32:31.855916961Z 2026-12-11 14:32:31,855 INFO  org.apache.flink.runtime.state.changelog.StateChangelogStorageLoader [] - Creating a changelog storage with name 'memory'.
+2026-12-11T14:32:31.856033170Z 2026-12-11 14:32:31,855 INFO  org.apache.flink.runtime.state.TaskExecutorChannelStateExecutorFactoryManager [] - Creating the channel state executor factory for job id c4542ba4244d453e9b66cb0218cc9068
+2026-12-11T14:32:31.857497920Z 2026-12-11 14:32:31,857 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (1/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_0_0), deploy into slot with allocation id cac9312428463023ba36d9573015c63c.
+2026-12-11T14:32:31.861034628Z 2026-12-11 14:32:31,860 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 20c7487c8caeb858fe359e83a5d89099.
+2026-12-11T14:32:31.861058545Z 2026-12-11 14:32:31,860 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (1/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from CREATED to DEPLOYING.
+2026-12-11T14:32:31.861289378Z 2026-12-11 14:32:31,861 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (2/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_1_0), deploy into slot with allocation id 20c7487c8caeb858fe359e83a5d89099.
+2026-12-11T14:32:31.862031461Z 2026-12-11 14:32:31,861 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (1/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_0_0) [DEPLOYING].
+2026-12-11T14:32:31.863076211Z 2026-12-11 14:32:31,862 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot cac9312428463023ba36d9573015c63c.
+2026-12-11T14:32:31.863082795Z 2026-12-11 14:32:31,862 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (2/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from CREATED to DEPLOYING.
+2026-12-11T14:32:31.863085211Z 2026-12-11 14:32:31,862 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 20c7487c8caeb858fe359e83a5d89099.
+2026-12-11T14:32:31.863138961Z 2026-12-11 14:32:31,863 INFO  org.apache.flink.runtime.blob.BlobClient                     [] - Downloading c4542ba4244d453e9b66cb0218cc9068/p-f8fed0ea25da44b83a1867026cee75601ae2ce56-f8719892548f2fe66ead515d1e54c370 from flink-jobmanager/172.18.0.4:6124
+2026-12-11T14:32:31.863351920Z 2026-12-11 14:32:31,863 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (2/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_1_0) [DEPLOYING].
+2026-12-11T14:32:31.870920586Z 2026-12-11 14:32:31,870 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@5a01e800
+2026-12-11T14:32:31.870943170Z 2026-12-11 14:32:31,870 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@76a7a59
+2026-12-11T14:32:31.870946253Z 2026-12-11 14:32:31,870 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T14:32:31.870948003Z 2026-12-11 14:32:31,870 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T14:32:31.871047253Z 2026-12-11 14:32:31,870 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T14:32:31.871078461Z 2026-12-11 14:32:31,870 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T14:32:31.871324295Z 2026-12-11 14:32:31,871 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (2/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T14:32:31.871330045Z 2026-12-11 14:32:31,871 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (1/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T14:32:31.920278503Z 2026-12-11 14:32:31,920 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@d4a434c
+2026-12-11T14:32:31.920305378Z 2026-12-11 14:32:31,920 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@76df71f9
+2026-12-11T14:32:31.920717378Z 2026-12-11 14:32:31,920 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@42c8bedf
+2026-12-11T14:32:31.920731211Z 2026-12-11 14:32:31,920 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@1c5cd91
+2026-12-11T14:32:31.920856711Z 2026-12-11 14:32:31,920 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@5c3e8172
+2026-12-11T14:32:31.921067086Z 2026-12-11 14:32:31,920 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@51d016f3
+2026-12-11T14:32:31.922633836Z 2026-12-11 14:32:31,922 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (1/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from INITIALIZING to RUNNING.
+2026-12-11T14:32:31.923634753Z 2026-12-11 14:32:31,923 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> Sink: dbg_ecart[3] (2/2)#0 (2de1c9f9240211eb08afd88a2dcc7995_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from INITIALIZING to RUNNING.
+2026-12-11T14:32:31.934277128Z 2026-12-11 14:32:31,934 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Adding split(s) to reader: [[Partition: mimic-vitals-4, StartingOffset: 672, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-0, StartingOffset: 672, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-2, StartingOffset: 0, StoppingOffset: -9223372036854775808]]
+2026-12-11T14:32:31.934511503Z 2026-12-11 14:32:31,934 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Adding split(s) to reader: [[Partition: mimic-vitals-5, StartingOffset: 448, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-3, StartingOffset: 672, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-1, StartingOffset: 224, StoppingOffset: -9223372036854775808]]
+2026-12-11T14:32:31.936031295Z 2026-12-11 14:32:31,935 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - ConsumerConfig values: 
+2026-12-11T14:32:31.936046795Z 	allow.auto.create.topics = true
+2026-12-11T14:32:31.936049003Z 	auto.commit.interval.ms = 5000
+2026-12-11T14:32:31.936050503Z 	auto.include.jmx.reporter = true
+2026-12-11T14:32:31.936051836Z 	auto.offset.reset = latest
+2026-12-11T14:32:31.936053253Z 	bootstrap.servers = [kafka:9092]
+2026-12-11T14:32:31.936054586Z 	check.crcs = true
+2026-12-11T14:32:31.936055878Z 	client.dns.lookup = use_all_dns_ips
+2026-12-11T14:32:31.936057253Z 	client.id = flink-vitals-s4-1
+2026-12-11T14:32:31.936058545Z 	client.rack = 
+2026-12-11T14:32:31.936059878Z 	connections.max.idle.ms = 540000
+2026-12-11T14:32:31.936061253Z 	default.api.timeout.ms = 60000
+2026-12-11T14:32:31.936062545Z 	enable.auto.commit = false
+2026-12-11T14:32:31.936063795Z 	exclude.internal.topics = true
+2026-12-11T14:32:31.936065086Z 	fetch.max.bytes = 52428800
+2026-12-11T14:32:31.936066336Z 	fetch.max.wait.ms = 500
+2026-12-11T14:32:31.936067628Z 	fetch.min.bytes = 1
+2026-12-11T14:32:31.936068878Z 	group.id = flink-vitals-s4
+2026-12-11T14:32:31.936070128Z 	group.instance.id = null
+2026-12-11T14:32:31.936071378Z 	heartbeat.interval.ms = 3000
+2026-12-11T14:32:31.936072628Z 	interceptor.classes = []
+2026-12-11T14:32:31.936073878Z 	internal.leave.group.on.close = true
+2026-12-11T14:32:31.936075211Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-11T14:32:31.936076586Z 	isolation.level = read_uncommitted
+2026-12-11T14:32:31.936077961Z 	key.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:32:31.936079461Z 	max.partition.fetch.bytes = 1048576
+2026-12-11T14:32:31.936080795Z 	max.poll.interval.ms = 300000
+2026-12-11T14:32:31.936082045Z 	max.poll.records = 500
+2026-12-11T14:32:31.936083336Z 	metadata.max.age.ms = 300000
+2026-12-11T14:32:31.936084628Z 	metric.reporters = []
+2026-12-11T14:32:31.936088795Z 	metrics.num.samples = 2
+2026-12-11T14:32:31.936090128Z 	metrics.recording.level = INFO
+2026-12-11T14:32:31.936091420Z 	metrics.sample.window.ms = 30000
+2026-12-11T14:32:31.936092836Z 	partition.assignment.strategy = [class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-11T14:32:31.936105211Z 	receive.buffer.bytes = 65536
+2026-12-11T14:32:31.936106586Z 	reconnect.backoff.max.ms = 1000
+2026-12-11T14:32:31.936107920Z 	reconnect.backoff.ms = 50
+2026-12-11T14:32:31.936109170Z 	request.timeout.ms = 30000
+2026-12-11T14:32:31.936110461Z 	retry.backoff.ms = 100
+2026-12-11T14:32:31.936111920Z 	sasl.client.callback.handler.class = null
+2026-12-11T14:32:31.936113253Z 	sasl.jaas.config = null
+2026-12-11T14:32:31.936115086Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-11T14:32:31.936116420Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-11T14:32:31.936118045Z 	sasl.kerberos.service.name = null
+2026-12-11T14:32:31.936122211Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-11T14:32:31.936123628Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-11T14:32:31.936125003Z 	sasl.login.callback.handler.class = null
+2026-12-11T14:32:31.936126336Z 	sasl.login.class = null
+2026-12-11T14:32:31.936127628Z 	sasl.login.connect.timeout.ms = null
+2026-12-11T14:32:31.936144211Z 	sasl.login.read.timeout.ms = null
+2026-12-11T14:32:31.936146420Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-11T14:32:31.936148961Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-11T14:32:31.936150336Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-11T14:32:31.936151961Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-11T14:32:31.936153336Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-11T14:32:31.936154670Z 	sasl.login.retry.backoff.ms = 100
+2026-12-11T14:32:31.936156003Z 	sasl.mechanism = GSSAPI
+2026-12-11T14:32:31.936157295Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-11T14:32:31.936158670Z 	sasl.oauthbearer.expected.audience = null
+2026-12-11T14:32:31.936160003Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-11T14:32:31.936161295Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-11T14:32:31.936162628Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-11T14:32:31.936164045Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-11T14:32:31.936165503Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-11T14:32:31.936166836Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-11T14:32:31.936168128Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-11T14:32:31.936169461Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-11T14:32:31.936170836Z 	security.protocol = PLAINTEXT
+2026-12-11T14:32:31.936172211Z 	security.providers = null
+2026-12-11T14:32:31.936173503Z 	send.buffer.bytes = 131072
+2026-12-11T14:32:31.936178295Z 	session.timeout.ms = 45000
+2026-12-11T14:32:31.936179670Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-11T14:32:31.936181045Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-11T14:32:31.936182378Z 	ssl.cipher.suites = null
+2026-12-11T14:32:31.936183753Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-11T14:32:31.936185045Z 	ssl.endpoint.identification.algorithm = https
+2026-12-11T14:32:31.936186378Z 	ssl.engine.factory.class = null
+2026-12-11T14:32:31.936187670Z 	ssl.key.password = null
+2026-12-11T14:32:31.936188961Z 	ssl.keymanager.algorithm = SunX509
+2026-12-11T14:32:31.936190295Z 	ssl.keystore.certificate.chain = null
+2026-12-11T14:32:31.936191586Z 	ssl.keystore.key = null
+2026-12-11T14:32:31.936192878Z 	ssl.keystore.location = null
+2026-12-11T14:32:31.936196170Z 	ssl.keystore.password = null
+2026-12-11T14:32:31.936198170Z 	ssl.keystore.type = JKS
+2026-12-11T14:32:31.936201128Z 	ssl.protocol = TLSv1.3
+2026-12-11T14:32:31.936205003Z 	ssl.provider = null
+2026-12-11T14:32:31.936207086Z 	ssl.secure.random.implementation = null
+2026-12-11T14:32:31.936208461Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-11T14:32:31.936209920Z 	ssl.truststore.certificates = null
+2026-12-11T14:32:31.936213836Z 	ssl.truststore.location = null
+2026-12-11T14:32:31.936215336Z 	ssl.truststore.password = null
+2026-12-11T14:32:31.936216753Z 	ssl.truststore.type = JKS
+2026-12-11T14:32:31.936218128Z 	value.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:32:31.936219670Z 
+2026-12-11T14:32:31.936221003Z 2026-12-11 14:32:31,935 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - ConsumerConfig values: 
+2026-12-11T14:32:31.936222586Z 	allow.auto.create.topics = true
+2026-12-11T14:32:31.936223920Z 	auto.commit.interval.ms = 5000
+2026-12-11T14:32:31.936225211Z 	auto.include.jmx.reporter = true
+2026-12-11T14:32:31.936226545Z 	auto.offset.reset = latest
+2026-12-11T14:32:31.936227878Z 	bootstrap.servers = [kafka:9092]
+2026-12-11T14:32:31.936229170Z 	check.crcs = true
+2026-12-11T14:32:31.936230503Z 	client.dns.lookup = use_all_dns_ips
+2026-12-11T14:32:31.936231795Z 	client.id = flink-vitals-s4-0
+2026-12-11T14:32:31.936233128Z 	client.rack = 
+2026-12-11T14:32:31.936234420Z 	connections.max.idle.ms = 540000
+2026-12-11T14:32:31.936236253Z 	default.api.timeout.ms = 60000
+2026-12-11T14:32:31.936237586Z 	enable.auto.commit = false
+2026-12-11T14:32:31.936241295Z 	exclude.internal.topics = true
+2026-12-11T14:32:31.936242670Z 	fetch.max.bytes = 52428800
+2026-12-11T14:32:31.936243961Z 	fetch.max.wait.ms = 500
+2026-12-11T14:32:31.936245253Z 	fetch.min.bytes = 1
+2026-12-11T14:32:31.936246545Z 	group.id = flink-vitals-s4
+2026-12-11T14:32:31.936247795Z 	group.instance.id = null
+2026-12-11T14:32:31.936249045Z 	heartbeat.interval.ms = 3000
+2026-12-11T14:32:31.936250336Z 	interceptor.classes = []
+2026-12-11T14:32:31.936251586Z 	internal.leave.group.on.close = true
+2026-12-11T14:32:31.936252961Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-11T14:32:31.936254336Z 	isolation.level = read_uncommitted
+2026-12-11T14:32:31.936255711Z 	key.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:32:31.936257211Z 	max.partition.fetch.bytes = 1048576
+2026-12-11T14:32:31.936258503Z 	max.poll.interval.ms = 300000
+2026-12-11T14:32:31.936259795Z 	max.poll.records = 500
+2026-12-11T14:32:31.936261086Z 	metadata.max.age.ms = 300000
+2026-12-11T14:32:31.936262336Z 	metric.reporters = []
+2026-12-11T14:32:31.936263628Z 	metrics.num.samples = 2
+2026-12-11T14:32:31.936264878Z 	metrics.recording.level = INFO
+2026-12-11T14:32:31.936267253Z 	metrics.sample.window.ms = 30000
+2026-12-11T14:32:31.936270336Z 	partition.assignment.strategy = [class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-11T14:32:31.936272086Z 	receive.buffer.bytes = 65536
+2026-12-11T14:32:31.936273378Z 	reconnect.backoff.max.ms = 1000
+2026-12-11T14:32:31.936274670Z 	reconnect.backoff.ms = 50
+2026-12-11T14:32:31.936275920Z 	request.timeout.ms = 30000
+2026-12-11T14:32:31.936279920Z 	retry.backoff.ms = 100
+2026-12-11T14:32:31.936281378Z 	sasl.client.callback.handler.class = null
+2026-12-11T14:32:31.936282711Z 	sasl.jaas.config = null
+2026-12-11T14:32:31.936283961Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-11T14:32:31.936285253Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-11T14:32:31.936286545Z 	sasl.kerberos.service.name = null
+2026-12-11T14:32:31.936287836Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-11T14:32:31.936289170Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-11T14:32:31.936290545Z 	sasl.login.callback.handler.class = null
+2026-12-11T14:32:31.936294670Z 	sasl.login.class = null
+2026-12-11T14:32:31.936296086Z 	sasl.login.connect.timeout.ms = null
+2026-12-11T14:32:31.936299545Z 	sasl.login.read.timeout.ms = null
+2026-12-11T14:32:31.936300920Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-11T14:32:31.936302253Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-11T14:32:31.936303586Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-11T14:32:31.936304878Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-11T14:32:31.936306170Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-11T14:32:31.936307503Z 	sasl.login.retry.backoff.ms = 100
+2026-12-11T14:32:31.936308795Z 	sasl.mechanism = GSSAPI
+2026-12-11T14:32:31.936310170Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-11T14:32:31.936311545Z 	sasl.oauthbearer.expected.audience = null
+2026-12-11T14:32:31.936315253Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-11T14:32:31.936317128Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-11T14:32:31.936321336Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-11T14:32:31.936323420Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-11T14:32:31.936324795Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-11T14:32:31.936326128Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-11T14:32:31.936327420Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-11T14:32:31.936328711Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-11T14:32:31.936330045Z 	security.protocol = PLAINTEXT
+2026-12-11T14:32:31.936331336Z 	security.providers = null
+2026-12-11T14:32:31.936332670Z 	send.buffer.bytes = 131072
+2026-12-11T14:32:31.936333920Z 	session.timeout.ms = 45000
+2026-12-11T14:32:31.936335211Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-11T14:32:31.936336545Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-11T14:32:31.936337836Z 	ssl.cipher.suites = null
+2026-12-11T14:32:31.936339086Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-11T14:32:31.936340420Z 	ssl.endpoint.identification.algorithm = https
+2026-12-11T14:32:31.936341753Z 	ssl.engine.factory.class = null
+2026-12-11T14:32:31.936343045Z 	ssl.key.password = null
+2026-12-11T14:32:31.936344295Z 	ssl.keymanager.algorithm = SunX509
+2026-12-11T14:32:31.936347711Z 	ssl.keystore.certificate.chain = null
+2026-12-11T14:32:31.936349586Z 	ssl.keystore.key = null
+2026-12-11T14:32:31.936353461Z 	ssl.keystore.location = null
+2026-12-11T14:32:31.936354961Z 	ssl.keystore.password = null
+2026-12-11T14:32:31.936356253Z 	ssl.keystore.type = JKS
+2026-12-11T14:32:31.936357503Z 	ssl.protocol = TLSv1.3
+2026-12-11T14:32:31.936360795Z 	ssl.provider = null
+2026-12-11T14:32:31.936362086Z 	ssl.secure.random.implementation = null
+2026-12-11T14:32:31.936363836Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-11T14:32:31.936367545Z 	ssl.truststore.certificates = null
+2026-12-11T14:32:31.936368878Z 	ssl.truststore.location = null
+2026-12-11T14:32:31.936370170Z 	ssl.truststore.password = null
+2026-12-11T14:32:31.936371461Z 	ssl.truststore.type = JKS
+2026-12-11T14:32:31.936372795Z 	value.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T14:32:31.936374378Z 
+2026-12-11T14:32:31.950163295Z 2026-12-11 14:32:31,949 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - These configurations '[client.id.prefix, partition.discovery.interval.ms]' were supplied but are not used yet.
+2026-12-11T14:32:31.950261128Z 2026-12-11 14:32:31,950 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka version: unknown
+2026-12-11T14:32:31.950317545Z 2026-12-11 14:32:31,950 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka commitId: unknown
+2026-12-11T14:32:31.950327503Z 2026-12-11 14:32:31,950 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - These configurations '[client.id.prefix, partition.discovery.interval.ms]' were supplied but are not used yet.
+2026-12-11T14:32:31.950388420Z 2026-12-11 14:32:31,950 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka startTimeMs: 1796999551950
+2026-12-11T14:32:31.950756336Z 2026-12-11 14:32:31,950 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka version: unknown
+2026-12-11T14:32:31.950765545Z 2026-12-11 14:32:31,950 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka commitId: unknown
+2026-12-11T14:32:31.951477086Z 2026-12-11 14:32:31,950 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka startTimeMs: 1796999551950
+2026-12-11T14:32:31.952043670Z 2026-12-11 14:32:31,951 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Starting split fetcher 0
+2026-12-11T14:32:31.952053753Z 2026-12-11 14:32:31,951 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Starting split fetcher 0
+2026-12-11T14:32:31.952494503Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Assigned to partition(s): mimic-vitals-5, mimic-vitals-3, mimic-vitals-1
+2026-12-11T14:32:31.952501878Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Assigned to partition(s): mimic-vitals-4, mimic-vitals-0, mimic-vitals-2
+2026-12-11T14:32:31.952678961Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 224 for partition mimic-vitals-1
+2026-12-11T14:32:31.952692836Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 0 for partition mimic-vitals-2
+2026-12-11T14:32:31.952778003Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 448 for partition mimic-vitals-5
+2026-12-11T14:32:31.952783378Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 672 for partition mimic-vitals-0
+2026-12-11T14:32:31.952810003Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 672 for partition mimic-vitals-3
+2026-12-11T14:32:31.952815961Z 2026-12-11 14:32:31,952 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 672 for partition mimic-vitals-4
+2026-12-11T14:32:31.965643878Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-1 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.965671378Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-1 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.965676920Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-3 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.965682003Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-3 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.965684086Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-2 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.965711045Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-2 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.965845045Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-5 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.966163961Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-0 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.966174753Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-5 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.966177086Z 2026-12-11 14:32:31,965 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-4 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.966191253Z 2026-12-11 14:32:31,966 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-0 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.966195045Z 2026-12-11 14:32:31,966 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-4 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T14:32:31.967064878Z 2026-12-11 14:32:31,966 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Cluster ID: MkU3OEVBNTcwNTJENDM2Qg
+2026-12-11T14:32:31.967083628Z 2026-12-11 14:32:31,966 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Cluster ID: MkU3OEVBNTcwNTJENDM2Qg
+2026-12-11T14:32:32.185584128Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:32.185605170Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:32.185892920Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:32.185897170Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:32.185898503Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:32.185899711Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:32.185900836Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:32.185901920Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:32.185903128Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:32.185904170Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:32.185905253Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:32.185906336Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:33.188051004Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:33.188088754Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:33.188092920Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:33.189095879Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:33.189135587Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:33.189139504Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:33.189418420Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:33.189693712Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:33.190224587Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:33.191064962Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:33.191080795Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:33.191087004Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:34.196735962Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:34.196810254Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:34.196816629Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:34.196818337Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:34.196820171Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:34.200412796Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:34.200470004Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:34.200481546Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:34.201231046Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:34.202188421Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:34.202200379Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:34.202328171Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:35.192818713Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:35.193909130Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:35.193939921Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:35.193943505Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:35.194750546Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:35.194776005Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:35.194903838Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:35.195022630Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:35.195842546Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:35.195864588Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:35.196697338Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:35.196720130Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:36.196023880Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:36.196115213Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:36.196906047Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:36.196946755Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:36.196998880Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:36.197001797Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:36.197003713Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:36.197005547Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:36.197865547Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:36.197884963Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:36.197891255Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:36.197978463Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:37.194127880Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:37.194175005Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:37.194179797Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:37.194181255Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:37.194182589Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:37.194882547Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:37.194892672Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:37.194894505Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:37.194895755Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:37.195692255Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:37.195711380Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:37.195714380Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:38.192917339Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:38.192975339Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:38.192980173Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:38.193258798Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:38.193801131Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:38.193810006Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:38.193811798Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:38.193813214Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:38.193814423Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:38.193815631Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:38.193816714Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:38.193817798Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:39.199899631Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:39.199989423Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:39.200662840Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:39.200682090Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:39.200684756Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:39.203427256Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:39.203454923Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:39.203843215Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:39.205167798Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:39.206123298Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:39.206358090Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:39.206379631Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:40.201801299Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:40.201832757Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:40.201836382Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:40.202260882Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:40.202323799Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:40.202329215Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:40.204457090Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:40.204481549Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:40.206028382Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:40.206053465Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:40.206056007Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:40.208618799Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:41.205910841Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:41.205996799Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:41.206007716Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:41.209313424Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:41.209350716Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:41.209353299Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:41.209355216Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:41.209356799Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:41.209358382Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:41.209813591Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:41.209828966Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:41.212922799Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:42.203772175Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:42.203847091Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:42.204513591Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:42.204586425Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:42.204740133Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:42.204766841Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:42.205133258Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:42.205229175Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:42.205268050Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:42.205608675Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:42.205872175Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:42.205999050Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:43.207321717Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:43.207899550Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:43.208342008Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:43.208461925Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:43.208478550Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:43.208481300Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:43.208483508Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:43.209258883Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:43.209845633Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:43.210095300Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:43.210119675Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:43.210122717Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:44.204831884Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:44.204893009Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:44.204902842Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:44.204905051Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:44.205266926Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:44.205272801Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:44.205336842Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:44.205453676Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:44.205467259Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:44.205501134Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:44.206174259Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:44.206181342Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:45.209428884Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:45.209469343Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:45.209473551Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:45.209475468Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:45.209477384Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:45.209479468Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:45.211424384Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:45.211456926Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:45.212037134Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:45.212056509Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:45.212059259Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:45.213028551Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:46.217039926Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:46.217081468Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:46.217084343Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:46.217086051Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:46.217087551Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:46.217089135Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:46.219609760Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:46.219631093Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:46.219633010Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:46.219634426Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:46.219635801Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:46.221492635Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:47.218211510Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:47.218278344Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:47.218284385Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:47.218299177Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:47.218301677Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:47.219654927Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:47.219683469Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:47.219687094Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:47.219939052Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:47.219984760Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:47.220074719Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:47.220081135Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:48.215105219Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:48.218680219Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:48.218755511Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:48.218764927Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:48.219670636Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:48.219680011Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:48.219681344Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:48.219682511Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:48.219683802Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:48.220593094Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:48.220600552Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:48.220601844Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:49.222938428Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:49.223046136Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:49.223064970Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:49.223744761Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:49.223761803Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:49.223764178Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:49.225025095Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:49.225051845Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:49.225609053Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:49.225619886Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:49.225624053Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:49.225625845Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:50.225237262Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:50.225268470Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:50.225645178Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:50.225733637Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:50.225816595Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:50.225939095Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:50.226789178Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:50.226799595Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:50.226801345Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:50.227163303Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:50.227179928Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:50.227183095Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:51.227277971Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:51.227320262Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:51.227685387Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:51.228805554Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:51.228832262Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:51.228835096Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:51.229429596Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:51.229464096Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:51.229467762Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:51.229802887Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:51.229810804Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:51.229813012Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:52.229712263Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:52.229756513Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:52.229759429Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:52.229761554Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:52.229763388Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:52.229765179Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:52.229766929Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:52.229768888Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:52.229770679Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:52.230844304Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:52.230874221Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:52.230876971Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:53.232401513Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:53.232445930Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:53.232449096Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:53.232451013Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:53.233649971Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:53.233679596Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:53.233682638Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:53.233684555Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:53.233686430Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:53.233691388Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:53.235856805Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:53.235882096Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:54.235128764Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:54.235166639Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:54.235220222Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:54.235224514Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:54.235226430Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:54.236526889Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:54.237002264Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:54.237023680Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:54.237150639Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:54.237545139Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:54.237558055Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:54.237560222Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:55.235995333Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:55.236138416Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:55.236142000Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:55.236161916Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:55.236165041Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:55.236166833Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:55.236532833Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:55.236548166Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:55.236552958Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:55.236555041Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:55.236556791Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:55.237966500Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:56.240004167Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:56.242346959Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:56.242378667Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:56.242381625Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:56.243423750Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:56.243455125Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:56.243461709Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:56.245632042Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:56.245659125Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:56.245661792Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:56.246422625Z 2026-12-11 14:32:56,245 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+2026-12-11T14:32:56.247152750Z 2026-12-11 14:32:56,246 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+2026-12-11T14:32:56.253553500Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:56.253601584Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:57.241197709Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:57.241254917Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:57.241259501Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:57.241261584Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:57.241263209Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:57.242750209Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:57.242775542Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:57.242777334Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:57.242778751Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:57.243650751Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:57.243744167Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:57.243751209Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:58.237803293Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:58.238583418Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:58.238614960Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:58.238617085Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:32:58.239461876Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:58.239475710Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:58.239478335Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:58.242225585Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:58.242234626Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:58.242241251Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:58.243061168Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:58.243071251Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:59.241378210Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:32:59.241754210Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:32:59.241764293Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:32:59.242629960Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:32:59.242646543Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:32:59.242649085Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:32:59.243774585Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:32:59.243784377Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:32:59.243977335Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:32:59.243995085Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:32:59.244000543Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:32:59.244082627Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:00.247778377Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:00.247827919Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:00.247830919Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:00.247851419Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:00.247857002Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:00.249451169Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:00.250025919Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:00.250532502Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:00.250539752Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:00.251301544Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:00.251337044Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:00.251341419Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:01.248875378Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:01.248923044Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:01.248925878Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:01.248927836Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:01.248929961Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:01.248931836Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:01.249533086Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:01.249557086Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:01.249560044Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:01.250764878Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:01.250786503Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:01.251530044Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:02.249382711Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:02.249431545Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:02.249437878Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:02.249440086Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:02.249441961Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:02.250999378Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:02.251586670Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:02.251600545Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:02.251603003Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:02.252251586Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:02.252268586Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:02.252271128Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:03.251149879Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:03.251185045Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:03.251187962Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:03.252812087Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:03.252855795Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:03.252858754Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:03.253055045Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:03.253066254Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:03.253069170Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:03.253070837Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:03.253072379Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:03.254696045Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:25.829723917Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:25.829767583Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:25.830067833Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:25.830083083Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:25.830085958Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:25.830285917Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:25.830308833Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:25.830312000Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:25.830313500Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:25.830392917Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:25.830403333Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:25.830405625Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:26.833749501Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:26.833800334Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:26.833804417Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:26.833807459Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:26.834189626Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:26.834946251Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:26.834974584Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:26.834978292Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:26.834981584Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:26.838813584Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:26.838849876Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:26.838853001Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:27.834982584Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:27.835033501Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:27.835037334Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:27.846629126Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:27.846685918Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:27.848704126Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:27.848741251Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:27.848745293Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:27.853088751Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:27.853550626Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:27.853563626Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:27.853567209Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:28.835542376Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:28.836024710Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:28.836048585Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:28.836051668Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:28.836053918Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:28.836075168Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:28.836078126Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:28.836083126Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:28.836084585Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:28.836085876Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:28.836217418Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:28.836251293Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:29.839798627Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:29.839851710Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:29.839856002Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:29.839857960Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:29.839860085Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:29.840850627Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:29.840879169Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:29.840881960Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:29.840889585Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:29.840891835Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:29.840893627Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:29.840895169Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:30.836420586Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:30.836706586Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:30.836720794Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:30.836725919Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:30.837200836Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:30.837213627Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:30.837278169Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:30.837965169Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:30.837974086Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:30.838547877Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:30.838555669Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:30.838922794Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:31.839152753Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:31.839220503Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:31.839224170Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:31.839226378Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:31.839228253Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:31.839230128Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:31.840556545Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:31.840577628Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:31.840579920Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:31.840581753Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:31.840583545Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:31.841222503Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:32.838658712Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:32.838678545Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:32.838681837Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:32.838683087Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:32.839441670Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:32.839460045Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:32.839462253Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:32.839726337Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:32.839731712Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:32.839732962Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:32.840047420Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:32.840050962Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:33.844659254Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:33.844703921Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:33.844707171Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:33.844709296Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:33.844711129Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:33.844712962Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:33.846694171Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:33.846720837Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:33.846725379Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:33.846727337Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:33.846729171Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:33.848411921Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:34.843690546Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:34.843994296Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:34.844032879Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:34.844036338Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:34.844676671Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:34.844841129Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:34.844854088Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:34.844856171Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:34.844878338Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:34.844882213Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:34.844883546Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:34.844989338Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:35.845741130Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:35.845776088Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:35.845780047Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:35.845783005Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:35.845809922Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:35.847214172Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:35.847235297Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:35.847237463Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:35.847348422Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:35.870202505Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:35.870218172Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:35.870220380Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:36.848780630Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:36.848818047Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:36.848821172Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:36.848823214Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:36.849466047Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:36.849654672Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:36.849664672Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:36.849667130Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:36.849727505Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:36.849734589Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:36.849741047Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:36.849807630Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:37.849763297Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:37.849804089Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:37.849807131Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:37.849809047Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:37.849811047Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:37.849812797Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:37.850856006Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:37.850879881Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:37.850882839Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:37.850885006Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:37.850886881Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:37.851907131Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:38.855401798Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:38.855495590Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:38.855501965Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:38.855503715Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:38.855562923Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:38.855571381Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:38.855905923Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:38.855990048Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:38.856081631Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:38.856674006Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:38.856695881Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:38.856775840Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:39.852739673Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:39.852771632Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:39.852774715Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:39.852941173Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:39.852949923Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:39.854046757Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:39.854071798Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:39.854230173Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:39.854241840Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:39.854738048Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:39.854749423Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:39.854751507Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:40.850637132Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:40.850653549Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:40.850655507Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:40.850656757Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:40.850709132Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:40.850796549Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:40.850802757Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:40.850804424Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:40.850847466Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:40.850954091Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:40.851385507Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:40.851395174Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:41.855931633Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:41.855978216Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:41.855980799Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:41.855982466Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:41.855984049Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:41.855985633Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:41.857435758Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:41.857460758Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:41.857462799Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:41.857464383Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:41.857465674Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:41.857466924Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:42.855512175Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:42.855550675Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:42.855553467Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:42.855580383Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:42.855582633Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:42.856717175Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:42.857676092Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:42.857702383Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:42.857851383Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:42.858009675Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:42.858017050Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:42.858019342Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:43.854398342Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:43.854413134Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:43.854414925Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:43.854416300Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:43.855222342Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:43.855232550Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:43.855234592Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:43.855268050Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:43.855270759Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:43.855272009Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:43.855273134Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:43.855274259Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:44.855661217Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:44.855678342Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:44.855680509Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:44.855681926Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:44.855688092Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:44.856476884Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:44.856494009Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:44.856497592Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:44.856702217Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:44.856706551Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:44.856707967Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:44.856709384Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:45.860099343Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:45.860132176Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:45.860135426Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:45.860137676Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:45.860139760Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:45.860141885Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:45.861388176Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:45.861563176Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:45.861610093Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:45.861706593Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:45.861715760Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:45.862334718Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:46.864235927Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:46.864275677Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:46.864278510Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:46.864965052Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:46.864984427Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:46.864986968Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:46.865468552Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:46.865485635Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:46.865488343Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:46.865490343Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:46.865492177Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:46.866226302Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:47.865342427Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:47.865380136Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:47.865383094Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:47.865385177Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:47.865386677Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:47.866300261Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:47.866332302Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:47.866335011Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:47.867471511Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:47.868397344Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:47.868415469Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:47.868417386Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:48.866183803Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:48.866249928Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:48.866261303Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:48.866275636Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:48.866455344Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:48.866467344Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:48.867124136Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:48.867135553Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:48.867138261Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:48.867140344Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:48.867142219Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:48.867144053Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:49.872422887Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:49.872888053Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:49.872944887Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:49.873510678Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:49.873539637Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:49.873542970Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:49.874186428Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:49.874210678Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:49.874214762Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:49.875011553Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:49.875369303Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:49.876263345Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:50.867503137Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:50.867580929Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:50.867586220Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:50.867587762Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:50.867628845Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:50.867641637Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:50.868073512Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:50.868080804Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:50.868218512Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:50.868227970Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:50.868383637Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:50.868696512Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:51.873812137Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:51.873865304Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:51.873875012Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:51.873884096Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:51.875086346Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:51.875116596Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:51.875120346Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:51.875123346Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:51.875126471Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:51.875129262Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:51.875138221Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:51.875141596Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:52.876043096Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:52.876079430Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:52.876083388Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:52.876086388Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:52.876089180Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:52.876092221Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:52.877109305Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:52.877228263Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:52.877238721Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:52.877244638Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:52.877247388Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:52.880737971Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:53.876962388Z ECART:1> +I[P007, 0, 0]
+2026-12-11T14:33:53.877071597Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:53.877402805Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:53.877425847Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:53.878061555Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:53.878074263Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:53.878076263Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:53.878077847Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:53.878079597Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:53.878081222Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:53.878721847Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:53.878745097Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:54.873857000Z ECART:1> +I[P003, 0, 0]
+2026-12-11T14:33:54.873877166Z ECART:1> +I[P008, 0, 0]
+2026-12-11T14:33:54.873880625Z ECART:1> +I[P009, 0, 0]
+2026-12-11T14:33:54.874666250Z ECART:2> +I[P002, 0, 0]
+2026-12-11T14:33:54.874676708Z ECART:2> +I[P006, 0, 0]
+2026-12-11T14:33:54.874749166Z ECART:2> +I[P011, 0, 0]
+2026-12-11T14:33:54.875018291Z ECART:1> +I[P001, 0, 0]
+2026-12-11T14:33:54.875046166Z ECART:1> +I[P004, 0, 0]
+2026-12-11T14:33:54.875726041Z ECART:2> +I[P005, 0, 0]
+2026-12-11T14:33:54.875734541Z ECART:2> +I[P010, 0, 0]
+2026-12-11T14:33:54.875736250Z ECART:2> +I[P012, 0, 0]
+2026-12-11T14:33:54.875840541Z ECART:1> +I[P007, 0, 0]

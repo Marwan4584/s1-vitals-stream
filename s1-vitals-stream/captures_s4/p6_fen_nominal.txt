@@ -1,0 +1,499 @@
+2026-12-11T15:24:05.665231960Z 2026-12-11 15:24:05,663 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 1]
+2026-12-11T15:24:05.665290294Z 2026-12-11 15:24:05,663 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 0]
+2026-12-11T15:24:11.236764671Z 2026-12-11 15:24:11,236 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Receive slot request 057225c0873016b9a65eea97c37ab54d for job 4da202b71a4540fb6a792839168750c7 from resource manager with leader id 00000000000000000000000000000000.
+2026-12-11T15:24:11.238099421Z 2026-12-11 15:24:11,237 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Allocated slot for 057225c0873016b9a65eea97c37ab54d with resources ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}.
+2026-12-11T15:24:11.238474171Z 2026-12-11 15:24:11,238 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Add job 4da202b71a4540fb6a792839168750c7 for job leader monitoring.
+2026-12-11T15:24:11.238677963Z 2026-12-11 15:24:11,238 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Try to register at job manager pekko.tcp://flink@flink-jobmanager:6123/user/rpc/jobmanager_8 with leader id 00000000-0000-0000-0000-000000000000.
+2026-12-11T15:24:11.240800130Z 2026-12-11 15:24:11,240 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Receive slot request c6bd23af6c7eb073a1034678b17049ce for job 4da202b71a4540fb6a792839168750c7 from resource manager with leader id 00000000000000000000000000000000.
+2026-12-11T15:24:11.241224130Z 2026-12-11 15:24:11,241 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Allocated slot for c6bd23af6c7eb073a1034678b17049ce with resources ResourceProfile{cpuCores=1, taskHeapMemory=78.800mb (82627785 bytes), taskOffHeapMemory=0 bytes, managedMemory=71.400mb (74868329 bytes), networkMemory=23.800mb (24956109 bytes)}.
+2026-12-11T15:24:11.250730088Z 2026-12-11 15:24:11,250 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Resolved JobManager address, beginning registration
+2026-12-11T15:24:11.261255380Z 2026-12-11 15:24:11,261 INFO  org.apache.flink.runtime.taskexecutor.DefaultJobLeaderService [] - Successful registration at job manager pekko.tcp://flink@flink-jobmanager:6123/user/rpc/jobmanager_8 for job 4da202b71a4540fb6a792839168750c7.
+2026-12-11T15:24:11.262202505Z 2026-12-11 15:24:11,262 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Establish JobManager connection for job 4da202b71a4540fb6a792839168750c7.
+2026-12-11T15:24:11.262402421Z 2026-12-11 15:24:11,262 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Offer reserved slots to the leader of job 4da202b71a4540fb6a792839168750c7.
+2026-12-11T15:24:11.286127255Z 2026-12-11 15:24:11,284 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 057225c0873016b9a65eea97c37ab54d.
+2026-12-11T15:24:11.289899171Z 2026-12-11 15:24:11,289 INFO  org.apache.flink.runtime.state.changelog.StateChangelogStorageLoader [] - Creating a changelog storage with name 'memory'.
+2026-12-11T15:24:11.290109463Z 2026-12-11 15:24:11,289 INFO  org.apache.flink.runtime.state.TaskExecutorChannelStateExecutorFactoryManager [] - Creating the channel state executor factory for job id 4da202b71a4540fb6a792839168750c7
+2026-12-11T15:24:11.290745005Z 2026-12-11 15:24:11,290 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_0_0), deploy into slot with allocation id 057225c0873016b9a65eea97c37ab54d.
+2026-12-11T15:24:11.291244255Z 2026-12-11 15:24:11,291 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot c6bd23af6c7eb073a1034678b17049ce.
+2026-12-11T15:24:11.292673046Z 2026-12-11 15:24:11,292 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from CREATED to DEPLOYING.
+2026-12-11T15:24:11.292796671Z 2026-12-11 15:24:11,292 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_0_0) [DEPLOYING].
+2026-12-11T15:24:11.294673171Z 2026-12-11 15:24:11,294 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_1_0), deploy into slot with allocation id c6bd23af6c7eb073a1034678b17049ce.
+2026-12-11T15:24:11.294976463Z 2026-12-11 15:24:11,294 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 057225c0873016b9a65eea97c37ab54d.
+2026-12-11T15:24:11.295829380Z 2026-12-11 15:24:11,295 INFO  org.apache.flink.runtime.blob.BlobClient                     [] - Downloading 4da202b71a4540fb6a792839168750c7/p-f8fed0ea25da44b83a1867026cee75601ae2ce56-329bdf3794d83e7adfdbba4991e792c0 from flink-jobmanager/172.18.0.4:6124
+2026-12-11T15:24:11.299054171Z 2026-12-11 15:24:11,298 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from CREATED to DEPLOYING.
+2026-12-11T15:24:11.299643171Z 2026-12-11 15:24:11,299 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_1_0) [DEPLOYING].
+2026-12-11T15:24:11.302115921Z 2026-12-11 15:24:11,301 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_0_0), deploy into slot with allocation id 057225c0873016b9a65eea97c37ab54d.
+2026-12-11T15:24:11.304413755Z 2026-12-11 15:24:11,302 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot 057225c0873016b9a65eea97c37ab54d.
+2026-12-11T15:24:11.304442213Z 2026-12-11 15:24:11,303 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot c6bd23af6c7eb073a1034678b17049ce.
+2026-12-11T15:24:11.304448671Z 2026-12-11 15:24:11,303 INFO  org.apache.flink.runtime.taskexecutor.slot.TaskSlotTableImpl [] - Activate slot c6bd23af6c7eb073a1034678b17049ce.
+2026-12-11T15:24:11.304454213Z 2026-12-11 15:24:11,302 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from CREATED to DEPLOYING.
+2026-12-11T15:24:11.304974713Z 2026-12-11 15:24:11,304 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) [DEPLOYING].
+2026-12-11T15:24:11.306439338Z 2026-12-11 15:24:11,306 INFO  org.apache.flink.runtime.taskexecutor.TaskExecutor           [] - Received task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_1_0), deploy into slot with allocation id c6bd23af6c7eb073a1034678b17049ce.
+2026-12-11T15:24:11.307426755Z 2026-12-11 15:24:11,307 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from CREATED to DEPLOYING.
+2026-12-11T15:24:11.307640130Z 2026-12-11 15:24:11,307 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Loading JAR files for task GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) [DEPLOYING].
+2026-12-11T15:24:11.316090213Z 2026-12-11 15:24:11,315 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@62a486d7
+2026-12-11T15:24:11.316542838Z 2026-12-11 15:24:11,316 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T15:24:11.316548505Z 2026-12-11 15:24:11,316 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T15:24:11.316972505Z 2026-12-11 15:24:11,316 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T15:24:11.317102130Z 2026-12-11 15:24:11,317 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@106925cb
+2026-12-11T15:24:11.317219796Z 2026-12-11 15:24:11,317 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T15:24:11.317275296Z 2026-12-11 15:24:11,317 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T15:24:11.317407380Z 2026-12-11 15:24:11,317 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T15:24:11.319384588Z 2026-12-11 15:24:11,319 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@258bccf8
+2026-12-11T15:24:11.319522463Z 2026-12-11 15:24:11,319 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T15:24:11.319605838Z 2026-12-11 15:24:11,319 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T15:24:11.321561380Z 2026-12-11 15:24:11,319 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@73b5bb1b
+2026-12-11T15:24:11.321666421Z 2026-12-11 15:24:11,321 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend loader loads the state backend as HashMapStateBackend
+2026-12-11T15:24:11.322128171Z 2026-12-11 15:24:11,321 INFO  org.apache.flink.streaming.runtime.tasks.StreamTask          [] - Checkpoint storage is set to 'jobmanager'
+2026-12-11T15:24:11.322137171Z 2026-12-11 15:24:11,321 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T15:24:11.322300005Z 2026-12-11 15:24:11,322 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from DEPLOYING to INITIALIZING.
+2026-12-11T15:24:11.346714130Z 2026-12-11 15:24:11,346 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@6d1e424e
+2026-12-11T15:24:11.347313963Z 2026-12-11 15:24:11,347 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@29f33eba
+2026-12-11T15:24:11.347641838Z 2026-12-11 15:24:11,347 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@f49c6c9
+2026-12-11T15:24:11.348284046Z 2026-12-11 15:24:11,348 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@535a4ee3
+2026-12-11T15:24:11.348494046Z 2026-12-11 15:24:11,348 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@46c6deaf
+2026-12-11T15:24:11.350065296Z 2026-12-11 15:24:11,348 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@3634ef85
+2026-12-11T15:24:11.350081380Z 2026-12-11 15:24:11,348 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@771c0724
+2026-12-11T15:24:11.350083463Z 2026-12-11 15:24:11,348 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@2631232c
+2026-12-11T15:24:11.350085213Z 2026-12-11 15:24:11,349 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@368975aa
+2026-12-11T15:24:11.350086880Z 2026-12-11 15:24:11,349 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackendBuilder [] - Finished to build heap keyed state-backend.
+2026-12-11T15:24:11.350088505Z 2026-12-11 15:24:11,349 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackend    [] - Initializing heap keyed state backend with stream factory.
+2026-12-11T15:24:11.350090088Z 2026-12-11 15:24:11,349 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackendBuilder [] - Finished to build heap keyed state-backend.
+2026-12-11T15:24:11.350091630Z 2026-12-11 15:24:11,349 INFO  org.apache.flink.runtime.state.heap.HeapKeyedStateBackend    [] - Initializing heap keyed state backend with stream factory.
+2026-12-11T15:24:11.350202005Z 2026-12-11 15:24:11,350 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@254ea2e8
+2026-12-11T15:24:11.350393796Z 2026-12-11 15:24:11,350 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@ea706f0
+2026-12-11T15:24:11.350902713Z 2026-12-11 15:24:11,350 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@330d0beb
+2026-12-11T15:24:11.374807588Z 2026-12-11 15:24:11,374 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T15:24:11.375783255Z 2026-12-11 15:24:11,375 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@6ab85fa5
+2026-12-11T15:24:11.375804880Z 2026-12-11 15:24:11,375 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T15:24:11.375971546Z 2026-12-11 15:24:11,375 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@615d765d
+2026-12-11T15:24:11.376111088Z 2026-12-11 15:24:11,376 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@34d4273
+2026-12-11T15:24:11.376229213Z 2026-12-11 15:24:11,376 INFO  org.apache.flink.runtime.state.StateBackendLoader            [] - State backend is set to heap memory org.apache.flink.runtime.state.hashmap.HashMapStateBackend@28b03d72
+2026-12-11T15:24:11.378095296Z 2026-12-11 15:24:11,377 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_1_0) switched from INITIALIZING to RUNNING.
+2026-12-11T15:24:11.378704838Z 2026-12-11 15:24:11,378 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - Source: vitals_src[1] -> Calc[2] -> LocalWindowAggregate[3] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_cbc357ccb763df2852fee8c4fc7d55f2_0_0) switched from INITIALIZING to RUNNING.
+2026-12-11T15:24:11.385711921Z 2026-12-11 15:24:11,385 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Adding split(s) to reader: [[Partition: mimic-vitals-1, StartingOffset: 1163, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-3, StartingOffset: 4205, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-5, StartingOffset: 2326, StoppingOffset: -9223372036854775808]]
+2026-12-11T15:24:11.385736588Z 2026-12-11 15:24:11,385 INFO  org.apache.flink.connector.base.source.reader.SourceReaderBase [] - Adding split(s) to reader: [[Partition: mimic-vitals-4, StartingOffset: 3489, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-2, StartingOffset: 0, StoppingOffset: -9223372036854775808], [Partition: mimic-vitals-0, StartingOffset: 3489, StoppingOffset: -9223372036854775808]]
+2026-12-11T15:24:11.387134588Z 2026-12-11 15:24:11,386 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - ConsumerConfig values: 
+2026-12-11T15:24:11.387152380Z 	allow.auto.create.topics = true
+2026-12-11T15:24:11.387156963Z 	auto.commit.interval.ms = 5000
+2026-12-11T15:24:11.387158463Z 	auto.include.jmx.reporter = true
+2026-12-11T15:24:11.387160921Z 	auto.offset.reset = latest
+2026-12-11T15:24:11.387165046Z 	bootstrap.servers = [kafka:9092]
+2026-12-11T15:24:11.387167671Z 	check.crcs = true
+2026-12-11T15:24:11.387181880Z 	client.dns.lookup = use_all_dns_ips
+2026-12-11T15:24:11.387183546Z 	client.id = flink-vitals-s4-0
+2026-12-11T15:24:11.387184963Z 	client.rack = 
+2026-12-11T15:24:11.387186296Z 	connections.max.idle.ms = 540000
+2026-12-11T15:24:11.387187713Z 	default.api.timeout.ms = 60000
+2026-12-11T15:24:11.387189005Z 	enable.auto.commit = false
+2026-12-11T15:24:11.387190255Z 	exclude.internal.topics = true
+2026-12-11T15:24:11.387191546Z 	fetch.max.bytes = 52428800
+2026-12-11T15:24:11.387192796Z 	fetch.max.wait.ms = 500
+2026-12-11T15:24:11.387194088Z 	fetch.min.bytes = 1
+2026-12-11T15:24:11.387195338Z 	group.id = flink-vitals-s4
+2026-12-11T15:24:11.387196588Z 	group.instance.id = null
+2026-12-11T15:24:11.387215005Z 	heartbeat.interval.ms = 3000
+2026-12-11T15:24:11.387216671Z 	interceptor.classes = []
+2026-12-11T15:24:11.387218005Z 	internal.leave.group.on.close = true
+2026-12-11T15:24:11.387219505Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-11T15:24:11.387220963Z 	isolation.level = read_uncommitted
+2026-12-11T15:24:11.387222338Z 	key.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T15:24:11.387223880Z 	max.partition.fetch.bytes = 1048576
+2026-12-11T15:24:11.387225213Z 	max.poll.interval.ms = 300000
+2026-12-11T15:24:11.387226505Z 	max.poll.records = 500
+2026-12-11T15:24:11.387227755Z 	metadata.max.age.ms = 300000
+2026-12-11T15:24:11.387229046Z 	metric.reporters = []
+2026-12-11T15:24:11.387230296Z 	metrics.num.samples = 2
+2026-12-11T15:24:11.387231505Z 	metrics.recording.level = INFO
+2026-12-11T15:24:11.387232838Z 	metrics.sample.window.ms = 30000
+2026-12-11T15:24:11.387234213Z 	partition.assignment.strategy = [class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-11T15:24:11.387235963Z 	receive.buffer.bytes = 65536
+2026-12-11T15:24:11.387237296Z 	reconnect.backoff.max.ms = 1000
+2026-12-11T15:24:11.387238546Z 	reconnect.backoff.ms = 50
+2026-12-11T15:24:11.387239838Z 	request.timeout.ms = 30000
+2026-12-11T15:24:11.387241088Z 	retry.backoff.ms = 100
+2026-12-11T15:24:11.387242338Z 	sasl.client.callback.handler.class = null
+2026-12-11T15:24:11.387243671Z 	sasl.jaas.config = null
+2026-12-11T15:24:11.387244963Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-11T15:24:11.387246296Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-11T15:24:11.387247630Z 	sasl.kerberos.service.name = null
+2026-12-11T15:24:11.387248921Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-11T15:24:11.387250255Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-11T15:24:11.387251588Z 	sasl.login.callback.handler.class = null
+2026-12-11T15:24:11.387252880Z 	sasl.login.class = null
+2026-12-11T15:24:11.387254171Z 	sasl.login.connect.timeout.ms = null
+2026-12-11T15:24:11.387255463Z 	sasl.login.read.timeout.ms = null
+2026-12-11T15:24:11.387258088Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-11T15:24:11.387263213Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-11T15:24:11.387265463Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-11T15:24:11.387266796Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-11T15:24:11.387270546Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-11T15:24:11.387272630Z 	sasl.login.retry.backoff.ms = 100
+2026-12-11T15:24:11.387275880Z 	sasl.mechanism = GSSAPI
+2026-12-11T15:24:11.387277171Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-11T15:24:11.387278546Z 	sasl.oauthbearer.expected.audience = null
+2026-12-11T15:24:11.387282463Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-11T15:24:11.387284005Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-11T15:24:11.387285380Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-11T15:24:11.387289505Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-11T15:24:11.387291046Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-11T15:24:11.387292380Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-11T15:24:11.387293671Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-11T15:24:11.387294963Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-11T15:24:11.387296255Z 	security.protocol = PLAINTEXT
+2026-12-11T15:24:11.387297546Z 	security.providers = null
+2026-12-11T15:24:11.387298880Z 	send.buffer.bytes = 131072
+2026-12-11T15:24:11.387300171Z 	session.timeout.ms = 45000
+2026-12-11T15:24:11.387301421Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-11T15:24:11.387302755Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-11T15:24:11.387304046Z 	ssl.cipher.suites = null
+2026-12-11T15:24:11.387305338Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-11T15:24:11.387306630Z 	ssl.endpoint.identification.algorithm = https
+2026-12-11T15:24:11.387307963Z 	ssl.engine.factory.class = null
+2026-12-11T15:24:11.387309213Z 	ssl.key.password = null
+2026-12-11T15:24:11.387310546Z 	ssl.keymanager.algorithm = SunX509
+2026-12-11T15:24:11.387311796Z 	ssl.keystore.certificate.chain = null
+2026-12-11T15:24:11.387313130Z 	ssl.keystore.key = null
+2026-12-11T15:24:11.387314380Z 	ssl.keystore.location = null
+2026-12-11T15:24:11.387315713Z 	ssl.keystore.password = null
+2026-12-11T15:24:11.387316963Z 	ssl.keystore.type = JKS
+2026-12-11T15:24:11.387318255Z 	ssl.protocol = TLSv1.3
+2026-12-11T15:24:11.387319505Z 	ssl.provider = null
+2026-12-11T15:24:11.387320796Z 	ssl.secure.random.implementation = null
+2026-12-11T15:24:11.387322088Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-11T15:24:11.387323421Z 	ssl.truststore.certificates = null
+2026-12-11T15:24:11.387324713Z 	ssl.truststore.location = null
+2026-12-11T15:24:11.387328213Z 	ssl.truststore.password = null
+2026-12-11T15:24:11.387329546Z 	ssl.truststore.type = JKS
+2026-12-11T15:24:11.387330921Z 	value.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T15:24:11.387332421Z 
+2026-12-11T15:24:11.387522713Z 2026-12-11 15:24:11,387 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - ConsumerConfig values: 
+2026-12-11T15:24:11.387529171Z 	allow.auto.create.topics = true
+2026-12-11T15:24:11.387530838Z 	auto.commit.interval.ms = 5000
+2026-12-11T15:24:11.387532213Z 	auto.include.jmx.reporter = true
+2026-12-11T15:24:11.387533463Z 	auto.offset.reset = latest
+2026-12-11T15:24:11.387536213Z 	bootstrap.servers = [kafka:9092]
+2026-12-11T15:24:11.387538838Z 	check.crcs = true
+2026-12-11T15:24:11.387540171Z 	client.dns.lookup = use_all_dns_ips
+2026-12-11T15:24:11.387541505Z 	client.id = flink-vitals-s4-1
+2026-12-11T15:24:11.387542796Z 	client.rack = 
+2026-12-11T15:24:11.387544046Z 	connections.max.idle.ms = 540000
+2026-12-11T15:24:11.387545421Z 	default.api.timeout.ms = 60000
+2026-12-11T15:24:11.387546755Z 	enable.auto.commit = false
+2026-12-11T15:24:11.387548546Z 	exclude.internal.topics = true
+2026-12-11T15:24:11.387553130Z 	fetch.max.bytes = 52428800
+2026-12-11T15:24:11.387555630Z 	fetch.max.wait.ms = 500
+2026-12-11T15:24:11.387557588Z 	fetch.min.bytes = 1
+2026-12-11T15:24:11.387561046Z 	group.id = flink-vitals-s4
+2026-12-11T15:24:11.387562421Z 	group.instance.id = null
+2026-12-11T15:24:11.387563671Z 	heartbeat.interval.ms = 3000
+2026-12-11T15:24:11.387564963Z 	interceptor.classes = []
+2026-12-11T15:24:11.387566255Z 	internal.leave.group.on.close = true
+2026-12-11T15:24:11.387568255Z 	internal.throw.on.fetch.stable.offset.unsupported = false
+2026-12-11T15:24:11.387571796Z 	isolation.level = read_uncommitted
+2026-12-11T15:24:11.387573171Z 	key.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T15:24:11.387577338Z 	max.partition.fetch.bytes = 1048576
+2026-12-11T15:24:11.387578880Z 	max.poll.interval.ms = 300000
+2026-12-11T15:24:11.387580213Z 	max.poll.records = 500
+2026-12-11T15:24:11.387581505Z 	metadata.max.age.ms = 300000
+2026-12-11T15:24:11.387582838Z 	metric.reporters = []
+2026-12-11T15:24:11.387584130Z 	metrics.num.samples = 2
+2026-12-11T15:24:11.387585421Z 	metrics.recording.level = INFO
+2026-12-11T15:24:11.387586713Z 	metrics.sample.window.ms = 30000
+2026-12-11T15:24:11.387601921Z 	partition.assignment.strategy = [class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+2026-12-11T15:24:11.387605171Z 	receive.buffer.bytes = 65536
+2026-12-11T15:24:11.387606505Z 	reconnect.backoff.max.ms = 1000
+2026-12-11T15:24:11.387607838Z 	reconnect.backoff.ms = 50
+2026-12-11T15:24:11.387609171Z 	request.timeout.ms = 30000
+2026-12-11T15:24:11.387610505Z 	retry.backoff.ms = 100
+2026-12-11T15:24:11.387611796Z 	sasl.client.callback.handler.class = null
+2026-12-11T15:24:11.387613130Z 	sasl.jaas.config = null
+2026-12-11T15:24:11.387614380Z 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+2026-12-11T15:24:11.387615713Z 	sasl.kerberos.min.time.before.relogin = 60000
+2026-12-11T15:24:11.387617088Z 	sasl.kerberos.service.name = null
+2026-12-11T15:24:11.387618380Z 	sasl.kerberos.ticket.renew.jitter = 0.05
+2026-12-11T15:24:11.387619713Z 	sasl.kerberos.ticket.renew.window.factor = 0.8
+2026-12-11T15:24:11.387621046Z 	sasl.login.callback.handler.class = null
+2026-12-11T15:24:11.387622380Z 	sasl.login.class = null
+2026-12-11T15:24:11.387623671Z 	sasl.login.connect.timeout.ms = null
+2026-12-11T15:24:11.387626755Z 	sasl.login.read.timeout.ms = null
+2026-12-11T15:24:11.387628213Z 	sasl.login.refresh.buffer.seconds = 300
+2026-12-11T15:24:11.387630130Z 	sasl.login.refresh.min.period.seconds = 60
+2026-12-11T15:24:11.387631630Z 	sasl.login.refresh.window.factor = 0.8
+2026-12-11T15:24:11.387632963Z 	sasl.login.refresh.window.jitter = 0.05
+2026-12-11T15:24:11.387634296Z 	sasl.login.retry.backoff.max.ms = 10000
+2026-12-11T15:24:11.387635588Z 	sasl.login.retry.backoff.ms = 100
+2026-12-11T15:24:11.387636838Z 	sasl.mechanism = GSSAPI
+2026-12-11T15:24:11.387638130Z 	sasl.oauthbearer.clock.skew.seconds = 30
+2026-12-11T15:24:11.387639505Z 	sasl.oauthbearer.expected.audience = null
+2026-12-11T15:24:11.387643505Z 	sasl.oauthbearer.expected.issuer = null
+2026-12-11T15:24:11.387645046Z 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+2026-12-11T15:24:11.387646421Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+2026-12-11T15:24:11.387647796Z 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+2026-12-11T15:24:11.387649130Z 	sasl.oauthbearer.jwks.endpoint.url = null
+2026-12-11T15:24:11.387650463Z 	sasl.oauthbearer.scope.claim.name = scope
+2026-12-11T15:24:11.387651838Z 	sasl.oauthbearer.sub.claim.name = sub
+2026-12-11T15:24:11.387653130Z 	sasl.oauthbearer.token.endpoint.url = null
+2026-12-11T15:24:11.387656671Z 	security.protocol = PLAINTEXT
+2026-12-11T15:24:11.387658005Z 	security.providers = null
+2026-12-11T15:24:11.387659338Z 	send.buffer.bytes = 131072
+2026-12-11T15:24:11.387660630Z 	session.timeout.ms = 45000
+2026-12-11T15:24:11.387661921Z 	socket.connection.setup.timeout.max.ms = 30000
+2026-12-11T15:24:11.387663338Z 	socket.connection.setup.timeout.ms = 10000
+2026-12-11T15:24:11.387664671Z 	ssl.cipher.suites = null
+2026-12-11T15:24:11.387666005Z 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+2026-12-11T15:24:11.387667296Z 	ssl.endpoint.identification.algorithm = https
+2026-12-11T15:24:11.387668630Z 	ssl.engine.factory.class = null
+2026-12-11T15:24:11.387669963Z 	ssl.key.password = null
+2026-12-11T15:24:11.387671213Z 	ssl.keymanager.algorithm = SunX509
+2026-12-11T15:24:11.387672546Z 	ssl.keystore.certificate.chain = null
+2026-12-11T15:24:11.387673880Z 	ssl.keystore.key = null
+2026-12-11T15:24:11.387675130Z 	ssl.keystore.location = null
+2026-12-11T15:24:11.387676463Z 	ssl.keystore.password = null
+2026-12-11T15:24:11.387677755Z 	ssl.keystore.type = JKS
+2026-12-11T15:24:11.387679046Z 	ssl.protocol = TLSv1.3
+2026-12-11T15:24:11.387680296Z 	ssl.provider = null
+2026-12-11T15:24:11.387681588Z 	ssl.secure.random.implementation = null
+2026-12-11T15:24:11.387682880Z 	ssl.trustmanager.algorithm = PKIX
+2026-12-11T15:24:11.387684171Z 	ssl.truststore.certificates = null
+2026-12-11T15:24:11.387685505Z 	ssl.truststore.location = null
+2026-12-11T15:24:11.387686796Z 	ssl.truststore.password = null
+2026-12-11T15:24:11.387688213Z 	ssl.truststore.type = JKS
+2026-12-11T15:24:11.387689546Z 	value.deserializer = class org.apache.flink.kafka.shaded.org.apache.kafka.common.serialization.ByteArrayDeserializer
+2026-12-11T15:24:11.387691005Z 
+2026-12-11T15:24:11.392379255Z 2026-12-11 15:24:11,392 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - These configurations '[client.id.prefix, partition.discovery.interval.ms]' were supplied but are not used yet.
+2026-12-11T15:24:11.392398463Z 2026-12-11 15:24:11,392 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka version: unknown
+2026-12-11T15:24:11.392405130Z 2026-12-11 15:24:11,392 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka commitId: unknown
+2026-12-11T15:24:11.392455838Z 2026-12-11 15:24:11,392 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka startTimeMs: 1797002651392
+2026-12-11T15:24:11.394897130Z 2026-12-11 15:24:11,394 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.ConsumerConfig [] - These configurations '[client.id.prefix, partition.discovery.interval.ms]' were supplied but are not used yet.
+2026-12-11T15:24:11.405311296Z 2026-12-11 15:24:11,395 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Error registering AppInfo mbean
+2026-12-11T15:24:11.405341671Z javax.management.InstanceAlreadyExistsException: kafka.consumer:type=app-info,id=flink-vitals-s4-0
+2026-12-11T15:24:11.405344255Z 	at java.management/com.sun.jmx.mbeanserver.Repository.addMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405346130Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerWithRepository(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405347755Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerDynamicMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405349255Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerObject(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405350963Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405352421Z 	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.registerMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405353963Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser.registerAppInfo(AppInfoParser.java:64) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405355755Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:821) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405357546Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:665) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405359463Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:646) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405361255Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:626) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405362921Z 	at org.apache.flink.connector.kafka.source.reader.KafkaPartitionSplitReader.<init>(KafkaPartitionSplitReader.java:97) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405365421Z 	at org.apache.flink.connector.kafka.source.KafkaSource.lambda$createReader$1(KafkaSource.java:185) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405367130Z 	at org.apache.flink.connector.base.source.reader.fetcher.SplitFetcherManager.createSplitFetcher(SplitFetcherManager.java:259) ~[flink-connector-files-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405368755Z 	at org.apache.flink.connector.base.source.reader.fetcher.SingleThreadFetcherManager.addSplits(SingleThreadFetcherManager.java:148) ~[flink-connector-files-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405370338Z 	at org.apache.flink.connector.base.source.reader.SourceReaderBase.addSplits(SourceReaderBase.java:315) ~[flink-connector-files-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405371880Z 	at org.apache.flink.streaming.api.operators.SourceOperator.handleAddSplitsEvent(SourceOperator.java:626) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405381546Z 	at org.apache.flink.streaming.api.operators.SourceOperator.handleOperatorEvent(SourceOperator.java:596) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405383380Z 	at org.apache.flink.streaming.runtime.tasks.OperatorEventDispatcherImpl.dispatchEventToHandlers(OperatorEventDispatcherImpl.java:72) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405385005Z 	at org.apache.flink.streaming.runtime.tasks.RegularOperatorChain.dispatchOperatorEvent(RegularOperatorChain.java:80) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405386588Z 	at org.apache.flink.streaming.runtime.tasks.StreamTask.lambda$dispatchOperatorEvent$24(StreamTask.java:1609) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405388130Z 	at org.apache.flink.streaming.runtime.tasks.StreamTaskActionExecutor$1.runThrowing(StreamTaskActionExecutor.java:50) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405389671Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.Mail.run(Mail.java:101) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405391171Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.runMail(MailboxProcessor.java:414) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405392671Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.processMailsNonBlocking(MailboxProcessor.java:399) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405394255Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.processMail(MailboxProcessor.java:361) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405396005Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.runMailboxLoop(MailboxProcessor.java:229) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405397546Z 	at org.apache.flink.streaming.runtime.tasks.StreamTask.runMailboxLoop(StreamTask.java:973) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405399046Z 	at org.apache.flink.streaming.runtime.tasks.StreamTask.invoke(StreamTask.java:917) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405400546Z 	at org.apache.flink.runtime.taskmanager.Task.runWithSystemExitMonitoring(Task.java:970) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405402046Z 	at org.apache.flink.runtime.taskmanager.Task.restoreAndInvoke(Task.java:949) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405403505Z 	at org.apache.flink.runtime.taskmanager.Task.doRun(Task.java:763) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405404921Z 	at org.apache.flink.runtime.taskmanager.Task.run(Task.java:575) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405406463Z 	at java.base/java.lang.Thread.run(Unknown Source) [?:?]
+2026-12-11T15:24:11.405494296Z 2026-12-11 15:24:11,405 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka version: unknown
+2026-12-11T15:24:11.405500755Z 2026-12-11 15:24:11,405 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka commitId: unknown
+2026-12-11T15:24:11.405505880Z 2026-12-11 15:24:11,405 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Kafka startTimeMs: 1797002651394
+2026-12-11T15:24:11.405928630Z 2026-12-11 15:24:11,405 WARN  org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser [] - Error registering AppInfo mbean
+2026-12-11T15:24:11.405935213Z javax.management.InstanceAlreadyExistsException: kafka.consumer:type=app-info,id=flink-vitals-s4-1
+2026-12-11T15:24:11.405936755Z 	at java.management/com.sun.jmx.mbeanserver.Repository.addMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405938338Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerWithRepository(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405939838Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerDynamicMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405941296Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerObject(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405942796Z 	at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.registerMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405944255Z 	at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.registerMBean(Unknown Source) ~[?:?]
+2026-12-11T15:24:11.405948546Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.common.utils.AppInfoParser.registerAppInfo(AppInfoParser.java:64) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405950338Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:821) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405953338Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:665) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405956338Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:646) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405957963Z 	at org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer.<init>(KafkaConsumer.java:626) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405959588Z 	at org.apache.flink.connector.kafka.source.reader.KafkaPartitionSplitReader.<init>(KafkaPartitionSplitReader.java:97) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405962005Z 	at org.apache.flink.connector.kafka.source.KafkaSource.lambda$createReader$1(KafkaSource.java:185) ~[flink-sql-connector-kafka-3.4.0-1.20.jar:3.4.0-1.20]
+2026-12-11T15:24:11.405963588Z 	at org.apache.flink.connector.base.source.reader.fetcher.SplitFetcherManager.createSplitFetcher(SplitFetcherManager.java:259) ~[flink-connector-files-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405965213Z 	at org.apache.flink.connector.base.source.reader.fetcher.SingleThreadFetcherManager.addSplits(SingleThreadFetcherManager.java:148) ~[flink-connector-files-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405966796Z 	at org.apache.flink.connector.base.source.reader.SourceReaderBase.addSplits(SourceReaderBase.java:315) ~[flink-connector-files-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405968380Z 	at org.apache.flink.streaming.api.operators.SourceOperator.handleAddSplitsEvent(SourceOperator.java:626) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405973255Z 	at org.apache.flink.streaming.api.operators.SourceOperator.handleOperatorEvent(SourceOperator.java:596) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405975171Z 	at org.apache.flink.streaming.runtime.tasks.OperatorEventDispatcherImpl.dispatchEventToHandlers(OperatorEventDispatcherImpl.java:72) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405976796Z 	at org.apache.flink.streaming.runtime.tasks.RegularOperatorChain.dispatchOperatorEvent(RegularOperatorChain.java:80) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405978338Z 	at org.apache.flink.streaming.runtime.tasks.StreamTask.lambda$dispatchOperatorEvent$24(StreamTask.java:1609) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405979880Z 	at org.apache.flink.streaming.runtime.tasks.StreamTaskActionExecutor$1.runThrowing(StreamTaskActionExecutor.java:50) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405981380Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.Mail.run(Mail.java:101) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405982880Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.runMail(MailboxProcessor.java:414) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405984421Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.processMailsNonBlocking(MailboxProcessor.java:399) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405985963Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.processMail(MailboxProcessor.java:361) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405987671Z 	at org.apache.flink.streaming.runtime.tasks.mailbox.MailboxProcessor.runMailboxLoop(MailboxProcessor.java:229) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405989213Z 	at org.apache.flink.streaming.runtime.tasks.StreamTask.runMailboxLoop(StreamTask.java:973) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405990713Z 	at org.apache.flink.streaming.runtime.tasks.StreamTask.invoke(StreamTask.java:917) ~[flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.405992213Z 	at org.apache.flink.runtime.taskmanager.Task.runWithSystemExitMonitoring(Task.java:970) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.406022546Z 	at org.apache.flink.runtime.taskmanager.Task.restoreAndInvoke(Task.java:949) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.406031921Z 	at org.apache.flink.runtime.taskmanager.Task.doRun(Task.java:763) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.406034338Z 	at org.apache.flink.runtime.taskmanager.Task.run(Task.java:575) [flink-dist-1.20.5.jar:1.20.5]
+2026-12-11T15:24:11.406035796Z 	at java.base/java.lang.Thread.run(Unknown Source) [?:?]
+2026-12-11T15:24:11.407610046Z 2026-12-11 15:24:11,407 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Starting split fetcher 0
+2026-12-11T15:24:11.409814755Z 2026-12-11 15:24:11,407 INFO  org.apache.flink.connector.base.source.reader.fetcher.SplitFetcher [] - Starting split fetcher 0
+2026-12-11T15:24:11.409826338Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Assigned to partition(s): mimic-vitals-4, mimic-vitals-2, mimic-vitals-0
+2026-12-11T15:24:11.409832463Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 0 for partition mimic-vitals-2
+2026-12-11T15:24:11.409834255Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 3489 for partition mimic-vitals-0
+2026-12-11T15:24:11.409836088Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Seeking to offset 3489 for partition mimic-vitals-4
+2026-12-11T15:24:11.409837630Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Assigned to partition(s): mimic-vitals-1, mimic-vitals-3, mimic-vitals-5
+2026-12-11T15:24:11.409839255Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 1163 for partition mimic-vitals-1
+2026-12-11T15:24:11.409840796Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 2326 for partition mimic-vitals-5
+2026-12-11T15:24:11.409842296Z 2026-12-11 15:24:11,408 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.KafkaConsumer [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Seeking to offset 4205 for partition mimic-vitals-3
+2026-12-11T15:24:11.412840963Z 2026-12-11 15:24:11,412 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T15:24:11.412912380Z 2026-12-11 15:24:11,412 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-1 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.412982380Z 2026-12-11 15:24:11,412 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-3 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413037380Z 2026-12-11 15:24:11,412 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-2 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413125130Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-5 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413152880Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-0 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413208546Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-4 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413213630Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-1 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413257630Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-3 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413303505Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-2 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413343671Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-5 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413355088Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Cluster ID: MkU3OEVBNTcwNTJENDM2Qg
+2026-12-11T15:24:11.413411005Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-0 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413507005Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Resetting the last seen epoch of partition mimic-vitals-4 to 0 since the associated topicId changed from null to WacEXUj9QT6hmCfaxxs1Ug
+2026-12-11T15:24:11.413925255Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.Metadata [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Cluster ID: MkU3OEVBNTcwNTJENDM2Qg
+2026-12-11T15:24:11.416123213Z 2026-12-11 15:24:11,413 INFO  org.apache.flink.table.runtime.util.collections.binary.AbstractBytesMultiMap [] - BytesMultiMap with initial memory segments 1142, 37421056 in bytes, init allocating 32 for bucket area.
+2026-12-11T15:24:11.416578421Z 2026-12-11 15:24:11,416 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (1/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_0_0) switched from INITIALIZING to RUNNING.
+2026-12-11T15:24:11.417784130Z 2026-12-11 15:24:11,417 INFO  org.apache.flink.runtime.taskmanager.Task                    [] - GlobalWindowAggregate[5] -> Calc[6] -> Sink: dbg_FEN2[7] (2/2)#0 (574c8c1c6b8a1133f7b6229ddb29efce_c27dcf7b54ef6bfd6cff02ca8870b681_1_0) switched from INITIALIZING to RUNNING.
+2026-12-11T15:24:23.787718719Z 2026-12-11 15:24:23,786 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-1, groupId=flink-vitals-s4] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+2026-12-11T15:24:23.787755636Z 2026-12-11 15:24:23,786 INFO  org.apache.flink.kafka.shaded.org.apache.kafka.clients.consumer.internals.ConsumerCoordinator [] - [Consumer clientId=flink-vitals-s4-0, groupId=flink-vitals-s4] Discovered group coordinator kafka:9092 (id: 2147483646 rack: null)
+2026-12-11T15:24:26.034670178Z FEN2:2> +I[P006, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 4, 81.2, 105.9, 1797002659762]
+2026-12-11T15:24:26.034843387Z FEN2:1> +I[P009, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 3, 84.4, 107.7, 1797002659762]
+2026-12-11T15:24:26.035153637Z FEN2:1> +I[P004, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 3, 92.4, 110.6, 1797002657756]
+2026-12-11T15:24:26.035202553Z FEN2:2> +I[P002, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 4, 96.0, 114.9, 1797002656754]
+2026-12-11T15:24:26.035209720Z FEN2:1> +I[P008, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 2, 76.4, 83.8, 1797002657756]
+2026-12-11T15:24:26.035212095Z FEN2:2> +I[P003, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 4, 93.5, 106.0, 1797002659762]
+2026-12-11T15:24:26.035284137Z FEN2:2> +I[P011, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 5, 78.4, 106.3, 1797002659762]
+2026-12-11T15:24:26.035299762Z FEN2:1> +I[P010, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 2, 85.6, 89.8, 1797002655752]
+2026-12-11T15:24:26.035304220Z FEN2:2> +I[P001, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 4, 95.6, 114.5, 1797002659761]
+2026-12-11T15:24:26.035306137Z FEN2:1> +I[P005, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 3, 97.1, 103.7, 1797002659762]
+2026-12-11T15:24:26.035377678Z FEN2:1> +I[P012, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 4, 63.2, 76.5, 1797002657756]
+2026-12-11T15:24:26.035387720Z FEN2:1> +I[P007, 2026-12-11T15:23:20, 2026-12-11T15:24:20, 3, 91.9, 110.7, 1797002658758]
+2026-12-11T15:24:35.661474710Z 2026-12-11 15:24:35,657 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 1]
+2026-12-11T15:24:35.661519210Z 2026-12-11 15:24:35,657 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 0]
+2026-12-11T15:24:35.895549002Z FEN2:2> +I[P002, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 4, 96.0, 114.9, 1797002656754]
+2026-12-11T15:24:35.895614085Z FEN2:1> +I[P012, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 7, 75.2, 112.9, 1797002669780]
+2026-12-11T15:24:35.895618460Z FEN2:2> +I[P001, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 9, 85.9, 114.5, 1797002669780]
+2026-12-11T15:24:35.895679169Z FEN2:2> +I[P006, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 7, 84.9, 108.6, 1797002666776]
+2026-12-11T15:24:35.895684377Z FEN2:2> +I[P011, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 9, 83.5, 106.3, 1797002669780]
+2026-12-11T15:24:35.895744085Z FEN2:1> +I[P010, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 4, 96.9, 112.3, 1797002668779]
+2026-12-11T15:24:35.895751502Z FEN2:2> +I[P003, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 5, 94.1, 106.0, 1797002665772]
+2026-12-11T15:24:35.895827044Z FEN2:1> +I[P008, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 6, 81.1, 107.2, 1797002665772]
+2026-12-11T15:24:35.895891002Z FEN2:1> +I[P005, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 6, 92.2, 103.7, 1797002669780]
+2026-12-11T15:24:35.895961460Z FEN2:1> +I[P009, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 5, 81.2, 107.7, 1797002666776]
+2026-12-11T15:24:35.896075794Z FEN2:1> +I[P004, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 4, 93.9, 110.6, 1797002662768]
+2026-12-11T15:24:35.896082419Z FEN2:1> +I[P007, 2026-12-11T15:23:30, 2026-12-11T15:24:30, 6, 91.3, 113.6, 1797002668779]
+2026-12-11T15:24:45.940660465Z FEN2:2> +I[P002, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 5, 88.7, 114.9, 1797002670783]
+2026-12-11T15:24:45.940729257Z FEN2:1> +I[P005, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 10, 92.1, 105.6, 1797002676793]
+2026-12-11T15:24:45.940736840Z FEN2:2> +I[P001, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 9, 85.9, 114.5, 1797002669780]
+2026-12-11T15:24:45.940740548Z FEN2:1> +I[P009, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 6, 86.5, 112.9, 1797002670783]
+2026-12-11T15:24:45.940744090Z FEN2:2> +I[P003, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 10, 98.3, 114.6, 1797002679801]
+2026-12-11T15:24:45.940836382Z FEN2:2> +I[P011, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 14, 85.6, 106.3, 1797002679801]
+2026-12-11T15:24:45.940849465Z FEN2:1> +I[P004, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 8, 86.3, 110.6, 1797002677795]
+2026-12-11T15:24:45.940853715Z FEN2:2> +I[P006, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 10, 84.6, 108.6, 1797002679801]
+2026-12-11T15:24:45.940857007Z FEN2:1> +I[P008, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 11, 77.9, 107.2, 1797002679801]
+2026-12-11T15:24:45.941023798Z FEN2:1> +I[P010, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 5, 88.5, 112.3, 1797002671784]
+2026-12-11T15:24:45.941044715Z FEN2:1> +I[P007, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 10, 93.1, 114.8, 1797002678800]
+2026-12-11T15:24:45.941107548Z FEN2:1> +I[P012, 2026-12-11T15:23:40, 2026-12-11T15:24:40, 10, 79.4, 112.9, 1797002678800]
+2026-12-11T15:24:55.988554720Z FEN2:2> +I[P006, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 14, 89.9, 108.6, 1797002686813]
+2026-12-11T15:24:55.988754553Z FEN2:1> +I[P010, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 8, 86.3, 113.2, 1797002689818]
+2026-12-11T15:24:55.988764553Z FEN2:1> +I[P007, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 14, 91.7, 114.8, 1797002689818]
+2026-12-11T15:24:55.988818303Z FEN2:2> +I[P011, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 19, 84.1, 110.6, 1797002685811]
+2026-12-11T15:24:55.988822887Z FEN2:1> +I[P009, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 8, 88.8, 112.9, 1797002688817]
+2026-12-11T15:24:55.988824970Z FEN2:2> +I[P001, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 11, 85.6, 114.5, 1797002688817]
+2026-12-11T15:24:55.988834928Z FEN2:1> +I[P008, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 15, 80.8, 112.0, 1797002687816]
+2026-12-11T15:24:55.988849762Z FEN2:2> +I[P003, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 13, 93.6, 114.6, 1797002687816]
+2026-12-11T15:24:55.988855345Z FEN2:1> +I[P012, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 15, 82.9, 112.9, 1797002688817]
+2026-12-11T15:24:55.988857553Z FEN2:2> +I[P002, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 11, 90.2, 114.9, 1797002688817]
+2026-12-11T15:24:55.988863012Z FEN2:1> +I[P004, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 8, 86.3, 110.6, 1797002677795]
+2026-12-11T15:24:55.988866595Z FEN2:1> +I[P005, 2026-12-11T15:23:50, 2026-12-11T15:24:50, 14, 92.8, 110.9, 1797002687816]
+2026-12-11T15:25:05.676611835Z 2026-12-11 15:25:05,674 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 1]
+2026-12-11T15:25:05.676676794Z 2026-12-11 15:25:05,674 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 0]
+2026-12-11T15:25:06.074791544Z FEN2:1> +I[P004, 2026-12-11T15:24, 2026-12-11T15:25, 11, 86.1, 110.6, 1797002699835]
+2026-12-11T15:25:06.074882169Z FEN2:2> +I[P003, 2026-12-11T15:24, 2026-12-11T15:25, 14, 93.2, 114.6, 1797002693826]
+2026-12-11T15:25:06.074889710Z FEN2:2> +I[P006, 2026-12-11T15:24, 2026-12-11T15:25, 17, 92.2, 109.5, 1797002696831]
+2026-12-11T15:25:06.074892419Z FEN2:1> +I[P005, 2026-12-11T15:24, 2026-12-11T15:25, 20, 91.6, 110.9, 1797002699835]
+2026-12-11T15:25:06.074991002Z FEN2:2> +I[P001, 2026-12-11T15:24, 2026-12-11T15:25, 16, 79.8, 114.5, 1797002699835]
+2026-12-11T15:25:06.074998294Z FEN2:1> +I[P012, 2026-12-11T15:24, 2026-12-11T15:25, 19, 83.3, 112.9, 1797002699835]
+2026-12-11T15:25:06.075000377Z FEN2:2> +I[P002, 2026-12-11T15:24, 2026-12-11T15:25, 15, 87.9, 114.9, 1797002699835]
+2026-12-11T15:25:06.075002419Z FEN2:1> +I[P010, 2026-12-11T15:24, 2026-12-11T15:25, 13, 91.1, 113.2, 1797002697832]
+2026-12-11T15:25:06.075004585Z FEN2:2> +I[P011, 2026-12-11T15:24, 2026-12-11T15:25, 24, 82.1, 110.6, 1797002699835]
+2026-12-11T15:25:06.075006544Z FEN2:1> +I[P007, 2026-12-11T15:24, 2026-12-11T15:25, 18, 91.6, 114.8, 1797002697832]
+2026-12-11T15:25:06.075092960Z FEN2:1> +I[P009, 2026-12-11T15:24, 2026-12-11T15:25, 11, 89.8, 112.9, 1797002699835]
+2026-12-11T15:25:06.075163877Z FEN2:1> +I[P008, 2026-12-11T15:24, 2026-12-11T15:25, 17, 78.9, 112.0, 1797002695829]
+2026-12-11T15:25:16.185438215Z FEN2:2> +I[P011, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 28, 83.8, 111.0, 1797002709864]
+2026-12-11T15:25:16.185565632Z FEN2:1> +I[P012, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 23, 83.5, 112.9, 1797002709864]
+2026-12-11T15:25:16.185576965Z FEN2:2> +I[P002, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 16, 89.2, 114.9, 1797002704850]
+2026-12-11T15:25:16.185583882Z FEN2:1> +I[P008, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 21, 80.8, 112.0, 1797002706857]
+2026-12-11T15:25:16.185700382Z FEN2:2> +I[P003, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 16, 92.5, 114.6, 1797002709864]
+2026-12-11T15:25:16.185728340Z FEN2:1> +I[P009, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 14, 88.9, 112.9, 1797002709864]
+2026-12-11T15:25:16.185734507Z FEN2:2> +I[P001, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 22, 78.4, 114.5, 1797002709863]
+2026-12-11T15:25:16.185740257Z FEN2:1> +I[P007, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 21, 90.6, 114.8, 1797002707859]
+2026-12-11T15:25:16.185952007Z FEN2:1> +I[P010, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 18, 84.5, 113.2, 1797002709864]
+2026-12-11T15:25:16.185976090Z FEN2:2> +I[P006, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 21, 90.2, 109.5, 1797002707859]
+2026-12-11T15:25:16.186065424Z FEN2:1> +I[P004, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 16, 86.0, 110.6, 1797002709864]
+2026-12-11T15:25:16.186175882Z FEN2:1> +I[P005, 2026-12-11T15:24:10, 2026-12-11T15:25:10, 23, 92.1, 110.9, 1797002708861]
+2026-12-11T15:25:26.055038553Z FEN2:1> +I[P004, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 16, 84.6, 103.4, 1797002717888]
+2026-12-11T15:25:26.055127470Z FEN2:2> +I[P001, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 20, 78.3, 113.7, 1797002719892]
+2026-12-11T15:25:26.055470178Z FEN2:2> +I[P002, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 14, 89.5, 114.3, 1797002712871]
+2026-12-11T15:25:26.055487595Z FEN2:2> +I[P011, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 28, 84.8, 113.5, 1797002719892]
+2026-12-11T15:25:26.055492553Z FEN2:1> +I[P010, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 20, 86.4, 113.2, 1797002716883]
+2026-12-11T15:25:26.055496762Z FEN2:2> +I[P006, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 23, 90.0, 109.5, 1797002718891]
+2026-12-11T15:25:26.055537512Z FEN2:1> +I[P005, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 24, 90.1, 110.9, 1797002719892]
+2026-12-11T15:25:26.055544262Z FEN2:2> +I[P003, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 16, 94.5, 114.6, 1797002719892]
+2026-12-11T15:25:26.055549012Z FEN2:1> +I[P012, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 21, 88.7, 112.9, 1797002719893]
+2026-12-11T15:25:26.055775345Z FEN2:1> +I[P007, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 21, 91.8, 114.8, 1797002716883]
+2026-12-11T15:25:26.055793845Z FEN2:1> +I[P009, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 14, 89.1, 112.9, 1797002714877]
+2026-12-11T15:25:26.055798053Z FEN2:1> +I[P008, 2026-12-11T15:24:20, 2026-12-11T15:25:20, 21, 83.4, 112.0, 1797002711869]
+2026-12-11T15:25:35.673907335Z 2026-12-11 15:25:35,672 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 0]
+2026-12-11T15:25:35.673985544Z 2026-12-11 15:25:35,672 WARN  org.apache.flink.metrics.MetricGroup                         [] - Name collision: Group already contains a Metric with the name 'pendingCommittables'. Metric will not be reported.[172.18.0.6, taskmanager, 172.18.0.6:35151-c9aa62, insert-into_default_catalog.default_database.vitals_alerts, vitals_alerts[7]: Committer, 1]
+2026-12-11T15:25:36.215937294Z FEN2:2> +I[P006, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 23, 88.2, 109.5, 1797002729914]
+2026-12-11T15:25:36.216764085Z FEN2:1> +I[P005, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 23, 89.9, 110.9, 1797002728910]
+2026-12-11T15:25:36.216793960Z FEN2:2> +I[P002, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 16, 89.2, 114.3, 1797002728909]
+2026-12-11T15:25:36.216796919Z FEN2:2> +I[P011, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 32, 84.6, 113.5, 1797002728910]
+2026-12-11T15:25:36.216799585Z FEN2:1> +I[P010, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 21, 82.4, 113.2, 1797002729914]
+2026-12-11T15:25:36.216801877Z FEN2:2> +I[P001, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 18, 77.4, 113.7, 1797002728909]
+2026-12-11T15:25:36.216803835Z FEN2:1> +I[P009, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 19, 89.0, 112.9, 1797002729914]
+2026-12-11T15:25:36.216805794Z FEN2:1> +I[P004, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 19, 87.1, 109.7, 1797002729914]
+2026-12-11T15:25:36.216807794Z FEN2:1> +I[P007, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 24, 89.6, 114.8, 1797002729914]
+2026-12-11T15:25:36.216809752Z FEN2:1> +I[P008, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 20, 83.5, 112.0, 1797002726906]
+2026-12-11T15:25:36.216811710Z FEN2:1> +I[P012, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 22, 88.9, 112.7, 1797002727909]
+2026-12-11T15:25:36.217035544Z FEN2:2> +I[P003, 2026-12-11T15:24:30, 2026-12-11T15:25:30, 20, 92.6, 114.6, 1797002729914]
+2026-12-11T15:25:46.167234507Z FEN2:2> +I[P002, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 19, 90.5, 114.3, 1797002738933]
+2026-12-11T15:25:46.167988674Z FEN2:2> +I[P006, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 21, 89.7, 109.5, 1797002732920]
+2026-12-11T15:25:46.168008382Z FEN2:1> +I[P005, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 24, 87.7, 114.5, 1797002739935]
+2026-12-11T15:25:46.168028007Z FEN2:1> +I[P010, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 23, 85.0, 113.2, 1797002739935]
+2026-12-11T15:25:46.168034299Z FEN2:2> +I[P001, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 21, 78.4, 113.7, 1797002737930]
+2026-12-11T15:25:46.168038090Z FEN2:1> +I[P004, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 18, 90.8, 110.3, 1797002739935]
+2026-12-11T15:25:46.168041299Z FEN2:1> +I[P009, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 22, 86.7, 105.1, 1797002739935]
+2026-12-11T15:25:46.168044299Z FEN2:2> +I[P003, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 19, 85.9, 113.8, 1797002735926]
+2026-12-11T15:25:46.168077799Z FEN2:1> +I[P012, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 21, 89.1, 112.7, 1797002737930]
+2026-12-11T15:25:46.168080132Z FEN2:1> +I[P007, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 23, 87.7, 110.7, 1797002738933]
+2026-12-11T15:25:46.168082174Z FEN2:1> +I[P008, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 19, 88.0, 112.0, 1797002738933]
+2026-12-11T15:25:46.168084132Z FEN2:2> +I[P011, 2026-12-11T15:24:40, 2026-12-11T15:25:40, 33, 85.3, 113.5, 1797002738933]
+2026-12-11T15:25:56.071132095Z FEN2:2> +I[P003, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 19, 84.7, 113.8, 1797002745950]
+2026-12-11T15:25:56.071262595Z FEN2:1> +I[P007, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 25, 89.3, 113.7, 1797002749958]
+2026-12-11T15:25:56.071282303Z FEN2:1> +I[P012, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 19, 88.6, 112.7, 1797002749958]
+2026-12-11T15:25:56.071348803Z FEN2:1> +I[P010, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 24, 84.9, 112.2, 1797002749958]
+2026-12-11T15:25:56.071355012Z FEN2:1> +I[P005, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 21, 86.5, 114.5, 1797002747955]
+2026-12-11T15:25:56.071356637Z FEN2:2> +I[P002, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 16, 88.6, 110.8, 1797002747955]
+2026-12-11T15:25:56.071358220Z FEN2:1> +I[P008, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 16, 87.4, 111.8, 1797002741939]
+2026-12-11T15:25:56.071360220Z FEN2:2> +I[P011, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 32, 86.9, 113.5, 1797002749958]
+2026-12-11T15:25:56.071361887Z FEN2:2> +I[P006, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 22, 86.1, 109.5, 1797002748957]
+2026-12-11T15:25:56.071363428Z FEN2:1> +I[P009, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 23, 86.9, 113.3, 1797002748957]
+2026-12-11T15:25:56.071364887Z FEN2:2> +I[P001, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 22, 76.5, 113.7, 1797002747955]
+2026-12-11T15:25:56.071543720Z FEN2:1> +I[P004, 2026-12-11T15:24:50, 2026-12-11T15:25:50, 24, 91.6, 110.3, 1797002749958]
